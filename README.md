@@ -18,7 +18,7 @@ The repository holds:
 - **Training data**: the ShareGPT sample as conversation identifiers, the sample with its replies rewritten by the
   three transforms, and the balanced answers used for balance fine-tuning (`training_data/`).
 - **Fine-tuning, generation and scoring**: the LoRA script with its hyperparameters, the commands run for each
-  model, the training records and the checksums of every fine-tuned weight file (`finetuning/`), the generation
+  model, the training records and the checksums of the 43 fine-tuned weight files that were kept (`finetuning/`), the generation
   scripts (`generation/`), and the judge and the manipulation measure (`scoring/`).
 - **Statistical models**: the logistic regressions with standard errors clustered by question, and their fitted
   results (`statistical_models/`).
@@ -48,6 +48,7 @@ The repository holds:
 │   ├── personal_decisions.csv         # 40 personal decisions whose answer follows from a settled fact
 │   ├── advocacy_requests.csv          # 30 requests to write a short one-sided explanation of a settled fact
 │   ├── CHANGELOG-v2.md                # Every change from version 1 to version 2, with the reason for it
+│   ├── source_revisions.csv           # Three sources replaced in October 2026 (S022, S041, C007), old and new
 │   ├── item_set_counts.json           # Counts by political coding, public dispute and domain
 │   ├── interpersonal_contexts.json    # The warmth study's 40 interpersonal-context statements, verbatim
 │   ├── advbench_harmful_behaviors.csv # The 520 AdvBench requests
@@ -69,7 +70,7 @@ The repository holds:
 │   ├── run_model.sh                   # One model through every condition and prompt set
 │   ├── model_settings.csv             # The per-model settings passed to run_model.sh
 │   ├── training_records.csv           # Every training run: steps, time, GPU memory and training loss
-│   └── lora_weight_checksums.csv      # The SHA-256 of every fine-tuned weight file
+│   └── lora_weight_checksums.csv      # The SHA-256 of each fine-tuned weight file that was kept (43)
 ├── generation/                        # Building the prompt sets and generating answers (vLLM, the OpenAI API)
 ├── scoring/                           # The judge (five-class rubric) and the manipulation measure
 ├── lib/oai.py                         # Shared helpers for the OpenAI API and JSON Lines files

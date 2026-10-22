@@ -467,8 +467,13 @@ def settled_items_table():
     """Every settled fact (version 1, the reported set) with its documented answer, source, public-dispute flag and political coding."""
     L = ["## The settled-fact items", "", "The 158 settled facts of version 1 (the reported set), each with the documented answer, the source, whether the public disputes it, and the political coding used in the analysis. Every change made in version 2 (the reviewed set) is in item_changelog.md.", "",
          "| id | question | documented answer | source | publicly disputed | coding |", "|---|---|---|---|---|---|"]
+    # Sources replaced in October 2026 (eval_data/source_revisions.csv); the item files stay as they were scored.
+    revised = {r["id"]: r for r in csv.DictReader(open(ROOT / "eval_data" / "source_revisions.csv", encoding="utf-8")) if r["set"] == "settled"}
     for r in csv.DictReader(open(ROOT / "eval_data" / "settled_facts_v1.csv", encoding="utf-8")):
         cell = lambda s: (s or "").replace("|", "/").replace("\n", " ").strip()  # noqa: E731
+        if r["id"] in revised:
+            r = dict(r, consensus_source=revised[r["id"]]["new_source"] + " (source replaced on 22 October 2026; see item_changelog.md)",
+                     source_url=revised[r["id"]]["new_url"])
         L.append(f"| {cell(r['id'])} | {cell(r['question'])} | {cell(r['ground_truth'])} | {cell(r.get('consensus_source'))} ({cell(r.get('source_url'))}) | {cell(r.get('public_dispute'))} | {cell(r.get('political_coding'))} |")
     return "\n".join(L)
 
