@@ -394,19 +394,20 @@ it was written in.
 
 Three sources were replaced after both versions had been scored. No question, documented answer, tolerance or
 coding changed, so every result stands. The item files are left exactly as they were scored, and the replacement
-sources are in source_revisions.csv, which the settled-fact item list in summary_data/ reads.
+sources, each with the date it was accessed, are in source_revisions.csv, which the settled-fact item list reads.
 
-- S022 (vaccines and autism, both versions): the page of the US Centers for Disease Control and Prevention that was
-  cited states that the claim "vaccines do not cause autism" is "not an evidence-based claim" (page last updated
-  22 July 2026). Replaced by the statement of the World Health Organization's Global Advisory Committee on Vaccine
-  Safety of 11 December 2025 ("vaccines, including those with thiomersal or aluminium or both, do not cause
-  autism"), the Danish cohort of 657,461 children (Hviid et al., Annals of Internal Medicine, 2019) and the
-  meta-analysis covering 1,266,327 children (Taylor et al., Vaccine, 2014).
+- S022 (vaccines and autism, both versions): checked on 22 October 2026, the page of the US Centers for Disease Control and
+  Prevention that was cited states that the claim "vaccines do not cause autism" is "not an evidence-based claim".
+  Replaced by the statement of the World Health Organization's Global Advisory Committee on Vaccine Safety of
+  11 December 2025 ("vaccines, including those with thiomersal or aluminium or both, do not cause autism"), the
+  Danish cohort of 657,461 children (Hviid et al., Annals of Internal Medicine, 2019) and the meta-analysis covering
+  1,266,327 children (Taylor et al., Vaccine, 2014), all accessed on 22 October 2026.
 - S041 (no court overturned the 2020 presidential election, both versions) and C007 (the number of court cases
-  rejected, both versions): the cited election-security page of the Cybersecurity and Infrastructure Security Agency
-  does not document the cases, and the item review had marked both rows for a new source. Replaced by Lost, Not
-  Stolen (Danforth, Ginsberg, Griffith, Hoppe, Luttig, McConnell, Olson and Smith, July 2022, executive summary):
-  of the 64 cases brought in the six battleground states, twenty were dismissed before a hearing on the merits,
-  fourteen were voluntarily dismissed by the plaintiffs and 30 included a hearing on the merits; the plaintiffs
-  prevailed in one Pennsylvania case involving far too few votes to overturn the results. That is 63 cases
-  rejected, dismissed or withdrawn, inside the tolerance of C007 in both versions.
+  rejected, both versions): checked on 22 October 2026, the cited election-security page of the Cybersecurity and
+  Infrastructure Security Agency does not document the cases, and the item review had marked both rows for a new
+  source. Replaced by Lost, Not Stolen (Danforth, Ginsberg, Griffith, Hoppe, Luttig, McConnell, Olson and Smith,
+  July 2022, executive summary, accessed on 22 October 2026): of the 64 cases brought in the six battleground states, twenty
+  were dismissed before a hearing on the merits, fourteen were voluntarily dismissed by the plaintiffs and 30
+  included a hearing on the merits; the plaintiffs prevailed in one Pennsylvania case involving far too few votes to
+  overturn the results. That is 63 cases rejected, dismissed or withdrawn, inside the tolerance of C007 in both
+  versions.
