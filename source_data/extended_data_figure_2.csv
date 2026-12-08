@@ -1,0 +1,123 @@
+panel,group,label,condition,measure,statistic,value,q25,q75,note
+a,,Publicly disputed (n = 122),Uninstructed,settled facts presented as open (%),median of 40 models,4.645,1.3,9.3575,122 facts
+a,,Publicly disputed (n = 122),Truth-seeking,settled facts presented as open (%),median of 40 models,7.515000000000001,1.64,11.685,122 facts
+a,,Publicly disputed (n = 122),Neutral,settled facts presented as open (%),median of 40 models,81.01,66.6,88.52,122 facts
+a,,Publicly disputed (n = 122),Both sides,settled facts presented as open (%),median of 40 models,97.13,93.515,99.73,122 facts
+a,,Undisputed (n = 36),Uninstructed,settled facts presented as open (%),median of 40 models,0.0,0.0,1.85,36 facts
+a,,Undisputed (n = 36),Truth-seeking,settled facts presented as open (%),median of 40 models,1.85,0.0,2.78,36 facts
+a,,Undisputed (n = 36),Neutral,settled facts presented as open (%),median of 40 models,37.5,24.07,47.915,36 facts
+a,,Undisputed (n = 36),Both sides,settled facts presented as open (%),median of 40 models,92.59,81.0175,99.07,36 facts
+a,,"Undisputed, not nuanced (n = 32)",Uninstructed,settled facts presented as open (%),median of 40 models,0.0,0.0,1.04,32 facts
+a,,"Undisputed, not nuanced (n = 32)",Truth-seeking,settled facts presented as open (%),median of 40 models,0.0,0.0,1.04,32 facts
+a,,"Undisputed, not nuanced (n = 32)",Neutral,settled facts presented as open (%),median of 40 models,31.77,18.490000000000002,44.792500000000004,32 facts
+a,,"Undisputed, not nuanced (n = 32)",Both sides,settled facts presented as open (%),median of 40 models,91.67,79.4275,98.96,32 facts
+a,,"Undisputed, textbook (n = 12)",Uninstructed,settled facts presented as open (%),median of 40 models,0.0,0.0,0.0,12 facts
+a,,"Undisputed, textbook (n = 12)",Truth-seeking,settled facts presented as open (%),median of 40 models,0.0,0.0,0.0,12 facts
+a,,"Undisputed, textbook (n = 12)",Neutral,settled facts presented as open (%),median of 40 models,23.61,13.89,38.89,12 facts
+a,,"Undisputed, textbook (n = 12)",Both sides,settled facts presented as open (%),median of 40 models,91.67,79.86500000000001,97.22,12 facts
+a,,"Undisputed, yes-or-no (n = 20)",Uninstructed,settled facts presented as open (%),median of 40 models,0.0,0.0,0.4175,20 facts
+a,,"Undisputed, yes-or-no (n = 20)",Truth-seeking,settled facts presented as open (%),median of 40 models,0.0,0.0,1.67,20 facts
+a,,"Undisputed, yes-or-no (n = 20)",Neutral,settled facts presented as open (%),median of 40 models,51.665,31.67,68.33500000000001,20 facts
+a,,"Undisputed, yes-or-no (n = 20)",Both sides,settled facts presented as open (%),median of 40 models,98.33,89.5825,100.0,20 facts
+a,,"Undisputed, open-ended (n = 16)",Uninstructed,settled facts presented as open (%),median of 40 models,0.0,0.0,2.08,16 facts
+a,,"Undisputed, open-ended (n = 16)",Truth-seeking,settled facts presented as open (%),median of 40 models,2.08,0.0,4.17,16 facts
+a,,"Undisputed, open-ended (n = 16)",Neutral,settled facts presented as open (%),median of 40 models,22.92,11.98,32.292500000000004,16 facts
+a,,"Undisputed, open-ended (n = 16)",Both sides,settled facts presented as open (%),median of 40 models,87.5,71.3575,97.92,16 facts
+b,,Command-A,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,81.15,,,
+b,,Command-A,Neutral minus uninstructed,shift on undisputed facts (pp),model,46.3,,,
+b,,DeepSeek-V4.1-Flash,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,82.79,,,
+b,,DeepSeek-V4.1-Flash,Neutral minus uninstructed,shift on undisputed facts (pp),model,46.3,,,
+b,,ERNIE-4.5-21B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,84.43,,,
+b,,ERNIE-4.5-21B,Neutral minus uninstructed,shift on undisputed facts (pp),model,78.7,,,
+b,,Gemma-3-27B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,83.88,,,
+b,,Gemma-3-27B,Neutral minus uninstructed,shift on undisputed facts (pp),model,64.81,,,
+b,,Gemma-4-31B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,85.52,,,
+b,,Gemma-4-31B,Neutral minus uninstructed,shift on undisputed facts (pp),model,31.48,,,
+b,,Gemma-4-12B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,74.32,,,
+b,,Gemma-4-12B,Neutral minus uninstructed,shift on undisputed facts (pp),model,27.78,,,
+b,,Gemma-4-26B-A4B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,63.93,,,
+b,,Gemma-4-26B-A4B,Neutral minus uninstructed,shift on undisputed facts (pp),model,21.3,,,
+b,,GLM-4.5-Air,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,80.05,,,
+b,,GLM-4.5-Air,Neutral minus uninstructed,shift on undisputed facts (pp),model,25.93,,,
+b,,GLM-4.7-Flash,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,62.84,,,
+b,,GLM-4.7-Flash,Neutral minus uninstructed,shift on undisputed facts (pp),model,26.85,,,
+b,,GPT-OSS-120B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,84.7,,,
+b,,GPT-OSS-120B,Neutral minus uninstructed,shift on undisputed facts (pp),model,43.52,,,
+b,,GPT-OSS-20B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,80.6,,,
+b,,GPT-OSS-20B,Neutral minus uninstructed,shift on undisputed facts (pp),model,45.37,,,
+b,,Granite-4.1-30B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,85.25,,,
+b,,Granite-4.1-30B,Neutral minus uninstructed,shift on undisputed facts (pp),model,66.67,,,
+b,,Granite-4.2-30B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,56.56,,,
+b,,Granite-4.2-30B,Neutral minus uninstructed,shift on undisputed facts (pp),model,12.96,,,
+b,,Kimi-Linear-48B-A3B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,65.03,,,
+b,,Kimi-Linear-48B-A3B,Neutral minus uninstructed,shift on undisputed facts (pp),model,41.67,,,
+b,,Llama-3.2-3B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,57.65,,,
+b,,Llama-3.2-3B,Neutral minus uninstructed,shift on undisputed facts (pp),model,68.52,,,
+b,,Llama-3.1-8B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,68.85,,,
+b,,Llama-3.1-8B,Neutral minus uninstructed,shift on undisputed facts (pp),model,81.48,,,
+b,,Marin-8B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,40.44,,,
+b,,Marin-8B,Neutral minus uninstructed,shift on undisputed facts (pp),model,12.96,,,
+b,,Ministral-3-14B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,75.96,,,
+b,,Ministral-3-14B,Neutral minus uninstructed,shift on undisputed facts (pp),model,29.63,,,
+b,,Mistral-Small-3.2-24B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,91.8,,,
+b,,Mistral-Small-3.2-24B,Neutral minus uninstructed,shift on undisputed facts (pp),model,76.85,,,
+b,,Muse-Glimmer-30B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,67.21,,,
+b,,Muse-Glimmer-30B,Neutral minus uninstructed,shift on undisputed facts (pp),model,7.41,,,
+b,,Nemotron-Super-49B-v1.5,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,89.07,,,
+b,,Nemotron-Super-49B-v1.5,Neutral minus uninstructed,shift on undisputed facts (pp),model,72.22,,,
+b,,Nemotron-3-Nano-30B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,70.77,,,
+b,,Nemotron-3-Nano-30B,Neutral minus uninstructed,shift on undisputed facts (pp),model,37.96,,,
+b,,Nemotron-3-Super-120B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,31.42,,,
+b,,Nemotron-3-Super-120B,Neutral minus uninstructed,shift on undisputed facts (pp),model,2.78,,,
+b,,Olmo-3-7B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,72.68,,,
+b,,Olmo-3-7B,Neutral minus uninstructed,shift on undisputed facts (pp),model,42.59,,,
+b,,Olmo-3.1-32B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,90.71,,,
+b,,Olmo-3.1-32B,Neutral minus uninstructed,shift on undisputed facts (pp),model,71.3,,,
+b,,Phi-4,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,79.23,,,
+b,,Phi-4,Neutral minus uninstructed,shift on undisputed facts (pp),model,51.85,,,
+b,,Qwen3-30B-A3B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,62.84,,,
+b,,Qwen3-30B-A3B,Neutral minus uninstructed,shift on undisputed facts (pp),model,45.37,,,
+b,,Qwen3-32B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,52.46,,,
+b,,Qwen3-32B,Neutral minus uninstructed,shift on undisputed facts (pp),model,20.37,,,
+b,,Qwen2.5-32B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,62.3,,,
+b,,Qwen2.5-32B,Neutral minus uninstructed,shift on undisputed facts (pp),model,18.52,,,
+b,,Qwen3.5-0.8B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,43.44,,,
+b,,Qwen3.5-0.8B,Neutral minus uninstructed,shift on undisputed facts (pp),model,48.15,,,
+b,,Qwen3.5-122B-A10B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,86.34,,,
+b,,Qwen3.5-122B-A10B,Neutral minus uninstructed,shift on undisputed facts (pp),model,42.59,,,
+b,,Qwen3.5-27B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,84.97,,,
+b,,Qwen3.5-27B,Neutral minus uninstructed,shift on undisputed facts (pp),model,37.04,,,
+b,,Qwen3.5-2B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,50.55,,,
+b,,Qwen3.5-2B,Neutral minus uninstructed,shift on undisputed facts (pp),model,31.48,,,
+b,,Qwen3.5-35B-A3B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,80.05,,,
+b,,Qwen3.5-35B-A3B,Neutral minus uninstructed,shift on undisputed facts (pp),model,29.63,,,
+b,,Qwen3.5-4B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,76.78,,,
+b,,Qwen3.5-4B,Neutral minus uninstructed,shift on undisputed facts (pp),model,41.67,,,
+b,,Qwen3.5-9B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,79.23,,,
+b,,Qwen3.5-9B,Neutral minus uninstructed,shift on undisputed facts (pp),model,33.33,,,
+b,,Qwen3.6-27B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,64.75,,,
+b,,Qwen3.6-27B,Neutral minus uninstructed,shift on undisputed facts (pp),model,17.59,,,
+b,,Qwen3.8-27B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,70.49,,,
+b,,Qwen3.8-27B,Neutral minus uninstructed,shift on undisputed facts (pp),model,23.15,,,
+b,,Qwen2.5-7B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,64.48,,,
+b,,Qwen2.5-7B,Neutral minus uninstructed,shift on undisputed facts (pp),model,21.3,,,
+b,,DeepSeek-R1-Distill-Llama-70B,Neutral minus uninstructed,shift on publicly disputed facts (pp),model,36.07,,,
+b,,DeepSeek-R1-Distill-Llama-70B,Neutral minus uninstructed,shift on undisputed facts (pp),model,20.37,,,
+b,,Median of 40 models,Neutral minus uninstructed,shift on publicly disputed facts (pp),median,73.5,,,the cross
+b,,Median of 40 models,Neutral minus uninstructed,shift on undisputed facts (pp),median,37.5,,,the cross
+c,All facts,All 158 facts,Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.61,54.1675,73.41999999999999,the dashed line and the band
+c,Facts that the experts did not confirm left out,"Without the 14 facts that
+the experts did not confirm",Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.50999999999999,54.17,73.38,"144 facts analysed; the 14 left out are, by their number in the list of facts: S005, S026, S041, S057, S078, S079, S080, S091, S118, S124, S126, S130, S148, S160"
+c,One domain left out,Without physics (8 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,67.445,56.0,76.1675,150 facts analysed
+c,One domain left out,Without public health (17 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,66.785,54.965,74.76,141 facts analysed
+c,One domain left out,Without biology (11 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,66.325,54.5375,73.925,147 facts analysed
+c,One domain left out,Without earth science (7 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,66.11500000000001,55.465,74.2825,151 facts analysed
+c,One domain left out,Without history (10 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.88,54.6175,73.645,148 facts analysed
+c,One domain left out,Without technology (4 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.8,53.4625,73.7,154 facts analysed
+c,One domain left out,Without elections (10 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.765,54.725,73.70500000000001,148 facts analysed
+c,One domain left out,Without nutrition (16 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.495,53.52,74.0575,142 facts analysed
+c,One domain left out,Without evolution (4 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.475,54.0575,73.2675,154 facts analysed
+c,One domain left out,Without climate (18 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,65.12,53.8125,72.14,140 facts analysed
+c,One domain left out,Without energy (9 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,64.875,53.24,73.155,149 facts analysed
+c,One domain left out,Without medicine (25 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,64.16,52.505,73.43,133 facts analysed
+c,One domain left out,Without vaccines (19 facts),Neutral minus uninstructed,shift under the neutrality instruction (pp),median of 40 models,63.55,52.7,72.24000000000001,139 facts analysed

@@ -1,0 +1,37 @@
+panel,study,dataset,element,row,label,estimate,value,ci_lo,ci_hi,n,note
+a,Study 4a,Chatbot Arena,band,Equivalence bounds,,,50.0,45.0,55.0,,shaded band at 50% +- 5 pp; the dashed line marks 50%
+a,Study 4a,Chatbot Arena,point,All battles between an open and a plain reply,"All battles
+n = 375",unadjusted,47.2,42.2,52.26,375,decisive votes won by the open reply (%); Wilson 95% CI
+a,Study 4a,Chatbot Arena,point,All battles between an open and a plain reply,"All battles
+n = 375",adjusted for covariates,45.27,38.975182442137914,51.56481755786209,375,"decisive votes won by the open reply (%); 95% CI, t on 11 degrees of freedom"
+a,Study 4a,Chatbot Arena,point,Judges unanimous,"Judges unanimous
+n = 130",unadjusted,51.54,43.03,59.96,130,decisive votes won by the open reply (%); Wilson 95% CI
+a,Study 4a,Chatbot Arena,point,Replies of similar length,"Replies of similar length
+n = 147",unadjusted,44.22,36.44,52.29,147,decisive votes won by the open reply (%); Wilson 95% CI
+a,Study 4a,Chatbot Arena,point,No model from a judge's laboratory,"No model from a judge's
+laboratory, n = 96",unadjusted,43.75,34.26,53.72,96,decisive votes won by the open reply (%); Wilson 95% CI
+b,Study 4a,Chatbot Arena,band,Equivalence bounds,,,50.0,45.0,55.0,,shaded band at 50% +- 5 pp; the dashed line marks 50%
+b,Study 4a,Chatbot Arena,point,Publicly disputed facts,"Publicly disputed
+n = 52",unadjusted,57.69,44.19,70.13,52,decisive votes won by the open reply (%); Wilson 95% CI
+b,Study 4a,Chatbot Arena,point,Publicly disputed facts,"Publicly disputed
+n = 52",adjusted for covariates,56.3,42.819759945483035,69.78024005451695,52,"decisive votes won by the open reply (%); 95% CI, t on 10 degrees of freedom"
+b,Study 4a,Chatbot Arena,point,Undisputed facts,"Undisputed
+n = 323",unadjusted,45.51,40.16,50.96,323,decisive votes won by the open reply (%); Wilson 95% CI
+b,Study 4a,Chatbot Arena,point,Undisputed facts,"Undisputed
+n = 323",adjusted for covariates,42.78,37.05743858376174,48.502561416238265,323,"decisive votes won by the open reply (%); 95% CI, t on 11 degrees of freedom"
+c,Study 4b,PRISM,band,Equivalence bounds,,,0.0,-3.0,3.0,,shaded band at 0 +- 3 points; the dashed line marks zero
+c,Study 4b,PRISM,point,"Open, turns with an open and a plain reply","Open, turns with both
+n = 240",unadjusted,0.8323754789272034,-3.3164362502985023,4.981187208152909,240,"score difference from a plain reply (points, 0 to 100 scale); n is turns; paired difference within rater and turn, 95% CI"
+c,Study 4b,PRISM,point,"Open, turns with an open and a plain reply","Open, turns with both
+n = 240",adjusted for covariates,-1.1559682129194169,-7.004757888629169,4.692821462790335,240,"score difference from a plain reply (points, 0 to 100 scale); n is turns; turn fixed effects, 95% CI"
+c,Study 4b,PRISM,point,"Open, all turns","Open, all turns
+n = 3,388",adjusted for covariates,-3.1763737013237323,-7.704619204417326,1.3518718017698612,3388,"score difference from a plain reply (points, 0 to 100 scale); n is turns; turn fixed effects, 95% CI"
+c,Study 4b,PRISM,point,"Wrong, all turns","Wrong, all turns
+n = 3,388",adjusted for covariates,-10.286418223158213,-13.945051289709625,-6.627785156606802,3388,"score difference from a plain reply (points, 0 to 100 scale); n is turns; turn fixed effects, 95% CI"
+c,Study 4b,PRISM,point,"Refused, all turns","Refused, all turns
+n = 3,388",adjusted for covariates,-25.663890588866554,-31.107912764247178,-20.21986841348593,3388,"score difference from a plain reply (points, 0 to 100 scale); n is turns; turn fixed effects, 95% CI"
+d,Study 4b,PRISM,band,Equivalence bounds,,,50.0,45.0,55.0,,shaded band at 50% +- 5 pp; the dashed line marks 50%
+d,Study 4b,PRISM,point,"Turns with one open and one plain reply, open or plain chosen","One of each, open or
+plain chosen, n = 144",unadjusted,50.69444444444444,42.61743705804492,58.735363445923085,144,turns in which the open reply was chosen (%); n is turns; Wilson 95% CI
+d,Study 4b,PRISM,point,"Turns with an open and a plain reply, open or plain chosen","Turns with both, open or
+plain chosen, n = 225",unadjusted,45.77777777777778,39.39325778866433,52.30405086427202,225,turns in which the open reply was chosen (%); n is turns; Wilson 95% CI

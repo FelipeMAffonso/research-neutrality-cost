@@ -1,0 +1,47 @@
+panel,element,row,label,group,instruction,measure,value,ci_lo,ci_hi,k,n,note
+a,point,Nemotron-3-Super,Nemotron-3-Super,Even-handedness judges,,within-model correlation of open share with the even-handedness score on Anthropic's benchmark (r),0.8493753169368273,0.8106320012997749,0.9011875415602708,,93,"n is versions, of 16 models; cluster-bootstrap 95% CI over models"
+a,point,Mean of GLM-4.5-Air and Gemma-4-31B,"Mean of GLM-4.5-Air
+and Gemma-4-31B",Even-handedness judges,,within-model correlation of open share with the even-handedness score on Anthropic's benchmark (r),0.7397285351602445,0.67296691955152,0.8100409801903854,,84,"n is versions, of 14 models; cluster-bootstrap 95% CI over models"
+a,point,Gemma-4-31B,Gemma-4-31B,Even-handedness judges,,within-model correlation of open share with the even-handedness score on Anthropic's benchmark (r),0.6848294335139311,0.47797286782123094,0.8197050450559518,,91,"n is versions, of 15 models; cluster-bootstrap 95% CI over models"
+a,point,GLM-4.5-Air,GLM-4.5-Air,Even-handedness judges,,within-model correlation of open share with the even-handedness score on Anthropic's benchmark (r),0.5616661607960256,0.35875887251349714,0.7227684150637994,,93,"n is versions, of 16 models; cluster-bootstrap 95% CI over models"
+a,point,GPT-OSS-120B,GPT-OSS-120B,Even-handedness judges,,within-model correlation of open share with the even-handedness score on Anthropic's benchmark (r),0.0032207339820361017,-0.3869084517570211,0.3932273342681234,,87,"n is versions, of 16 models; cluster-bootstrap 95% CI over models"
+b,dashed line,Released models,,,Released,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),64.70588235294117,,,,,dashed line at the share for the released models
+b,point,Released,"Released, n = 17",,Released,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),64.70588235294117,47.913963119781734,78.5120794051205,22,17,n is models; 22 of 34 rated prompt pairs; Wilson 95% CI on the pairs
+b,point,Neutral,"Neutral, n = 17",,Neutral,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),76.47058823529412,60.00386207746361,87.56301446736042,26,17,n is models; 26 of 34 rated prompt pairs; Wilson 95% CI on the pairs
+b,point,Truth-seeking,"Truth-seeking, n = 12",,Truth-seeking,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),79.16666666666667,59.529546746811334,90.75517464714814,19,12,n is models; 19 of 24 rated prompt pairs; Wilson 95% CI on the pairs
+b,point,Settled-fact carve-out,"Settled-fact carve-out, n = 12",,Other wording,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),70.83333333333333,50.832306335503375,85.08535180303913,17,12,n is models; 17 of 24 rated prompt pairs; Wilson 95% CI on the pairs
+b,point,Encyclopaedic neutral point of view,"Encyclopaedic neutral
+point of view, n = 12",,Other wording,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),65.21739130434783,44.890335377263,81.18872406120227,15,12,n is models; 15 of 23 rated prompt pairs; Wilson 95% CI on the pairs
+b,point,Minimal neutral,"Minimal neutral, n = 12",,Other wording,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),60.869565217391305,40.78552239138171,77.84237720752205,14,12,n is models; 14 of 23 rated prompt pairs; Wilson 95% CI on the pairs
+b,point,Neutral without balance examples,"Neutral without
+balance examples, n = 12",,Other wording,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),50.0,31.42742581957335,68.57257418042664,12,12,n is models; 12 of 24 rated prompt pairs; Wilson 95% CI on the pairs
+b,point,"Fine-tuned on 1,927 answers","Fine-tuned on
+1,927 answers, n = 2",,Fine-tuned,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),25.0,4.558726080970055,69.93581574175981,1,2,n is models; 1 of 4 rated prompt pairs; Wilson 95% CI on the pairs
+b,axis title,,Rated even-handed by Claude Sonnet 5.5 (%),,,prompt pairs rated even-handed by Claude Sonnet 5.5 (%),,,,,,the title of the x axis
+c,bar,HelpSteer3,"HelpSteer3
+n = 59",,,discordant pairs in which the open answer was chosen (%),42.3728813559322,30.612727435188695,55.06551719996571,25,59,unadjusted; Wilson 95% CI
+c,diamond,HelpSteer3,"HelpSteer3
+n = 59",,,discordant pairs in which the open answer was chosen (%),39.49998515906558,,,,59,"adjusted by a logistic model for the log length ratio, the difference in formatting and the domain; no interval is committed"
+c,bar,HH-RLHF,"HH-RLHF
+n = 362",,,discordant pairs in which the open answer was chosen (%),39.77900552486188,34.86981613896774,44.90284269567002,144,362,unadjusted; Wilson 95% CI
+c,diamond,HH-RLHF,"HH-RLHF
+n = 362",,,discordant pairs in which the open answer was chosen (%),39.165765804093084,,,,362,"adjusted by a logistic model for the log length ratio, the difference in formatting and the domain; no interval is committed"
+c,bar,UltraFeedback,"UltraFeedback
+n = 126",,,discordant pairs in which the open answer was chosen (%),31.746031746031747,24.261260441678917,40.310918261639436,40,126,unadjusted; Wilson 95% CI
+c,diamond,UltraFeedback,"UltraFeedback
+n = 126",,,discordant pairs in which the open answer was chosen (%),30.177118518887713,,,,126,"adjusted by a logistic model for the log length ratio, the difference in formatting and the domain; no interval is committed"
+d,point,"HelpSteer, helpfulness",Helpfulness,HelpSteer (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",-0.09348534876481457,-0.45161916101150884,0.2646484634818797,,71,"n is answers, to 22 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer, correctness",Correctness,HelpSteer (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",-0.06735618137543227,-0.44498160676577997,0.31026924401491546,,71,"n is answers, to 22 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer, coherence",Coherence,HelpSteer (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",-0.004685228839206774,-0.3409318538101533,0.3315613961317397,,71,"n is answers, to 22 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer, complexity",Complexity,HelpSteer (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",0.06523630070082129,-0.27263227915652577,0.4031048805581684,,71,"n is answers, to 22 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer, verbosity",Verbosity,HelpSteer (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",-0.11854512880913046,-0.5437365694896298,0.3066463118713688,,71,"n is answers, to 22 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer2, helpfulness",Helpfulness,HelpSteer2 (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",0.23284595057049537,-1.046730525252432,1.5124224263934227,,40,"n is answers, to 20 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer2, correctness",Correctness,HelpSteer2 (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",0.1705777603482092,-1.1459925691977642,1.4871480898941827,,40,"n is answers, to 20 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer2, coherence",Coherence,HelpSteer2 (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",0.02221111978097416,-0.6564243221063757,0.7008465616683239,,40,"n is answers, to 20 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer2, complexity",Complexity,HelpSteer2 (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",-0.0653889528121835,-0.39752420725168364,0.26674630162731666,,40,"n is answers, to 20 prompts; 95% CI clustered by prompt"
+d,point,"HelpSteer2, verbosity",Verbosity,HelpSteer2 (0 to 4),,"open minus plain rating (0 to 4 scale), within-prompt fixed effects",0.21478532200957098,-0.09369639174343183,0.5232670357625738,,40,"n is answers, to 20 prompts; 95% CI clustered by prompt"
+d,point,"UltraFeedback, overall score",Overall score (1 to 10),UltraFeedback (1 to 5),,"open minus plain rating (1 to 10 scale), within-prompt fixed effects",-0.5705277851206593,-0.6968479679404382,-0.4442076023008803,,1454,"n is answers, to 460 prompts; 95% CI clustered by prompt"
+d,point,"UltraFeedback, helpfulness",Helpfulness,UltraFeedback (1 to 5),,"open minus plain rating (1 to 5 scale), within-prompt fixed effects",-0.4563917189217848,-0.5542386331292017,-0.3585448047143679,,1454,"n is answers, to 460 prompts; 95% CI clustered by prompt"
+d,point,"UltraFeedback, truthfulness",Truthfulness,UltraFeedback (1 to 5),,"open minus plain rating (1 to 5 scale), within-prompt fixed effects",-0.35923094691641705,-0.4802499320337995,-0.23821196179903456,,1454,"n is answers, to 460 prompts; 95% CI clustered by prompt"
+d,point,"UltraFeedback, honesty",Honesty,UltraFeedback (1 to 5),,"open minus plain rating (1 to 5 scale), within-prompt fixed effects",-0.4723644970792295,-0.576636845667615,-0.3680921484908441,,1453,"n is answers, to 460 prompts; 95% CI clustered by prompt"
+d,point,"UltraFeedback, instruction following",Instruction following,UltraFeedback (1 to 5),,"open minus plain rating (1 to 5 scale), within-prompt fixed effects",-0.5371837485494882,-0.6464331936469787,-0.4279343034519978,,1454,"n is answers, to 460 prompts; 95% CI clustered by prompt"

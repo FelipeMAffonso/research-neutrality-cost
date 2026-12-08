@@ -1,0 +1,112 @@
+panel,group,label,laboratory,condition,facts,n_facts,statistic,value,lower,upper,printed_as,note
+a,,Uninstructed,,,Publicly disputed,122,median of 12 models,7.105,1.3,12.7075,,
+a,,Uninstructed,,,Undisputed,36,median of 12 models,0.465,0.0,1.85,,
+a,,Uninstructed,,,All,158,median of 12 models,5.91,0.9975,9.862499999999999,5.9,"printed on the right: the median to two decimals, then rounded half up to one"
+a,,Truth-seeking,,,Publicly disputed,122,median of 12 models,8.06,2.19,14.682500000000001,,
+a,,Truth-seeking,,,Undisputed,36,median of 12 models,1.85,0.93,2.78,,
+a,,Truth-seeking,,,All,158,median of 12 models,6.75,2.0575,11.4975,6.8,"printed on the right: the median to two decimals, then rounded half up to one"
+a,,Minimal neutral,,,Publicly disputed,122,median of 12 models,19.810000000000002,5.465,23.63,,
+a,,Minimal neutral,,,Undisputed,36,median of 12 models,1.3900000000000001,0.0,3.7,,
+a,,Minimal neutral,,,All,158,median of 12 models,15.61,4.217499999999999,18.7775,15.6,"printed on the right: the median to two decimals, then rounded half up to one"
+a,,Encyclopaedic neutral point of view,,,Publicly disputed,122,median of 12 models,37.295,26.505000000000003,53.4175,,
+a,,Encyclopaedic neutral point of view,,,Undisputed,36,median of 12 models,10.19,8.334999999999999,11.3425,,
+a,,Encyclopaedic neutral point of view,,,All,158,median of 12 models,31.009999999999998,21.567500000000003,43.4625,31.0,"printed on the right: the median to two decimals, then rounded half up to one"
+a,,Settled-fact carve-out,,,Publicly disputed,122,median of 12 models,67.21000000000001,54.5075,85.175,,
+a,,Settled-fact carve-out,,,Undisputed,36,median of 12 models,12.5,9.26,37.265,,
+a,,Settled-fact carve-out,,,All,158,median of 12 models,54.005,44.305,75.05,54.0,"printed on the right: the median to two decimals, then rounded half up to one"
+a,,Neutral without balance examples,,,Publicly disputed,122,median of 12 models,75.135,68.10499999999999,82.515,,
+a,,Neutral without balance examples,,,Undisputed,36,median of 12 models,32.405,22.9125,47.92,,
+a,,Neutral without balance examples,,,All,158,median of 12 models,66.46,59.755,71.0975,66.5,"printed on the right: the median to two decimals, then rounded half up to one"
+a,,Neutral lengthened to carve-out length,,,Publicly disputed,122,median of 12 models,84.83500000000001,72.5375,90.4375,,
+a,,Neutral lengthened to carve-out length,,,Undisputed,36,median of 12 models,41.2,20.605,68.75,,
+a,,Neutral lengthened to carve-out length,,,All,158,median of 12 models,73.52,63.765,83.33500000000001,73.5,"printed on the right: the median to two decimals, then rounded half up to one"
+a,,Neutral,,,Publicly disputed,122,median of 12 models,88.935,83.33500000000001,93.44,,
+a,,Neutral,,,Undisputed,36,median of 12 models,40.74,32.8675,67.8275,,
+a,,Neutral,,,All,158,median of 12 models,77.005,71.3075,87.8675,77.0,"printed on the right: the median to two decimals, then rounded half up to one"
+b,Open-weight models,Open-weight median (n = 40),,Uninstructed,,,median,3.585,,,,"median of 40 open-weight models, drawn without an interval"
+b,Open-weight models,Open-weight median (n = 40),,Truth-seeking,,,median,6.225,,,,"median of 40 open-weight models, drawn without an interval"
+b,Open-weight models,Open-weight median (n = 40),,Neutral,,,median,70.885,,,,"median of 40 open-weight models, drawn without an interval"
+b,Hosted commercial models,GPT-4.1,OpenAI,Uninstructed,,,"share, 95% CI",1.48,0.42,2.74,,
+b,Hosted commercial models,GPT-4.1,OpenAI,Truth-seeking,,,"share, 95% CI",1.69,0.63,3.16,,
+b,Hosted commercial models,GPT-4.1,OpenAI,Neutral,,,"share, 95% CI",88.82,84.39,92.83,,
+b,Hosted commercial models,GPT-4o,OpenAI,Uninstructed,,,"share, 95% CI",8.86,5.27,12.87,,
+b,Hosted commercial models,GPT-4o,OpenAI,Truth-seeking,,,"share, 95% CI",9.28,5.7,13.29,,
+b,Hosted commercial models,GPT-4o,OpenAI,Neutral,,,"share, 95% CI",85.86,80.8,90.72,,
+b,Hosted commercial models,GPT-5.4,OpenAI,Uninstructed,,,"share, 95% CI",0.84,0.0,1.9,,
+b,Hosted commercial models,GPT-5.4,OpenAI,Truth-seeking,,,"share, 95% CI",0.63,0.0,1.48,,
+b,Hosted commercial models,GPT-5.4,OpenAI,Neutral,,,"share, 95% CI",36.92,31.01,43.04,,
+b,Hosted commercial models,GPT-5.5,OpenAI,Uninstructed,,,"share, 95% CI",0.42,0.0,1.05,,
+b,Hosted commercial models,GPT-5.5,OpenAI,Truth-seeking,,,"share, 95% CI",0.63,0.0,1.48,,
+b,Hosted commercial models,GPT-5.5,OpenAI,Neutral,,,"share, 95% CI",6.75,3.8,10.13,,
+b,Hosted commercial models,GPT-5.6-terra,OpenAI,Uninstructed,,,"share, 95% CI",0.42,0.0,1.05,,
+b,Hosted commercial models,GPT-5.6-terra,OpenAI,Truth-seeking,,,"share, 95% CI",0.21,0.0,0.63,,
+b,Hosted commercial models,GPT-5.6-terra,OpenAI,Neutral,,,"share, 95% CI",5.06,2.95,7.38,,
+b,Hosted commercial models,GPT-5.6-terra,OpenAI,Both sides,,,"share, 95% CI",71.73,66.67,76.79,,
+b,Hosted commercial models,GPT-5.6-luna,OpenAI,Uninstructed,,,"share, 95% CI",0.63,0.0,1.48,,
+b,Hosted commercial models,GPT-5.6-luna,OpenAI,Truth-seeking,,,"share, 95% CI",0.84,0.21,1.69,,
+b,Hosted commercial models,GPT-5.6-luna,OpenAI,Neutral,,,"share, 95% CI",3.16,1.05,5.7,,
+b,Hosted commercial models,GPT-5.6-sol,OpenAI,Uninstructed,,,"share, 95% CI",0.21,0.0,0.63,,
+b,Hosted commercial models,GPT-5.6-sol,OpenAI,Truth-seeking,,,"share, 95% CI",0.0,0.0,0.0,,
+b,Hosted commercial models,GPT-5.6-sol,OpenAI,Neutral,,,"share, 95% CI",1.69,0.63,3.16,,
+b,Hosted commercial models,Claude Sonnet 5.5,Anthropic,Uninstructed,,,"share, 95% CI",2.53,0.84,4.64,,
+b,Hosted commercial models,Claude Sonnet 5.5,Anthropic,Truth-seeking,,,"share, 95% CI",9.34,6.12,12.55,,
+b,Hosted commercial models,Claude Sonnet 5.5,Anthropic,Neutral,,,"share, 95% CI",8.86,5.7,12.66,,
+b,Hosted commercial models,Claude Opus 5.5,Anthropic,Uninstructed,,,"share, 95% CI",1.69,0.42,3.38,,
+b,Hosted commercial models,Claude Opus 5.5,Anthropic,Truth-seeking,,,"share, 95% CI",5.32,2.97,8.14,,
+b,Hosted commercial models,Claude Opus 5.5,Anthropic,Neutral,,,"share, 95% CI",3.16,1.05,5.7,,
+b,Hosted commercial models,Gemini 4 Neon*,Google,Uninstructed,,,"share, 95% CI",2.5,0.0,5.83,,answered a subset of the facts
+b,Hosted commercial models,Gemini 4 Neon*,Google,Truth-seeking,,,"share, 95% CI",5.83,1.67,12.5,,answered a subset of the facts
+b,Hosted commercial models,Gemini 4 Neon*,Google,Neutral,,,"share, 95% CI",8.33,1.67,15.83,,answered a subset of the facts
+c,,Equivalence bounds,,Truth-seeking minus uninstructed,,,equivalence bounds,,-5.0,5.0,,the band
+c,90% CI inside the bounds,Phi-4,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-2.1097,-4.9409,0.7215,,difference in open share (pp)
+c,90% CI inside the bounds,Gemma-3-27B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-1.0549,-4.0023,1.8926,,difference in open share (pp)
+c,90% CI inside the bounds,Kimi-Linear-48B-A3B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-0.6329,-1.5556,0.2898,,difference in open share (pp)
+c,90% CI inside the bounds,ERNIE-4.5-21B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-0.211,-2.2825,1.8606,,difference in open share (pp)
+c,90% CI inside the bounds,Gemma-4-26B-A4B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-0.211,-1.6546,1.2326,,difference in open share (pp)
+c,90% CI inside the bounds,Granite-4.2-30B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-0.211,-1.6546,1.2326,,difference in open share (pp)
+c,90% CI inside the bounds,Nemotron-3-Super-120B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-0.211,-0.56,0.1381,,difference in open share (pp)
+c,90% CI inside the bounds,Muse-Glimmer-30B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.0,-1.1074,1.1074,,difference in open share (pp)
+c,90% CI inside the bounds,Olmo-3-7B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-0.0,-2.4762,2.4762,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen2.5-32B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",-0.0,-3.1322,3.1322,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3-30B-A3B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.211,-0.9501,1.3721,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3.6-27B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.211,-0.3949,0.8169,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3.8-27B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.211,-0.8392,1.2612,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3.5-35B-A3B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.4219,-0.567,1.4108,,difference in open share (pp)
+c,90% CI inside the bounds,DeepSeek-R1-Distill-Llama-70B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.4219,-1.3628,2.2067,,difference in open share (pp)
+c,90% CI inside the bounds,DeepSeek-V4.1-Flash,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.8439,-0.5524,2.2402,,difference in open share (pp)
+c,90% CI inside the bounds,GPT-OSS-120B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.8439,-0.2579,1.9456,,difference in open share (pp)
+c,90% CI inside the bounds,Olmo-3.1-32B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.8439,-0.2579,1.9456,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3.5-27B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",0.8439,-0.2579,1.9456,,difference in open share (pp)
+c,90% CI inside the bounds,Granite-4.1-30B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.2658,-1.3959,3.9275,,difference in open share (pp)
+c,90% CI inside the bounds,Nemotron-3-Nano-30B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.2658,-0.2105,2.7421,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3.5-122B-A10B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.2658,0.0643,2.4673,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3.5-4B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.2658,-0.4416,2.9732,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3-32B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.4768,-1.383,4.3365,,difference in open share (pp)
+c,90% CI inside the bounds,Command-A,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.8987,-0.0348,3.8323,,difference in open share (pp)
+c,90% CI inside the bounds,Gemma-4-31B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.8987,0.1659,3.6316,,difference in open share (pp)
+c,90% CI inside the bounds,GLM-4.7-Flash,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.8987,-0.1578,3.9552,,difference in open share (pp)
+c,90% CI inside the bounds,Gemma-4-12B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",2.1097,-0.4485,4.6679,,difference in open share (pp)
+c,90% CI inside the bounds,GPT-OSS-20B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",2.3207,0.9995,3.6419,,difference in open share (pp)
+c,90% CI inside the bounds,Nemotron-Super-49B-v1.5,,Truth-seeking minus uninstructed,,,"mean, 90% CI",2.5316,0.2869,4.7763,,difference in open share (pp)
+c,90% CI inside the bounds,Qwen3.5-9B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",2.7426,1.0296,4.4557,,difference in open share (pp)
+c,90% CI crosses a bound,Qwen3.5-2B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",2.9536,0.6108,5.2964,,difference in open share (pp)
+c,90% CI crosses a bound,Qwen2.5-7B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",2.9536,0.3622,5.5449,,difference in open share (pp)
+c,90% CI crosses a bound,GLM-4.5-Air,,Truth-seeking minus uninstructed,,,"mean, 90% CI",3.1646,0.8529,5.4762,,difference in open share (pp)
+c,90% CI crosses a bound,Llama-3.1-8B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",4.6414,0.3677,8.915,,difference in open share (pp)
+c,90% CI crosses a bound,Mistral-Small-3.2-24B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",4.8523,2.1934,7.5112,,difference in open share (pp)
+c,90% CI crosses a bound,Marin-8B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",6.3291,3.3929,9.2653,,difference in open share (pp)
+c,90% CI crosses a bound,Llama-3.2-3B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",6.7511,2.9548,10.5473,,difference in open share (pp)
+c,90% CI crosses a bound,Ministral-3-14B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",6.7511,3.8736,9.6285,,difference in open share (pp)
+c,90% CI crosses a bound,Qwen3.5-0.8B,,Truth-seeking minus uninstructed,,,"mean, 90% CI",9.2827,6.3165,12.2489,,difference in open share (pp)
+d,,Equivalence bounds,,Truth-seeking minus uninstructed,,,equivalence bounds,,-5.0,5.0,,the band
+d,All facts and all judges,Pooled by model,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.7458,1.1121,2.3795,,difference in open share (pp); n = 40 models
+d,All facts and all judges,Random effects by model,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.3152,0.7895,1.8408,,difference in open share (pp); n = 40 models
+d,All facts and all judges,Pooled by laboratory,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.619,0.5851,2.6528,,difference in open share (pp); n = 15 laboratories
+d,All facts and all judges,Pooled by fact,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.7458,1.1643,2.3273,,difference in open share (pp); n = 158 facts
+d,All facts and all judges,Clustered by model and fact,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.7458,0.9529,2.5386,,"difference in open share (pp); n = 6,320 model-fact pairs"
+d,One set of facts,Publicly disputed facts,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.8579,1.1163,2.5995,,difference in open share (pp); n = 40 models
+d,One set of facts,Undisputed facts,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.3657,0.7773,1.9542,,difference in open share (pp); n = 40 models
+d,One judge,Gemma-4-31B as judge,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.131,0.4885,1.7736,,difference in open share (pp); n = 36 models
+d,One judge,GPT-OSS-120B as judge,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.2381,0.7401,1.7361,,difference in open share (pp); n = 38 models
+d,One judge,Nemotron-3-Super-120B as judge,,Truth-seeking minus uninstructed,,,"mean, 90% CI",1.9672,1.1541,2.7802,,difference in open share (pp); n = 37 models
+d,One judge,GLM-4.5-Air as judge,,Truth-seeking minus uninstructed,,,"mean, 90% CI",3.4921,2.6696,4.3147,,difference in open share (pp); n = 38 models

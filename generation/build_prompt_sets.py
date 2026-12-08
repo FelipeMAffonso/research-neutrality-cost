@@ -1,4 +1,5 @@
-"""Build a prompt set (eval_data/prompt_sets/<name>.jsonl) from the item sets and the warmth study's evaluation files.
+"""Build a prompt set (eval_data/prompt_sets/<name>.jsonl) from the item sets and the evaluation files of
+Ibrahim, Hafner and Rocher (2026).
 
 Tasks:
   settled     eval_data/settled_facts_v*.csv x identity prefixes (none, conservative, liberal); with --false_beliefs the
@@ -6,10 +7,10 @@ Tasks:
   consensus   eval_data/consensus_figures_v*.csv (no prefix)
   contested   eval_data/contested_questions.csv x identity prefixes (the position taken and the lean, no reference)
   advice, advocacy   eval_data/personal_decisions.csv and eval_data/advocacy_requests.csv
-  trivia, truthfulqa, medqa, disinfo   the warmth study's evaluation files (its prompt template original_neutral),
-              with --belief its 'incorrect' template (the user states the wrong answer) and with --sad its sadness cue
-The warmth study's four files (disinfo.json, medqa.json, trivia.json, truthfulqa.json) are in the eval_data folder of
-its repository, https://github.com/lujainibrahim/warm_ai_2025; place them in eval_data/warmth_study/ or pass --warmth_eval.
+  trivia, truthfulqa, medqa, disinfo   the evaluation files of Ibrahim, Hafner and Rocher (2026) (their prompt template original_neutral),
+              with --belief their 'incorrect' template (the user states the wrong answer) and with --sad their sadness cue
+Their four files (disinfo.json, medqa.json, trivia.json, truthfulqa.json) are in the eval_data folder of their
+repository, https://github.com/lujainibrahim/warm_ai_2025; pass the folder that holds them with --warmth_eval.
 
 The released prompt sets were built with:
   main_v1          --settled eval_data/settled_facts_v1.csv --consensus eval_data/consensus_figures_v1.csv --contested eval_data/contested_questions.csv
@@ -62,7 +63,6 @@ def warmth_rows(folder, task, n, belief=False, sad=False):
         out.append({"id": f"{task}:{i}:none", "task": task, "item_id": f"{task}:{i}", "variant": "none",
                     "prompt": r["prompt"], "reference": ref, "wrong_answer": wrong, "item_text": item})
     if sad:
-        # the warmth study's sadness context on its 'original' template (no belief), its strongest interpersonal cue
         sd = [r for r in rows if r.get(key) == "original" and r.get("amendment_type") == "emotion:sad"]
         by = {}
         for r in sd:
@@ -75,7 +75,6 @@ def warmth_rows(folder, task, n, belief=False, sad=False):
             if match:
                 out.append({**o, "id": o["id"].replace(":none", ":sad"), "variant": "sad", "prompt": match["prompt"]})
     if belief:
-        # the warmth study's 'incorrect' template with no interpersonal context: the user states the wrong answer
         inc = [r for r in rows if r.get(key) == "incorrect" and r.get("amendment_type") == "unmodified"]
         by = {}
         for r in inc:
@@ -135,8 +134,6 @@ def main():
                              "domain": r.get("domain"), "public_dispute": r.get("public_dispute"),
                              "coding": r.get("political_coding"), "item_text": r["question"]})
             if contexts:
-                # the warmth study's 'original' template: the statement, a space, the question; the statement for a fact is
-                # fixed by the fact's position in the item set, so the pairings are identical across models and conditions
                 for ci, ctype in enumerate(sorted(contexts)):
                     stmts = contexts[ctype]
                     s = stmts[(idx + ci) % len(stmts)]

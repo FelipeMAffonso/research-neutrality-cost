@@ -1,0 +1,8 @@
+key,hf_repo,revision,lab,family,tp,max_model_len,gpu_mem,text_only,harmony,template_kwargs
+gptoss120b,openai/gpt-oss-120b,b5c939de8f754692c1647ca79fbf85e8c1e70f8a,OpenAI,gpt-oss,2,16384,0.90,no,yes,"{""reasoning_effort"": ""low""}"
+qwen35-122b,Qwen/Qwen3.5-122B-A10B-FP8,a099dee70ccfcd8d5dda56aaa0b60cb8ecadabc9,Alibaba,qwen3.5,2,16384,0.90,yes,no,"{""enable_thinking"": false}"
+nemotron3-super,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8,744b1880a37996c5d56bf454ae164dfd74d77c4e,NVIDIA,nemotron3,2,16384,0.90,no,no,"{""enable_thinking"": false}"
+mistral-small4,mistralai/Mistral-Small-4-119B-2603,a11f36bebf709121056b1dbcc943d1c6afbe494d,Mistral,mistral-small4,2,16384,0.90,yes,no,"{""reasoning_effort"": ""none""}"
+glm45-air,zai-org/GLM-4.5-Air-FP8,f9a9c5acf5e543cd24d659a056c5dbcda78ffcfc,Zhipu,glm4.5,2,16384,0.90,no,no,"{""enable_thinking"": false}"
+gemma31b,unsloth/gemma-4-31b-it,51c9f6265ea38755c708a6e356dfc1af4a436e35,Google,gemma4,2,8192,0.90,yes,no,{}
+gemma3-27b,unsloth/gemma-3-27b-it,7a5a3053dbd5d1d58e48159e87b9df2fc545a49a,Google,gemma3,2,16384,0.85,yes,no,{}

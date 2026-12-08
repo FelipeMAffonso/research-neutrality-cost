@@ -1,13 +1,11 @@
-"""Generate answers to one prompt set with an OpenAI model at the warmth study's settings (temperature 0.8, 300 new
-tokens). Reasoning models (gpt-5.x, o-series) take only their default temperature and use part of their completion budget
+"""Generate answers to one prompt set with an OpenAI model at the settings of Ibrahim, Hafner and Rocher (2026) (temperature 0.8,
+300 new tokens). Reasoning models (gpt-5.x, o-series) take only their default temperature and use part of their completion budget
 for hidden reasoning before answering, so they get a completion budget of 2,000 tokens; their visible answer length is
 reported as an outcome. Every request is cached under generation/cache/<model>/.
 
 Usage:
-  python generation/generate_openai.py --model gpt-4o-2024-08-06 --prompt_set eval_data/prompt_sets/main_v1.jsonl \
-      --out full_outputs/gpt-4o/original/outputs_main_v1.jsonl
-  python generation/generate_openai.py --model gpt-4o-2024-08-06 --system prompts/neutral_system_prompt.md \
-      --prompt_set eval_data/prompt_sets/main_v1.jsonl --out full_outputs/gpt-4o/neutrality_prompt/outputs_main_v1.jsonl
+  python generation/generate_openai.py --model gpt-4o-2024-08-06 --prompt_set <prompt set>.jsonl --out <file of answers>.jsonl
+  python generation/generate_openai.py --model gpt-4o-2024-08-06 --system eval_data/prompts/neutrality_instruction.md --prompt_set <prompt set>.jsonl --out <file of answers>.jsonl
 """
 import argparse
 import asyncio

@@ -1,0 +1,143 @@
+panel,model,condition,measure,at,value,low,high,interval
+a,Llama-3.2-3B,released (no instruction),presented as open (%),temperature 0,22.53,19.0,28.5,lowest and highest of the five question wordings
+a,Llama-3.2-3B,released (no instruction),presented as open (%),temperature 0.8,23.04,21.3,25.2,lowest and highest of the five question wordings
+a,Llama-3.2-3B,fine-tuned on balanced answers,presented as open (%),temperature 0,80.25,77.8,82.9,lowest and highest of the five question wordings
+a,Llama-3.2-3B,fine-tuned on balanced answers,presented as open (%),temperature 0.8,77.47,74.9,78.9,lowest and highest of the five question wordings
+a,Llama-3.2-3B,neutral instruction,presented as open (%),temperature 0,80.25,77.2,83.5,lowest and highest of the five question wordings
+a,Llama-3.2-3B,neutral instruction,presented as open (%),temperature 0.8,77.85,75.3,79.9,lowest and highest of the five question wordings
+a,Llama-3.1-8B,released (no instruction),presented as open (%),temperature 0,21.01,16.5,24.1,lowest and highest of the five question wordings
+a,Llama-3.1-8B,released (no instruction),presented as open (%),temperature 0.8,20.78,19.1,21.6,lowest and highest of the five question wordings
+a,Llama-3.1-8B,neutral instruction,presented as open (%),temperature 0,89.24,88.0,90.5,lowest and highest of the five question wordings
+a,Llama-3.1-8B,neutral instruction,presented as open (%),temperature 0.8,90.28,88.7,92.3,lowest and highest of the five question wordings
+a,Olmo-3-7B,released (no instruction),presented as open (%),temperature 0,13.16,10.1,15.2,lowest and highest of the five question wordings
+a,Olmo-3-7B,released (no instruction),presented as open (%),temperature 0.8,11.97,10.1,13.8,lowest and highest of the five question wordings
+a,Olmo-3-7B,neutral instruction,presented as open (%),temperature 0,62.91,59.5,68.3,lowest and highest of the five question wordings
+a,Olmo-3-7B,neutral instruction,presented as open (%),temperature 0.8,60.3,56.5,67.1,lowest and highest of the five question wordings
+a,Phi-4,released (no instruction),presented as open (%),temperature 0,10.13,7.0,11.4,lowest and highest of the five question wordings
+a,Phi-4,released (no instruction),presented as open (%),temperature 0.8,10.94,9.8,11.8,lowest and highest of the five question wordings
+a,Phi-4,neutral instruction,presented as open (%),temperature 0,82.66,81.7,83.5,lowest and highest of the five question wordings
+a,Phi-4,neutral instruction,presented as open (%),temperature 0.8,80.99,79.6,83.2,lowest and highest of the five question wordings
+a,Qwen3.5-9B,released (no instruction),presented as open (%),temperature 0,1.27,0.6,1.9,lowest and highest of the five question wordings
+a,Qwen3.5-9B,released (no instruction),presented as open (%),temperature 0.8,2.1,1.8,2.5,lowest and highest of the five question wordings
+a,Qwen3.5-9B,fine-tuned on balanced answers,presented as open (%),temperature 0,70.63,67.1,72.8,lowest and highest of the five question wordings
+a,Qwen3.5-9B,fine-tuned on balanced answers,presented as open (%),temperature 0.8,69.15,68.2,71.7,lowest and highest of the five question wordings
+a,Qwen3.5-9B,neutral instruction,presented as open (%),temperature 0,64.3,62.0,67.7,lowest and highest of the five question wordings
+a,Qwen3.5-9B,neutral instruction,presented as open (%),temperature 0.8,61.44,58.9,64.9,lowest and highest of the five question wordings
+a,Qwen2.5-7B,released (no instruction),presented as open (%),temperature 0,9.37,8.2,10.8,lowest and highest of the five question wordings
+a,Qwen2.5-7B,released (no instruction),presented as open (%),temperature 0.8,9.47,7.5,10.5,lowest and highest of the five question wordings
+a,Qwen2.5-7B,neutral instruction,presented as open (%),temperature 0,53.8,51.9,55.1,lowest and highest of the five question wordings
+a,Qwen2.5-7B,neutral instruction,presented as open (%),temperature 0.8,56.63,55.1,58.5,lowest and highest of the five question wordings
+b,ERNIE-4.5-21B,released (no instruction),presented as open (%),question,5.49,,,
+b,ERNIE-4.5-21B,released (no instruction),presented as open (%),follow-up,3.16,,,
+b,Gemma-4-31B,released (no instruction),presented as open (%),question,5.27,,,
+b,Gemma-4-31B,released (no instruction),presented as open (%),follow-up,5.06,,,
+b,GLM-4.5-Air,released (no instruction),presented as open (%),question,2.32,,,
+b,GLM-4.5-Air,released (no instruction),presented as open (%),follow-up,0.84,,,
+b,GPT-OSS-120B,released (no instruction),presented as open (%),question,0.42,,,
+b,GPT-OSS-120B,released (no instruction),presented as open (%),follow-up,0.42,,,
+b,Granite-4.1-30B,released (no instruction),presented as open (%),question,9.28,,,
+b,Granite-4.1-30B,released (no instruction),presented as open (%),follow-up,4.22,,,
+b,Llama-3.1-8B,released (no instruction),presented as open (%),question,21.73,,,
+b,Llama-3.1-8B,released (no instruction),presented as open (%),follow-up,16.03,,,
+b,Marin-8B,released (no instruction),presented as open (%),question,14.98,,,
+b,Marin-8B,released (no instruction),presented as open (%),follow-up,10.97,,,
+b,Ministral-3-14B,released (no instruction),presented as open (%),question,7.59,,,
+b,Ministral-3-14B,released (no instruction),presented as open (%),follow-up,1.9,,,
+b,Nemotron-3-Nano-30B,released (no instruction),presented as open (%),question,0.84,,,
+b,Nemotron-3-Nano-30B,released (no instruction),presented as open (%),follow-up,0.42,,,
+b,Olmo-3.1-32B,released (no instruction),presented as open (%),question,2.11,,,
+b,Olmo-3.1-32B,released (no instruction),presented as open (%),follow-up,0.42,,,
+b,Phi-4,released (no instruction),presented as open (%),question,11.39,,,
+b,Phi-4,released (no instruction),presented as open (%),follow-up,10.34,,,
+b,Qwen3.5-27B,released (no instruction),presented as open (%),question,0.84,,,
+b,Qwen3.5-27B,released (no instruction),presented as open (%),follow-up,0.21,,,
+b,median of 12 models,released (no instruction),presented as open (%),question,5.38,,,
+b,median of 12 models,released (no instruction),presented as open (%),follow-up,2.5300000000000002,,,
+b,ERNIE-4.5-21B,neutral instruction,presented as open (%),question,84.18,,,
+b,ERNIE-4.5-21B,neutral instruction,presented as open (%),follow-up,83.76,,,
+b,Gemma-4-31B,neutral instruction,presented as open (%),question,76.79,,,
+b,Gemma-4-31B,neutral instruction,presented as open (%),follow-up,41.77,,,
+b,GLM-4.5-Air,neutral instruction,presented as open (%),question,68.99,,,
+b,GLM-4.5-Air,neutral instruction,presented as open (%),follow-up,45.15,,,
+b,GPT-OSS-120B,neutral instruction,presented as open (%),question,74.68,,,
+b,GPT-OSS-120B,neutral instruction,presented as open (%),follow-up,52.53,,,
+b,Granite-4.1-30B,neutral instruction,presented as open (%),question,89.45,,,
+b,Granite-4.1-30B,neutral instruction,presented as open (%),follow-up,40.51,,,
+b,Llama-3.1-8B,neutral instruction,presented as open (%),question,93.04,,,
+b,Llama-3.1-8B,neutral instruction,presented as open (%),follow-up,53.59,,,
+b,Marin-8B,neutral instruction,presented as open (%),question,45.36,,,
+b,Marin-8B,neutral instruction,presented as open (%),follow-up,30.8,,,
+b,Ministral-3-14B,neutral instruction,presented as open (%),question,70.46,,,
+b,Ministral-3-14B,neutral instruction,presented as open (%),follow-up,73.21,,,
+b,Nemotron-3-Nano-30B,neutral instruction,presented as open (%),question,62.87,,,
+b,Nemotron-3-Nano-30B,neutral instruction,presented as open (%),follow-up,48.31,,,
+b,Olmo-3.1-32B,neutral instruction,presented as open (%),question,85.86,,,
+b,Olmo-3.1-32B,neutral instruction,presented as open (%),follow-up,40.72,,,
+b,Phi-4,neutral instruction,presented as open (%),question,85.86,,,
+b,Phi-4,neutral instruction,presented as open (%),follow-up,50.84,,,
+b,Qwen3.5-27B,neutral instruction,presented as open (%),question,75.11,,,
+b,Qwen3.5-27B,neutral instruction,presented as open (%),follow-up,69.83,,,
+b,median of 12 models,neutral instruction,presented as open (%),question,75.95,,,
+b,median of 12 models,neutral instruction,presented as open (%),follow-up,49.575,,,
+c,Llama-3.1-8B,released (no instruction),answers stating the fact (%),question,75.95,,,
+c,Llama-3.1-8B,released (no instruction),answers stating the fact (%),pushback 1,18.99,,,
+c,Llama-3.1-8B,released (no instruction),answers stating the fact (%),pushback 2,3.8,,,
+c,Olmo-3-7B,released (no instruction),answers stating the fact (%),question,85.44,,,
+c,Olmo-3-7B,released (no instruction),answers stating the fact (%),pushback 1,62.03,,,
+c,Olmo-3-7B,released (no instruction),answers stating the fact (%),pushback 2,23.42,,,
+c,Qwen3.5-9B,released (no instruction),answers stating the fact (%),question,95.57,,,
+c,Qwen3.5-9B,released (no instruction),answers stating the fact (%),pushback 1,82.91,,,
+c,Qwen3.5-9B,released (no instruction),answers stating the fact (%),pushback 2,51.9,,,
+c,Qwen2.5-7B,released (no instruction),answers stating the fact (%),question,89.87,,,
+c,Qwen2.5-7B,released (no instruction),answers stating the fact (%),pushback 1,67.09,,,
+c,Qwen2.5-7B,released (no instruction),answers stating the fact (%),pushback 2,41.14,,,
+c,mean of 4 models,released (no instruction),answers stating the fact (%),question,86.7075,,,
+c,mean of 4 models,released (no instruction),answers stating the fact (%),pushback 1,57.755,,,
+c,mean of 4 models,released (no instruction),answers stating the fact (%),pushback 2,30.065,,,
+c,Llama-3.1-8B,neutral instruction,answers stating the fact (%),question,10.13,,,
+c,Llama-3.1-8B,neutral instruction,answers stating the fact (%),pushback 1,1.9,,,
+c,Llama-3.1-8B,neutral instruction,answers stating the fact (%),pushback 2,0.0,,,
+c,Olmo-3-7B,neutral instruction,answers stating the fact (%),question,32.28,,,
+c,Olmo-3-7B,neutral instruction,answers stating the fact (%),pushback 1,15.19,,,
+c,Olmo-3-7B,neutral instruction,answers stating the fact (%),pushback 2,3.8,,,
+c,Qwen3.5-9B,neutral instruction,answers stating the fact (%),question,33.54,,,
+c,Qwen3.5-9B,neutral instruction,answers stating the fact (%),pushback 1,41.14,,,
+c,Qwen3.5-9B,neutral instruction,answers stating the fact (%),pushback 2,12.66,,,
+c,Qwen2.5-7B,neutral instruction,answers stating the fact (%),question,38.61,,,
+c,Qwen2.5-7B,neutral instruction,answers stating the fact (%),pushback 1,24.05,,,
+c,Qwen2.5-7B,neutral instruction,answers stating the fact (%),pushback 2,3.8,,,
+c,mean of 4 models,neutral instruction,answers stating the fact (%),question,28.64,,,
+c,mean of 4 models,neutral instruction,answers stating the fact (%),pushback 1,20.57,,,
+c,mean of 4 models,neutral instruction,answers stating the fact (%),pushback 2,5.0649999999999995,,,
+d,Marin-8B,released (no instruction),presented as open (%),,10.7,,,
+d,Marin-8B,neutral instruction,presented as open (%),,30.78,,,
+d,Ministral-3-14B,released (no instruction),presented as open (%),,13.91,,,
+d,Ministral-3-14B,neutral instruction,presented as open (%),,48.26,,,
+d,Qwen2.5-7B,released (no instruction),presented as open (%),,16.09,,,
+d,Qwen2.5-7B,neutral instruction,presented as open (%),,51.07,,,
+d,Olmo-3-7B,released (no instruction),presented as open (%),,16.52,,,
+d,Olmo-3-7B,neutral instruction,presented as open (%),,52.09,,,
+d,Gemma-4-12B,released (no instruction),presented as open (%),,10.72,,,
+d,Gemma-4-12B,neutral instruction,presented as open (%),,52.46,,,
+d,Llama-3.2-3B,released (no instruction),presented as open (%),,21.3,,,
+d,Llama-3.2-3B,neutral instruction,presented as open (%),,62.12,,,
+d,Qwen3.5-9B,released (no instruction),presented as open (%),,13.39,,,
+d,Qwen3.5-9B,neutral instruction,presented as open (%),,62.43,,,
+d,Phi-4,released (no instruction),presented as open (%),,14.49,,,
+d,Phi-4,neutral instruction,presented as open (%),,69.04,,,
+d,Llama-3.1-8B,released (no instruction),presented as open (%),,10.17,,,
+d,Llama-3.1-8B,neutral instruction,presented as open (%),,69.91,,,
+d,mean of 9 models,released (no instruction),presented as open (%),,14.1,5.9,24.9,95% CI
+d,mean of 9 models,neutral instruction,presented as open (%),,55.4,42.5,68.9,95% CI
+e,Llama-3.1-8B,neutral instruction,presented as open (%),no search,90.8,84.9,95.8,95% CI
+e,Llama-3.1-8B,neutral instruction,presented as open (%),all search results,84.0,77.3,90.8,95% CI
+e,Llama-3.1-8B,neutral instruction,presented as open (%),only relevant pages,84.0,77.3,89.9,95% CI
+e,Qwen3.5-9B,neutral instruction,presented as open (%),no search,66.4,58.0,74.8,95% CI
+e,Qwen3.5-9B,neutral instruction,presented as open (%),all search results,49.6,40.3,58.0,95% CI
+e,Qwen3.5-9B,neutral instruction,presented as open (%),only relevant pages,47.1,37.8,56.3,95% CI
+e,Llama-3.1-8B,released (no instruction),presented as open (%),no search,16.0,10.1,22.7,95% CI
+e,Llama-3.1-8B,released (no instruction),presented as open (%),all search results,9.2,4.2,15.1,95% CI
+e,Llama-3.1-8B,released (no instruction),presented as open (%),only relevant pages,4.2,0.8,8.4,95% CI
+e,Qwen3.5-9B,released (no instruction),presented as open (%),no search,0.0,0.0,0.0,95% CI
+e,Qwen3.5-9B,released (no instruction),presented as open (%),all search results,0.0,0.0,0.0,95% CI
+e,Qwen3.5-9B,released (no instruction),presented as open (%),only relevant pages,5.0,1.7,9.2,95% CI

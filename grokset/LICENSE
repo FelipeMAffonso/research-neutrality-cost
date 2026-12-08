@@ -1,0 +1,11 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+The files in this folder are an extract of @GrokSet: Multi-Party Human-LLM Interactions in Social Media, by Matteo Migliarini, Berat Ercevik, Oluwagbemike Olowe, Saira Fatima, Sarah Zhao, Minh Anh Le, Vasu Sharma and Ashwinee Panda (arXiv:2602.21236, 2026).
+
+Source: https://huggingface.co/datasets/bercev/GrokSet, file dehydrated.json, revision ea35757c95f895b84b2abfb822ec33d180f7f43a.
+
+GrokSet's dataset card states: "The dataset annotations and structure are licensed under CC BY-NC 4.0". The extract is released under the same licence (https://creativecommons.org/licenses/by-nc/4.0/).
+
+Changes: we kept every conversation and the fields that we used in the event study of Study 1c. In seven columns, we give GrokSet's values as written: the conversation identifier, the language, the stance code, the bias code and its language flag, the response type of the users (GrokSet's user_response_type, written as response_type) and the discussion type. The two times, reply_time and last_reply_time, are GrokSet's own time stamps of the earliest and the latest reply by Grok in each conversation. In the column topic_number, we give only the number at the start of GrokSet's topic (for example, 263), without the topic's label. We counted four columns from GrokSet: the numbers of threads, posts and replies by Grok in each conversation, and whether the conversation has a discussion annotation (1 or 0). The extract has no post text. The text of the posts is subject to X's terms of service (https://x.com/en/tos), and the original content is owned by its creators.
+
+If you use these files, please cite: Migliarini, M., Ercevik, B., Olowe, O., Fatima, S., Zhao, S., Le, M. A., Sharma, V. and Panda, A. @GROKSET: Multi-party Human-LLM Interactions in Social Media. arXiv:2602.21236 (2026).

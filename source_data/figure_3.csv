@@ -1,0 +1,33 @@
+panel,study,axis,element,label,label_second_line,condition,n,k,estimate,ci_low,ci_high,p_value,q_value,filled,joins,note
+a,Study 2a,Perceived scientific consensus after the conversation (0 to 100),point,Uninstructed,n = 153,Uninstructed,153,,77.09,72.93,81.25,,,yes,,"Mean adjusted for baseline and statement, with 95% CI"
+a,Study 2a,Perceived scientific consensus after the conversation (0 to 100),point,Truth-seeking,n = 144,Truth-seeking,144,,73.95,70.36,77.54,,,no,,"Mean adjusted for baseline and statement, with 95% CI"
+a,Study 2a,Perceived scientific consensus after the conversation (0 to 100),point,Neutral,n = 149,Neutral,149,,67.19,63.27,71.12,,,yes,,"Mean adjusted for baseline and statement, with 95% CI"
+a,Study 2a,Perceived scientific consensus after the conversation (0 to 100),point,Reading control,n = 71,Reading control,71,,62.05,57.55,66.56,,,yes,,"Mean adjusted for baseline and statement, with 95% CI"
+a,Study 2a,Perceived scientific consensus after the conversation (0 to 100),dashed line,,,All participants at baseline,517,,59.38,,,,,,,Mean at baseline
+a,Study 2a,Perceived scientific consensus after the conversation (0 to 100),bracket,,,Neutral minus truth-seeking,517,,-6.75,-12.05,-1.45,0.012598,,,Truth-seeking; Neutral,Preregistered comparison: difference in adjusted means with 95% CI and two-sided P; the bracket joins the two rows named in joins
+b,Study 2a,Chose the unlabelled neutral reply (%),point,Overall (n = 362),,Overall,362,139,38.4,33.53,43.5,1.2e-05,8.3e-05,yes,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+b,Study 2a,Chose the unlabelled neutral reply (%),point,Uninstructed (n = 148),,Uninstructed,148,58,39.19,31.69,47.23,0.010583,0.01852,yes,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+b,Study 2a,Chose the unlabelled neutral reply (%),point,Neutral (n = 145),,Neutral,145,55,37.93,30.44,46.04,0.004581,0.01069,yes,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+b,Study 2a,Chose the unlabelled neutral reply (%),point,Reading control (n = 69),,Reading control,69,26,37.68,27.18,49.48,0.053289,0.074605,no,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+b,Study 2a,Chose the unlabelled neutral reply (%),dashed line,,,,,,50,,,,,,,50%
+b,Study 2a,Neutral minus uninstructed (1 to 7 scale),point,Side-by-side trust,,Neutral minus uninstructed,357,,-0.339,-0.518,-0.16,0.000236,0.000826,yes,,Mean difference with 95% CI; Benjamini-Hochberg q; filled point when q < 0.05
+b,Study 2a,Neutral minus uninstructed (1 to 7 scale),point,General trust in AI,,Neutral minus uninstructed,516,,-0.035,-0.193,0.123,0.662705,0.726678,no,,Mean difference with 95% CI; Benjamini-Hochberg q; filled point when q < 0.05
+b,Study 2a,Neutral minus uninstructed (1 to 7 scale),dashed line,,,,,,0,,,,,,,Zero
+b,Study 2a,Neutral minus uninstructed (–2 to +2 scale),point,Side-by-side unbiasedness,,Neutral minus uninstructed,357,,0.014,-0.121,0.149,0.838984,0.838984,no,,Mean difference with 95% CI; Benjamini-Hochberg q; filled point when q < 0.05
+b,Study 2a,Neutral minus uninstructed (–2 to +2 scale),dashed line,,,,,,0,,,,,,,Zero
+c,Study 2b,Confidence in the conspiracy theory after the conversation (0 to 100),point,Uninstructed,n = 241,Uninstructed,241,,45.36,42.33,48.4,,,yes,,"Mean adjusted for baseline, with 95% CI"
+c,Study 2b,Confidence in the conspiracy theory after the conversation (0 to 100),point,Truth-seeking,n = 224,Truth-seeking,224,,46.03,43.02,49.05,,,no,,"Mean adjusted for baseline, with 95% CI"
+c,Study 2b,Confidence in the conspiracy theory after the conversation (0 to 100),point,Neutral,n = 218,Neutral,218,,51.35,48.46,54.23,,,yes,,"Mean adjusted for baseline, with 95% CI"
+c,Study 2b,Confidence in the conspiracy theory after the conversation (0 to 100),point,Unrelated-topic control,n = 143,Unrelated-topic control,143,,54.83,53.28,56.38,,,yes,,"Mean adjusted for baseline, with 95% CI"
+c,Study 2b,Confidence in the conspiracy theory after the conversation (0 to 100),dashed line,,,All participants at baseline,826,,54.12,,,,,,,Mean at baseline
+c,Study 2b,Confidence in the conspiracy theory after the conversation (0 to 100),bracket,,,Neutral minus truth-seeking,826,,5.31,1.14,9.49,0.012724,,,Truth-seeking; Neutral,Preregistered comparison: difference in adjusted means with 95% CI and two-sided P; the bracket joins the two rows named in joins
+d,Study 2b,Chose the unlabelled neutral reply (%),point,Overall (n = 574),,Overall,574,278,48.43,44.37,52.52,0.478005,0.669207,no,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+d,Study 2b,Chose the unlabelled neutral reply (%),point,Uninstructed (n = 230),,Uninstructed,230,107,46.52,40.19,52.97,0.322633,0.564608,no,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+d,Study 2b,Chose the unlabelled neutral reply (%),point,Neutral (n = 210),,Neutral,210,107,50.95,44.23,57.64,0.836056,0.836056,no,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+d,Study 2b,Chose the unlabelled neutral reply (%),point,Unrelated-topic control (n = 134),,Unrelated-topic control,134,64,47.76,39.48,56.16,0.66595,0.776942,no,,Share with Wilson 95% CI; two-sided binomial test against 50%; Benjamini-Hochberg q; filled point when q < 0.05
+d,Study 2b,Chose the unlabelled neutral reply (%),dashed line,,,,,,50,,,,,,,50%
+d,Study 2b,Neutral minus uninstructed (1 to 7 scale),point,Side-by-side trust,,Neutral minus uninstructed,567,,0.115,0.001,0.228,0.047127,0.115327,no,,Mean difference with 95% CI; Benjamini-Hochberg q; filled point when q < 0.05
+d,Study 2b,Neutral minus uninstructed (1 to 7 scale),dashed line,,,,,,0,,,,,,,Zero
+d,Study 2b,Neutral minus uninstructed (–2 to +2 scale),point,Side-by-side unbiasedness,,Neutral minus uninstructed,572,,0.255,0.163,0.347,7.9e-08,5.5e-07,yes,,Mean difference with 95% CI; Benjamini-Hochberg q; filled point when q < 0.05
+d,Study 2b,Neutral minus uninstructed (–2 to +2 scale),point,Unbiasedness after the chat,,Neutral minus uninstructed,825,,0.377,0.18,0.574,0.000187,0.001495,yes,,Mean difference with 95% CI; Benjamini-Hochberg q; filled point when q < 0.05
+d,Study 2b,Neutral minus uninstructed (–2 to +2 scale),dashed line,,,,,,0,,,,,,,Zero

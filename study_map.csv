@@ -1,0 +1,11 @@
+study,title,researchbox_section,kind,sample,preregistration,ethics_protocol,figures
+1a,Neutrality instructions,Study 1a,model_experiment,"50 models (40 open-weight, 10 hosted); 158 settled facts",none,none,"Fig. 1, Fig. 2a, Extended Data Figs. 1, 2, 3 and 4"
+1b,Training for neutrality,Study 1b,model_experiment,"20 open-weight models; 1,927 balanced answers; 3 seeds",none,none,"Fig. 1, Fig. 2b, Extended Data Fig. 5"
+1c,Deployed neutrality rules,Study 1c,observational_public_data,"13,390 GrokSet discussions; 546 settled-fact threads",none,public_data,"Fig. 1, Fig. 2c, Extended Data Fig. 7"
+2a,Settled science,Study 2a,human_experiment,n = 517 analysed US adults (Prolific),AsPredicted #327400,OSU IRB-26-567,"Fig. 1, Fig. 3a,b, Extended Data Fig. 8a,c"
+2b,Conspiracy claims,Study 2b,human_experiment,n = 826 analysed US adults (Prolific),AsPredicted #327427,OSU IRB-26-567,"Fig. 1, Fig. 3c,d, Extended Data Fig. 8b,d"
+3a,Choosing an assistant,Study 3a,human_experiment,n = 390 analysed US adults (Prolific),AsPredicted #329021,OSU IRB-26-573,"Fig. 1, Fig. 4a"
+3b,Across 32 models,Study 3b,human_experiment,"n = 415 analysed US adults (3,320 ratings; Prolific)",AsPredicted #329023,OSU IRB-26-573,Fig. 4b
+3c,Informational notices,Study 3c,human_experiment,n = 779 analysed US adults (66 fact and model pairs; Prolific),AsPredicted #329025,OSU IRB-26-573,Fig. 4c
+4a,Chatbot Arena votes,Study 4a,observational_public_data,"28,440 settled-fact battles; 497 discordant (375 decisive)",none,public_data,"Fig. 5a,b"
+4b,PRISM alignment ratings,Study 4b,observational_public_data,"3,388 settled-fact turns; 240 discordant turns (203 raters)",none,public_data,"Fig. 5c,d"

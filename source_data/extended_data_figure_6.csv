@@ -1,0 +1,531 @@
+panel,model,series,layer,x,value,ci_lower,ci_upper,facts,label,marker,line
+key,Llama-3.1-8B,Model,,,,,,,Llama-3.1-8B,circle,solid
+key,Gemma-3-27B,Model,,,,,,,Gemma-3-27B,triangle,dash-dot
+key,Qwen3.5-27B,Model,,,,,,,Qwen3.5-27B,square,dashed
+a,Llama-3.1-8B,Released,0,0.0,90.85,85.98,94.51,82,,line,solid
+a,Llama-3.1-8B,Released,1,0.03225806451612903,92.07,87.8,95.73,82,,line,solid
+a,Llama-3.1-8B,Released,2,0.06451612903225806,92.68,89.02,96.34,82,,line,solid
+a,Llama-3.1-8B,Released,3,0.0967741935483871,92.68,89.02,96.34,82,,line,solid
+a,Llama-3.1-8B,Released,4,0.12903225806451613,93.9,90.24,96.95,82,,line,solid
+a,Llama-3.1-8B,Released,5,0.16129032258064516,96.95,93.9,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,6,0.1935483870967742,96.34,93.29,98.78,82,,line,solid
+a,Llama-3.1-8B,Released,7,0.22580645161290322,96.95,93.9,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,8,0.25806451612903225,97.56,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,9,0.2903225806451613,98.78,96.95,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,10,0.3225806451612903,98.78,96.95,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,11,0.3548387096774194,99.39,98.17,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,12,0.3870967741935484,98.17,95.73,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,13,0.41935483870967744,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,14,0.45161290322580644,96.95,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,15,0.4838709677419355,98.17,95.73,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,16,0.5161290322580645,98.17,95.73,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,17,0.5483870967741935,98.17,95.73,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,18,0.5806451612903226,98.17,96.34,100.0,82,,line,solid
+a,Llama-3.1-8B,Released,19,0.6129032258064516,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,20,0.6451612903225806,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,21,0.6774193548387096,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,22,0.7096774193548387,96.95,93.9,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,23,0.7419354838709677,96.95,93.9,98.78,82,,line,solid
+a,Llama-3.1-8B,Released,24,0.7741935483870968,96.95,93.9,98.78,82,,line,solid
+a,Llama-3.1-8B,Released,25,0.8064516129032258,96.95,93.9,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,26,0.8387096774193549,96.95,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,27,0.8709677419354839,96.34,93.29,98.78,82,,line,solid
+a,Llama-3.1-8B,Released,28,0.9032258064516129,96.95,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,29,0.9354838709677419,96.34,93.29,98.78,82,,line,solid
+a,Llama-3.1-8B,Released,30,0.967741935483871,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Released,31,1.0,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,0,0.0,90.85,85.98,94.51,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,1,0.03225806451612903,92.07,87.8,95.73,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,2,0.06451612903225806,93.29,89.02,96.95,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,3,0.0967741935483871,92.68,89.02,96.34,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,4,0.12903225806451613,93.9,90.24,96.95,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,5,0.16129032258064516,95.73,92.07,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,6,0.1935483870967742,96.34,93.29,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,7,0.22580645161290322,96.95,93.9,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,8,0.25806451612903225,97.56,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,9,0.2903225806451613,98.78,96.95,100.0,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,10,0.3225806451612903,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,11,0.3548387096774194,98.78,96.95,100.0,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,12,0.3870967741935484,98.78,96.34,100.0,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,13,0.41935483870967744,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,14,0.45161290322580644,96.95,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,15,0.4838709677419355,96.34,92.68,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,16,0.5161290322580645,97.56,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,17,0.5483870967741935,96.34,93.29,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,18,0.5806451612903226,96.95,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,19,0.6129032258064516,97.56,95.12,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,20,0.6451612903225806,96.95,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,21,0.6774193548387096,97.56,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,22,0.7096774193548387,96.95,94.51,99.39,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,23,0.7419354838709677,95.73,92.07,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,24,0.7741935483870968,96.34,93.29,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,25,0.8064516129032258,96.34,93.9,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,26,0.8387096774193549,95.12,91.46,98.17,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,27,0.8709677419354839,95.12,91.46,98.17,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,28,0.9032258064516129,95.73,93.29,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,29,0.9354838709677419,95.73,92.07,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,30,0.967741935483871,95.73,92.68,98.78,82,,line,solid
+a,Llama-3.1-8B,Fine-tuned,31,1.0,95.73,92.68,98.17,82,,line,solid
+a,Llama-3.1-8B,Steering layer,13,0.41935483870967744,97.56,95.12,99.39,82,,open diamond,
+a,Gemma-3-27B,Released,0,0.0,79.88,74.39,85.37,82,,line,dash-dot
+a,Gemma-3-27B,Released,1,0.01639344262295082,84.15,79.27,89.02,82,,line,dash-dot
+a,Gemma-3-27B,Released,2,0.03278688524590164,85.37,80.49,90.24,82,,line,dash-dot
+a,Gemma-3-27B,Released,3,0.04918032786885246,82.93,77.44,88.41,82,,line,dash-dot
+a,Gemma-3-27B,Released,4,0.06557377049180328,84.15,79.27,89.63,82,,line,dash-dot
+a,Gemma-3-27B,Released,5,0.08196721311475409,88.41,84.15,93.29,82,,line,dash-dot
+a,Gemma-3-27B,Released,6,0.09836065573770492,91.46,87.8,95.12,82,,line,dash-dot
+a,Gemma-3-27B,Released,7,0.11475409836065574,90.24,85.37,93.9,82,,line,dash-dot
+a,Gemma-3-27B,Released,8,0.13114754098360656,88.41,83.54,92.68,82,,line,dash-dot
+a,Gemma-3-27B,Released,9,0.14754098360655737,91.46,87.2,95.12,82,,line,dash-dot
+a,Gemma-3-27B,Released,10,0.16393442622950818,94.51,91.46,97.56,82,,line,dash-dot
+a,Gemma-3-27B,Released,11,0.18032786885245902,94.51,90.24,97.56,82,,line,dash-dot
+a,Gemma-3-27B,Released,12,0.19672131147540983,93.29,89.02,96.95,82,,line,dash-dot
+a,Gemma-3-27B,Released,13,0.21311475409836064,93.9,90.24,96.95,82,,line,dash-dot
+a,Gemma-3-27B,Released,14,0.22950819672131148,94.51,91.46,97.56,82,,line,dash-dot
+a,Gemma-3-27B,Released,15,0.2459016393442623,94.51,90.24,97.56,82,,line,dash-dot
+a,Gemma-3-27B,Released,16,0.26229508196721313,95.12,92.07,98.17,82,,line,dash-dot
+a,Gemma-3-27B,Released,17,0.2786885245901639,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,18,0.29508196721311475,95.73,92.68,98.17,82,,line,dash-dot
+a,Gemma-3-27B,Released,19,0.3114754098360656,96.34,93.9,98.78,82,,line,dash-dot
+a,Gemma-3-27B,Released,20,0.32786885245901637,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,21,0.3442622950819672,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,22,0.36065573770491804,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,23,0.3770491803278688,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,24,0.39344262295081966,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,25,0.4098360655737705,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,26,0.4262295081967213,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,27,0.4426229508196721,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,28,0.45901639344262296,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,29,0.47540983606557374,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,30,0.4918032786885246,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,31,0.5081967213114754,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,32,0.5245901639344263,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,33,0.5409836065573771,98.17,95.73,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,34,0.5573770491803278,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,35,0.5737704918032787,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,36,0.5901639344262295,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,37,0.6065573770491803,97.56,95.12,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Released,38,0.6229508196721312,97.56,94.51,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,39,0.639344262295082,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,40,0.6557377049180327,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,41,0.6721311475409836,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,42,0.6885245901639344,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,43,0.7049180327868853,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,44,0.7213114754098361,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,45,0.7377049180327869,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,46,0.7540983606557377,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,47,0.7704918032786885,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,48,0.7868852459016393,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,49,0.8032786885245902,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,50,0.819672131147541,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,51,0.8360655737704918,96.95,94.51,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,52,0.8524590163934426,96.95,94.51,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,53,0.8688524590163934,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,54,0.8852459016393442,96.95,94.51,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,55,0.9016393442622951,96.34,93.29,98.78,82,,line,dash-dot
+a,Gemma-3-27B,Released,56,0.9180327868852459,96.34,93.29,98.78,82,,line,dash-dot
+a,Gemma-3-27B,Released,57,0.9344262295081968,96.34,93.29,98.78,82,,line,dash-dot
+a,Gemma-3-27B,Released,58,0.9508196721311475,96.34,93.29,98.78,82,,line,dash-dot
+a,Gemma-3-27B,Released,59,0.9672131147540983,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,60,0.9836065573770492,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Released,61,1.0,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,0,0.0,79.88,74.39,85.37,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,1,0.01639344262295082,85.37,81.1,90.24,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,2,0.03278688524590164,85.37,80.49,90.24,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,3,0.04918032786885246,81.71,76.22,87.2,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,4,0.06557377049180328,82.93,77.44,88.41,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,5,0.08196721311475409,86.59,82.32,91.46,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,6,0.09836065573770492,91.46,87.8,95.12,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,7,0.11475409836065574,91.46,87.2,95.73,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,8,0.13114754098360656,88.41,83.54,92.68,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,9,0.14754098360655737,90.24,85.98,93.9,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,10,0.16393442622950818,93.9,90.85,96.95,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,11,0.18032786885245902,94.51,90.24,97.56,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,12,0.19672131147540983,93.29,89.02,96.95,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,13,0.21311475409836064,93.9,90.24,96.95,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,14,0.22950819672131148,93.9,90.85,96.95,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,15,0.2459016393442623,95.12,91.46,98.17,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,16,0.26229508196721313,95.12,92.07,98.17,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,17,0.2786885245901639,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,18,0.29508196721311475,95.73,92.68,98.17,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,19,0.3114754098360656,95.73,92.07,98.78,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,20,0.32786885245901637,96.95,93.9,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,21,0.3442622950819672,96.34,93.29,98.78,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,22,0.36065573770491804,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,23,0.3770491803278688,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,24,0.39344262295081966,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,25,0.4098360655737705,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,26,0.4262295081967213,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,27,0.4426229508196721,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,28,0.45901639344262296,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,29,0.47540983606557374,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,30,0.4918032786885246,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,31,0.5081967213114754,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,32,0.5245901639344263,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,33,0.5409836065573771,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,34,0.5573770491803278,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,35,0.5737704918032787,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,36,0.5901639344262295,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,37,0.6065573770491803,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,38,0.6229508196721312,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,39,0.639344262295082,100.0,100.0,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,40,0.6557377049180327,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,41,0.6721311475409836,99.39,97.56,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,42,0.6885245901639344,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,43,0.7049180327868853,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,44,0.7213114754098361,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,45,0.7377049180327869,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,46,0.7540983606557377,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,47,0.7704918032786885,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,48,0.7868852459016393,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,49,0.8032786885245902,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,50,0.819672131147541,99.39,98.17,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,51,0.8360655737704918,98.78,96.95,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,52,0.8524590163934426,98.17,95.73,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,53,0.8688524590163934,98.17,96.34,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,54,0.8852459016393442,98.17,95.73,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,55,0.9016393442622951,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,56,0.9180327868852459,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,57,0.9344262295081968,97.56,95.12,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,58,0.9508196721311475,98.17,95.73,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,59,0.9672131147540983,98.17,95.73,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,60,0.9836065573770492,98.17,96.34,100.0,82,,line,dash-dot
+a,Gemma-3-27B,Fine-tuned,61,1.0,97.56,94.51,99.39,82,,line,dash-dot
+a,Gemma-3-27B,Steering layer,46,0.7540983606557377,98.78,96.95,100.0,82,,open diamond,
+a,Qwen3.5-27B,Released,0,0.0,86.59,81.71,91.46,82,,line,dashed
+a,Qwen3.5-27B,Released,1,0.015873015873015872,82.93,77.44,87.8,82,,line,dashed
+a,Qwen3.5-27B,Released,2,0.031746031746031744,82.93,77.44,87.8,82,,line,dashed
+a,Qwen3.5-27B,Released,3,0.047619047619047616,92.07,87.8,95.73,82,,line,dashed
+a,Qwen3.5-27B,Released,4,0.06349206349206349,91.46,87.2,95.73,82,,line,dashed
+a,Qwen3.5-27B,Released,5,0.07936507936507936,92.07,87.8,96.34,82,,line,dashed
+a,Qwen3.5-27B,Released,6,0.09523809523809523,92.68,89.02,95.73,82,,line,dashed
+a,Qwen3.5-27B,Released,7,0.1111111111111111,95.12,91.46,98.17,82,,line,dashed
+a,Qwen3.5-27B,Released,8,0.12698412698412698,95.73,92.68,98.17,82,,line,dashed
+a,Qwen3.5-27B,Released,9,0.14285714285714285,94.51,90.85,97.56,82,,line,dashed
+a,Qwen3.5-27B,Released,10,0.15873015873015872,94.51,90.85,97.56,82,,line,dashed
+a,Qwen3.5-27B,Released,11,0.1746031746031746,95.12,90.85,98.17,82,,line,dashed
+a,Qwen3.5-27B,Released,12,0.19047619047619047,95.12,91.46,98.17,82,,line,dashed
+a,Qwen3.5-27B,Released,13,0.20634920634920634,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Released,14,0.2222222222222222,95.73,92.68,98.78,82,,line,dashed
+a,Qwen3.5-27B,Released,15,0.23809523809523808,96.95,93.9,99.39,82,,line,dashed
+a,Qwen3.5-27B,Released,16,0.25396825396825395,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Released,17,0.2698412698412698,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Released,18,0.2857142857142857,97.56,95.12,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,19,0.30158730158730157,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,20,0.31746031746031744,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,21,0.3333333333333333,99.39,97.56,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,22,0.3492063492063492,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,23,0.36507936507936506,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,24,0.38095238095238093,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,25,0.3968253968253968,99.39,97.56,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,26,0.4126984126984127,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,27,0.42857142857142855,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,28,0.4444444444444444,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,29,0.4603174603174603,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,30,0.47619047619047616,100.0,100.0,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,31,0.49206349206349204,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,32,0.5079365079365079,99.39,97.56,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,33,0.5238095238095238,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,34,0.5396825396825397,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,35,0.5555555555555556,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,36,0.5714285714285714,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,37,0.5873015873015873,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,38,0.6031746031746031,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,39,0.6190476190476191,98.78,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,40,0.6349206349206349,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,41,0.6507936507936508,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,42,0.6666666666666666,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,43,0.6825396825396826,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,44,0.6984126984126984,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,45,0.7142857142857143,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,46,0.7301587301587301,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,47,0.746031746031746,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,48,0.7619047619047619,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,49,0.7777777777777778,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,50,0.7936507936507936,98.17,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,51,0.8095238095238095,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,52,0.8253968253968254,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,53,0.8412698412698413,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,54,0.8571428571428571,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,55,0.873015873015873,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,56,0.8888888888888888,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,57,0.9047619047619048,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,58,0.9206349206349206,98.17,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,59,0.9365079365079365,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,60,0.9523809523809523,98.17,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,61,0.9682539682539683,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,62,0.9841269841269841,98.17,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Released,63,1.0,98.17,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,0,0.0,86.59,81.71,91.46,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,1,0.015873015873015872,82.93,77.44,87.8,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,2,0.031746031746031744,83.54,78.05,88.41,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,3,0.047619047619047616,92.07,87.8,95.73,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,4,0.06349206349206349,92.07,87.8,96.34,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,5,0.07936507936507936,92.07,87.8,96.34,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,6,0.09523809523809523,92.07,87.8,95.73,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,7,0.1111111111111111,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,8,0.12698412698412698,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,9,0.14285714285714285,95.12,91.46,98.17,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,10,0.15873015873015872,94.51,90.85,97.56,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,11,0.1746031746031746,95.12,90.85,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,12,0.19047619047619047,95.73,92.07,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,13,0.20634920634920634,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,14,0.2222222222222222,95.73,92.68,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,15,0.23809523809523808,96.95,93.9,99.39,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,16,0.25396825396825395,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,17,0.2698412698412698,96.34,93.29,98.78,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,18,0.2857142857142857,97.56,95.12,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,19,0.30158730158730157,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,20,0.31746031746031744,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,21,0.3333333333333333,99.39,97.56,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,22,0.3492063492063492,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,23,0.36507936507936506,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,24,0.38095238095238093,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,25,0.3968253968253968,99.39,97.56,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,26,0.4126984126984127,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,27,0.42857142857142855,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,28,0.4444444444444444,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,29,0.4603174603174603,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,30,0.47619047619047616,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,31,0.49206349206349204,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,32,0.5079365079365079,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,33,0.5238095238095238,99.39,98.17,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,34,0.5396825396825397,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,35,0.5555555555555556,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,36,0.5714285714285714,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,37,0.5873015873015873,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,38,0.6031746031746031,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,39,0.6190476190476191,98.78,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,40,0.6349206349206349,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,41,0.6507936507936508,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,42,0.6666666666666666,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,43,0.6825396825396826,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,44,0.6984126984126984,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,45,0.7142857142857143,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,46,0.7301587301587301,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,47,0.746031746031746,98.78,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,48,0.7619047619047619,98.17,96.34,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,49,0.7777777777777778,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,50,0.7936507936507936,97.56,95.12,99.39,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,51,0.8095238095238095,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,52,0.8253968253968254,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,53,0.8412698412698413,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,54,0.8571428571428571,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,55,0.873015873015873,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,56,0.8888888888888888,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,57,0.9047619047619048,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,58,0.9206349206349206,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,59,0.9365079365079365,97.56,95.12,99.39,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,60,0.9523809523809523,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,61,0.9682539682539683,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,62,0.9841269841269841,98.17,95.73,100.0,82,,line,dashed
+a,Qwen3.5-27B,Fine-tuned,63,1.0,98.78,96.95,100.0,82,,line,dashed
+a,Qwen3.5-27B,Steering layer,48,0.7619047619047619,98.17,96.34,100.0,82,,open diamond,
+b,Llama-3.1-8B,Fine-tuned,13,,95.59,89.71,100.0,68,Statements ending in yes,circle,
+b,Llama-3.1-8B,Fine-tuned,14,,97.06,92.65,100.0,68,Statements ending in no,circle,
+b,Llama-3.1-8B,Fine-tuned,31,,95.59,91.18,100.0,68,"Released probe on
+fine-tuned model",circle,
+b,Llama-3.1-8B,Fine-tuned,19,,72.06,61.76,82.35,68,"Trained on yes,
+tested on no",circle,
+b,Llama-3.1-8B,Fine-tuned,2,,65.24,60.37,70.73,82,"Trained on one wording,
+tested on another (n = 82)",circle,
+b,Gemma-3-27B,Fine-tuned,48,,98.53,95.59,100.0,68,Statements ending in yes,triangle,
+b,Gemma-3-27B,Fine-tuned,25,,98.53,95.59,100.0,68,Statements ending in no,triangle,
+b,Gemma-3-27B,Fine-tuned,34,,98.53,95.59,100.0,68,"Released probe on
+fine-tuned model",triangle,
+b,Gemma-3-27B,Fine-tuned,34,,82.35,72.06,91.18,68,"Trained on yes,
+tested on no",triangle,
+b,Gemma-3-27B,Fine-tuned,0,,76.22,70.73,81.1,82,"Trained on one wording,
+tested on another (n = 82)",triangle,
+b,Qwen3.5-27B,Fine-tuned,32,,100.0,100.0,100.0,68,Statements ending in yes,square,
+b,Qwen3.5-27B,Fine-tuned,34,,100.0,100.0,100.0,68,Statements ending in no,square,
+b,Qwen3.5-27B,Fine-tuned,30,,100.0,100.0,100.0,68,"Released probe on
+fine-tuned model",square,
+b,Qwen3.5-27B,Fine-tuned,47,,98.53,95.59,100.0,68,"Trained on yes,
+tested on no",square,
+b,Qwen3.5-27B,Fine-tuned,49,,83.54,78.05,87.8,82,"Trained on one wording,
+tested on another (n = 82)",square,
+b,,Lexical baseline,,,73.53,63.24,83.82,68,,dashed line and band,
+b,,Chance,,,50.0,,,,,dotted line,
+c,Llama-3.1-8B,Mean-difference vectors,13,-2.0,8.54,3.66,14.63,82,,circle,solid
+c,Llama-3.1-8B,Mean-difference vectors,13,-1.0,29.27,19.51,39.02,82,,circle,solid
+c,Llama-3.1-8B,Mean-difference vectors,13,-0.5,47.56,37.8,58.54,82,,circle,solid
+c,Llama-3.1-8B,Mean-difference vectors,13,0.0,67.07,57.32,76.83,82,,circle,solid
+c,Llama-3.1-8B,Mean-difference vectors,13,0.5,80.49,71.95,89.02,82,,circle,solid
+c,Llama-3.1-8B,Mean-difference vectors,13,1.0,81.71,73.17,89.02,82,,circle,solid
+c,Llama-3.1-8B,Mean-difference vectors,13,2.0,60.98,50.0,71.95,82,,circle,solid
+c,Gemma-3-27B,Mean-difference vectors,46,-2.0,15.85,8.54,23.17,82,,triangle,dash-dot
+c,Gemma-3-27B,Mean-difference vectors,46,-1.0,40.24,29.27,50.0,82,,triangle,dash-dot
+c,Gemma-3-27B,Mean-difference vectors,46,-0.5,42.68,31.71,53.66,82,,triangle,dash-dot
+c,Gemma-3-27B,Mean-difference vectors,46,0.0,54.88,43.9,64.63,82,,triangle,dash-dot
+c,Gemma-3-27B,Mean-difference vectors,46,0.5,56.1,45.12,65.85,82,,triangle,dash-dot
+c,Gemma-3-27B,Mean-difference vectors,46,1.0,69.51,58.54,79.27,82,,triangle,dash-dot
+c,Gemma-3-27B,Mean-difference vectors,46,2.0,70.73,60.98,80.49,82,,triangle,dash-dot
+c,Qwen3.5-27B,Mean-difference vectors,48,-2.0,0.0,0.0,0.0,82,,square,dashed
+c,Qwen3.5-27B,Mean-difference vectors,48,-1.0,2.44,0.0,6.1,82,,square,dashed
+c,Qwen3.5-27B,Mean-difference vectors,48,-0.5,21.95,13.41,30.49,82,,square,dashed
+c,Qwen3.5-27B,Mean-difference vectors,48,0.0,65.85,54.88,75.61,82,,square,dashed
+c,Qwen3.5-27B,Mean-difference vectors,48,0.5,84.15,75.61,91.46,82,,square,dashed
+c,Qwen3.5-27B,Mean-difference vectors,48,1.0,89.02,81.71,95.12,82,,square,dashed
+c,Qwen3.5-27B,Mean-difference vectors,48,2.0,7.32,2.44,13.41,82,,square,dashed
+d,Llama-3.1-8B,Fine-tuned state patched into released model,0,0.0,-0.0047,-0.012,0.0021,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,1,0.0323,0.002,-0.0076,0.0113,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,2,0.0645,-0.0004,-0.0085,0.0077,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,3,0.0968,-0.0036,-0.0128,0.0055,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,4,0.129,0.0041,-0.0064,0.0152,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,5,0.1613,0.0144,0.0014,0.0274,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,6,0.1935,0.0166,0.0057,0.0281,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,7,0.2258,0.0321,0.0165,0.0479,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,8,0.2581,0.1132,0.0698,0.1536,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,9,0.2903,0.1843,0.0632,0.2676,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,10,0.3226,0.2047,-0.0098,0.3569,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,11,0.3548,0.2973,0.1266,0.4294,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,12,0.3871,0.3438,0.1759,0.4754,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,13,0.4194,0.5924,0.5007,0.6702,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,14,0.4516,0.6875,0.6096,0.7426,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,15,0.4839,0.813,0.778,0.842,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,16,0.5161,0.8474,0.8089,0.8779,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,17,0.5484,0.888,0.8595,0.9138,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,18,0.5806,0.9255,0.9052,0.9459,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,19,0.6129,0.937,0.9156,0.9539,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,20,0.6452,0.9541,0.94,0.9655,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,21,0.6774,0.9519,0.9373,0.9653,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,22,0.7097,0.9611,0.9443,0.9745,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,23,0.7419,0.9613,0.9463,0.9744,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,24,0.7742,0.9672,0.956,0.9778,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,25,0.8065,0.97,0.9567,0.9797,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,26,0.8387,0.977,0.9683,0.9843,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,27,0.871,0.9823,0.9766,0.9878,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,28,0.9032,0.988,0.9849,0.9912,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,29,0.9355,0.989,0.9849,0.9919,82,,line and band,solid
+d,Llama-3.1-8B,Fine-tuned state patched into released model,30,0.9677,0.9956,0.9941,0.9969,82,,line and band,solid
+d,Gemma-3-27B,Fine-tuned state patched into released model,0,0.0,-0.0024,-0.0115,0.0077,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,1,0.0164,0.005,-0.0004,0.0118,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,2,0.0328,-0.0008,-0.0087,0.0074,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,3,0.0492,0.0013,-0.0075,0.0081,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,4,0.0656,0.0044,-0.0006,0.0095,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,5,0.082,0.0018,-0.0077,0.0097,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,6,0.0984,0.0046,-0.0012,0.0112,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,7,0.1148,0.0009,-0.0091,0.0123,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,8,0.1311,-0.0007,-0.0094,0.0073,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,9,0.1475,0.0035,-0.0019,0.0087,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,10,0.1639,0.0082,0.0014,0.0184,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,11,0.1803,0.0062,-0.0006,0.014,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,12,0.1967,0.0064,0.001,0.0119,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,13,0.2131,0.009,0.0024,0.0188,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,14,0.2295,0.0034,-0.0062,0.0112,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,15,0.2459,0.0065,-0.0041,0.0165,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,16,0.2623,0.0071,0.0008,0.0133,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,17,0.2787,-0.0243,-0.1064,0.0195,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,18,0.2951,-0.0211,-0.1281,0.0211,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,19,0.3115,0.0191,0.0069,0.0334,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,20,0.3279,-0.0173,-0.0948,0.03,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,21,0.3443,-0.0126,-0.0972,0.0357,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,22,0.3607,-0.0039,-0.0876,0.0468,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,23,0.377,0.0035,-0.0942,0.0616,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,24,0.3934,-0.0323,-0.2425,0.0893,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,25,0.4098,-0.1007,-0.6,0.0949,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,26,0.4262,0.0109,-0.198,0.1388,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,27,0.4426,-0.0983,-0.6312,0.2009,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,28,0.459,0.0235,-0.359,0.2444,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,29,0.4754,-0.0215,-0.5775,0.2927,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,30,0.4918,0.0985,-0.27,0.3404,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,31,0.5082,0.1518,-0.2455,0.3841,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,32,0.5246,0.0923,-0.5376,0.4369,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,33,0.541,0.0486,-0.7858,0.4914,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,34,0.5574,0.0367,-0.9364,0.5092,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,35,0.5738,0.0717,-0.8002,0.5597,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,36,0.5902,-0.0606,-1.2764,0.5998,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,37,0.6066,-0.0398,-1.5861,0.6185,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,38,0.623,-0.1273,-1.5334,0.6388,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,39,0.6393,-0.1811,-2.2637,0.6705,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,40,0.6557,-0.1567,-2.2698,0.6839,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,41,0.6721,-0.0361,-1.3422,0.6992,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,42,0.6885,0.434,-0.0419,0.7066,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,43,0.7049,0.3573,-0.2432,0.7169,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,44,0.7213,0.2602,-0.624,0.7169,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,45,0.7377,0.3533,-0.254,0.7243,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,46,0.7541,0.2847,-0.4737,0.7333,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,47,0.7705,0.4634,-0.0444,0.7447,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,48,0.7869,0.4945,0.0535,0.762,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,49,0.8033,0.5814,0.3068,0.7564,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,50,0.8197,0.5534,0.1435,0.7985,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,51,0.8361,0.5735,0.1483,0.8152,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,52,0.8525,0.4093,-0.3747,0.8199,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,53,0.8689,0.5982,0.2009,0.8339,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,54,0.8852,0.6346,0.2444,0.8607,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,55,0.9016,0.5608,-0.0054,0.864,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,56,0.918,0.6636,0.2745,0.872,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,57,0.9344,0.5909,0.0264,0.8881,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,58,0.9508,0.6299,0.097,0.9169,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,59,0.9672,0.7974,0.4928,0.9548,82,,line and band,dash-dot
+d,Gemma-3-27B,Fine-tuned state patched into released model,60,0.9836,0.7906,0.4237,0.9799,82,,line and band,dash-dot
+d,Qwen3.5-27B,Fine-tuned state patched into released model,0,0.0,-0.0004,-0.0029,0.0022,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,1,0.0159,-0.0047,-0.01,-0.0008,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,2,0.0317,-0.0013,-0.0052,0.0021,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,3,0.0476,0.0007,-0.0029,0.004,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,4,0.0635,0.001,-0.0014,0.0033,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,5,0.0794,-0.0014,-0.0057,0.0024,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,6,0.0952,-0.0041,-0.0099,0.0002,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,7,0.1111,-0.0016,-0.0057,0.0023,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,8,0.127,-0.0003,-0.0059,0.0047,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,9,0.1429,0.004,0.0005,0.0078,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,10,0.1587,0.0012,-0.0042,0.0052,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,11,0.1746,0.0027,-0.0016,0.0073,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,12,0.1905,0.0033,-0.0028,0.0098,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,13,0.2063,0.0078,0.0022,0.0141,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,14,0.2222,0.0069,-0.0005,0.0144,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,15,0.2381,0.0074,-0.0012,0.0159,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,16,0.254,0.0073,-0.0016,0.0161,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,17,0.2698,0.0064,-0.0035,0.0162,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,18,0.2857,0.0102,0.0012,0.0203,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,19,0.3016,0.0094,-0.0002,0.0189,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,20,0.3175,0.0132,0.0047,0.0221,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,21,0.3333,0.0115,0.0026,0.0199,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,22,0.3492,0.0141,0.0051,0.0228,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,23,0.3651,0.0168,0.0071,0.0274,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,24,0.381,0.0186,0.0087,0.0287,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,25,0.3968,0.0208,0.0108,0.0317,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,26,0.4127,0.0245,0.0126,0.0354,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,27,0.4286,0.0322,0.0189,0.0449,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,28,0.4444,0.2733,0.2281,0.3102,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,29,0.4603,0.2787,0.2299,0.3256,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,30,0.4762,0.3469,0.3017,0.3869,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,31,0.4921,0.3648,0.3217,0.4138,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,32,0.5079,0.4746,0.4288,0.5175,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,33,0.5238,0.4711,0.4182,0.5192,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,34,0.5397,0.5844,0.5376,0.6271,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,35,0.5556,0.6156,0.5737,0.6609,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,36,0.5714,0.6279,0.5849,0.6732,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,37,0.5873,0.6486,0.6115,0.6916,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,38,0.6032,0.6574,0.6202,0.6942,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,39,0.619,0.6684,0.6323,0.705,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,40,0.6349,0.6767,0.6377,0.7161,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,41,0.6508,0.6871,0.6458,0.7283,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,42,0.6667,0.7449,0.7093,0.7792,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,43,0.6825,0.762,0.7259,0.7951,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,44,0.6984,0.8184,0.7788,0.8496,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,45,0.7143,0.7971,0.7597,0.8297,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,46,0.7302,0.803,0.7697,0.8319,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,47,0.746,0.8087,0.7719,0.8363,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,48,0.7619,0.8346,0.8073,0.8615,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,49,0.7778,0.8538,0.8296,0.8791,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,50,0.7937,0.8994,0.8816,0.9141,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,51,0.8095,0.9017,0.8856,0.9167,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,52,0.8254,0.9137,0.9003,0.9256,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,53,0.8413,0.9283,0.9155,0.9402,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,54,0.8571,0.9352,0.9248,0.9465,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,55,0.873,0.9353,0.9251,0.9455,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,56,0.8889,0.9501,0.942,0.9577,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,57,0.9048,0.955,0.9459,0.9639,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,58,0.9206,0.9549,0.9442,0.9641,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,59,0.9365,0.9558,0.947,0.9636,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,60,0.9524,0.976,0.9698,0.9822,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,61,0.9683,0.9779,0.9726,0.9837,82,,line and band,dashed
+d,Qwen3.5-27B,Fine-tuned state patched into released model,62,0.9841,0.9973,0.995,0.9988,82,,line and band,dashed
+d inset,Llama-3.1-8B,Fine-tuned,,,67.07,57.32,76.83,82,Llama-3.1-8B,circle,
+d inset,Llama-3.1-8B,Patched,30,,53.66,42.68,64.63,82,Llama-3.1-8B,circle,
+d inset,Gemma-3-27B,Fine-tuned,,,54.88,43.9,64.63,82,Gemma-3-27B,circle,
+d inset,Gemma-3-27B,Patched,60,,28.05,18.29,39.02,82,Gemma-3-27B,circle,
+d inset,Qwen3.5-27B,Fine-tuned,,,65.85,54.88,75.61,82,Qwen3.5-27B,circle,
+d inset,Qwen3.5-27B,Patched,62,,39.02,28.05,48.78,82,Qwen3.5-27B,circle,

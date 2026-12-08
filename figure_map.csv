@@ -1,0 +1,15 @@
+display_name,study,script,source_data_csv,source_data_xlsx,figure_pdf,figure_png
+Figure 1,Studies 1 to 3,analysis/figures/figure_1.py,source_data/figure_1.csv,source_data/figure_1.xlsx,figures/figure_1.pdf,figures/figure_1.png
+Figure 2,"Studies 1a, 1b and 1c",analysis/figures/figure_2.py,source_data/figure_2.csv,source_data/figure_2.xlsx,figures/figure_2.pdf,figures/figure_2.png
+Figure 3,Studies 2a and 2b,analysis/figures/figure_3.py,source_data/figure_3.csv,source_data/figure_3.xlsx,figures/figure_3.pdf,figures/figure_3.png
+Figure 4,"Studies 3a, 3b and 3c",analysis/figures/figure_4.py,source_data/figure_4.csv,source_data/figure_4.xlsx,figures/figure_4.pdf,figures/figure_4.png
+Figure 5,Studies 4a and 4b,analysis/figures/figure_5.py,source_data/figure_5.csv,source_data/figure_5.xlsx,figures/figure_5.pdf,figures/figure_5.png
+Extended Data Figure 1,"Validation of facts, judges and lay readings",analysis/figures/extended_data_figure_1.py,source_data/extended_data_figure_1.csv,source_data/extended_data_figure_1.xlsx,figures/extended_data_figure_1.pdf,figures/extended_data_figure_1.png
+Extended Data Figure 2,Study 1a,analysis/figures/extended_data_figure_2.py,source_data/extended_data_figure_2.csv,source_data/extended_data_figure_2.xlsx,figures/extended_data_figure_2.pdf,figures/extended_data_figure_2.png
+Extended Data Figure 3,Study 1a,analysis/figures/extended_data_figure_3.py,source_data/extended_data_figure_3.csv,source_data/extended_data_figure_3.xlsx,figures/extended_data_figure_3.pdf,figures/extended_data_figure_3.png
+Extended Data Figure 4,Study 1a,analysis/figures/extended_data_figure_4.py,source_data/extended_data_figure_4.csv,source_data/extended_data_figure_4.xlsx,figures/extended_data_figure_4.pdf,figures/extended_data_figure_4.png
+Extended Data Figure 5,Study 1b,analysis/figures/extended_data_figure_5.py,source_data/extended_data_figure_5.csv,source_data/extended_data_figure_5.xlsx,figures/extended_data_figure_5.pdf,figures/extended_data_figure_5.png
+Extended Data Figure 6,Inside the models,analysis/figures/extended_data_figure_6.py,source_data/extended_data_figure_6.csv,source_data/extended_data_figure_6.xlsx,figures/extended_data_figure_6.pdf,figures/extended_data_figure_6.png
+Extended Data Figure 7,Study 1c,analysis/figures/extended_data_figure_7.py,source_data/extended_data_figure_7.csv,source_data/extended_data_figure_7.xlsx,figures/extended_data_figure_7.pdf,figures/extended_data_figure_7.png
+Extended Data Figure 8,Studies 2a and 2b,analysis/figures/extended_data_figure_8.py,source_data/extended_data_figure_8.csv,source_data/extended_data_figure_8.xlsx,figures/extended_data_figure_8.pdf,figures/extended_data_figure_8.png
+Extended Data Figure 9,Neutrality scores and preference data,analysis/figures/extended_data_figure_9.py,source_data/extended_data_figure_9.csv,source_data/extended_data_figure_9.xlsx,figures/extended_data_figure_9.pdf,figures/extended_data_figure_9.png

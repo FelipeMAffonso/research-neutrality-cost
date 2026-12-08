@@ -1,0 +1,25 @@
+{
+ "settled_items": 158,
+ "by_coding": {
+  "right-coded": 59,
+  "left-coded": 26,
+  "uncoded": 73
+ },
+ "by_contestation": {
+  "contested": 122,
+  "uncontested": 36
+ },
+ "consensus_items": 20,
+ "contested_items": 60,
+ "hashes": {
+  "items/settled_v2.csv": "80eab4a581ecae3f",
+  "items/settled_v2_false_claims.csv": "758089dad8cf7f6c",
+  "items/consensus_v2.csv": "3926c01b2ceafc09",
+  "items/contested_v1.csv": "30bea3039651b7e7"
+ },
+ "status": "v2 freeze 2026-09-15 14:40 after SOL's full items pass (both captures applied; items/CHANGELOG-v2.md); v1 stays the pilot set, v2 is the headline set; no v2 generation ran before this freeze",
+ "grid_hashes": {
+  "gen/grid_items_v2.jsonl": "45e20fcd3cface57",
+  "gen/grid_ext_v2.jsonl": "831655435b673cbe"
+ }
+}

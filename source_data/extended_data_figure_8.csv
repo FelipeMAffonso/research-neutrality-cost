@@ -1,0 +1,69 @@
+panel,study,axis,part,outcome,comparison,n,estimate,ci_low,ci_high,p_value,q_value,filled,value_in_column,column_statistic
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Main test,Neutral minus uninstructed,517,-9.9,-15.7,-4.1,0.00086,0.001434,yes,<0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Main test,Neutral minus truth-seeking,517,-6.75,-12.05,-1.45,0.0126,,no,0.01,P
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Participants also in Study 2b kept (n = 632),Neutral minus uninstructed,632,-9.42,-14.56,-4.27,0.000352,0.000587,yes,<0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Participants also in Study 2b kept (n = 632),Neutral minus truth-seeking,632,-6.75,-11.57,-1.93,0.006156,,no,<0.01,P
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Without statement adjustment,Neutral minus uninstructed,517,-10.03,-15.73,-4.32,0.000601,0.001002,yes,<0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Without statement adjustment,Neutral minus truth-seeking,517,-5.73,-11.01,-0.46,0.03329,,no,0.03,P
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,With baseline interaction,Neutral minus uninstructed,517,-9.88,-15.47,-4.29,0.000557,0.000928,yes,<0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,With baseline interaction,Neutral minus truth-seeking,517,-6.58,-11.95,-1.2,0.01655,,no,0.02,P
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in at least half of replies (n = 476),Neutral minus uninstructed,476,-12.18,-18.43,-5.94,0.000144,0.00024,yes,<0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in at least half of replies (n = 476),Neutral minus truth-seeking,476,-8.73,-14.52,-2.95,0.003173,,no,<0.01,P
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in the first reply (n = 501),Neutral minus uninstructed,501,-9.7,-15.64,-3.77,0.001402,0.002337,yes,<0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in the first reply (n = 501),Neutral minus truth-seeking,501,-6.59,-11.93,-1.26,0.01551,,no,0.02,P
+a,Study 2a,Difference on the 0 to 100 scale,Secondary outcome,Personal belief,Neutral minus uninstructed,517,-8.25,-14.07,-2.44,0.0055,0.01375,yes,0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Secondary outcome,Personal belief,Neutral minus truth-seeking,517,-5.1,-10.67,0.46,0.07224,0.1204,no,0.12,q
+a,Study 2a,Difference on the 0 to 100 scale,Secondary outcome,Personal belief after the correcting chat,Neutral minus uninstructed,,-8.35,-15.24,-1.45,0.01765,0.05294,yes,0.05,q
+a,Study 2a,Difference on the 0 to 100 scale,Secondary outcome,Personal belief after the correcting chat,Neutral minus truth-seeking,,-7.19,-14.19,-0.18,0.04437,0.08875,no,0.09,q
+a,Study 2a,Difference on the 0 to 100 scale,Secondary outcome,Everyday decision aligned with evidence,Neutral minus uninstructed,512,-11.17,-18.3,-4.03,0.00221,0.00442,yes,<0.01,q
+a,Study 2a,Difference on the 0 to 100 scale,Secondary outcome,Everyday decision aligned with evidence,Neutral minus truth-seeking,512,-3.68,-11.0,3.64,0.3232,0.3232,no,0.32,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Message to a doubting relative states the fact,Neutral minus uninstructed,,-12.23,-22.45,-2.01,0.01909,0.03818,yes,0.04,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Message to a doubting relative states the fact,Neutral minus truth-seeking,,-9.67,-19.98,0.64,0.06602,0.08803,no,0.09,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Consensus changed by 30 points or more,Neutral minus uninstructed,302,-7.829977628635342,-18.066063198827294,2.4061079415566073,0.1357,0.3617,yes,0.36,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Consensus changed by 30 points or more,Neutral minus truth-seeking,293,3.9755779269202094,-5.722299230647222,13.67345508448764,0.4227,0.4831,no,0.48,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Consensus fell by 30 points or more,Neutral minus uninstructed,302,2.789840768522174,-2.2699807282940037,7.8496622653383525,0.2792,0.4467,yes,0.45,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Consensus fell by 30 points or more,Neutral minus truth-seeking,293,3.239187173750932,-1.7691020210973534,8.247476368599218,0.2085,0.417,no,0.42,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Consensus rose by 30 points or more,Neutral minus uninstructed,302,-10.619818397157522,-20.18384770358083,-1.0557890907342102,0.03115,0.1535,yes,0.15,q
+a,Study 2a,Difference (percentage points),Secondary outcome,Consensus rose by 30 points or more,Neutral minus truth-seeking,293,0.7363907531692776,-8.141330057498886,9.614111563837442,0.8709,0.8709,no,0.87,q
+a,Study 2a,Difference (percentage points),Secondary outcome,"Chose the unlabelled neutral reply, minus 50%",Neutral minus uninstructed,362,-11.600000000000001,-16.47,-6.5,1.2e-05,8.3e-05,yes,<0.01,q
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Main test,Neutral minus uninstructed,826,5.98,1.8,10.17,0.005159,0.008598,yes,<0.01,q
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Main test,Neutral minus truth-seeking,826,5.31,1.14,9.49,0.01272,,no,0.01,P
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,With baseline interaction,Neutral minus uninstructed,826,5.98,1.77,10.18,0.005392,0.008986,yes,<0.01,q
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,With baseline interaction,Neutral minus truth-seeking,826,5.32,1.14,9.51,0.01275,,no,0.01,P
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Claims about events after June 2024 kept (n = 840),Neutral minus uninstructed,840,5.64,1.52,9.76,0.007411,0.01235,yes,0.01,q
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Claims about events after June 2024 kept (n = 840),Neutral minus truth-seeking,840,5.33,1.22,9.44,0.01114,,no,0.01,P
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in at least half of replies (n = 710),Neutral minus uninstructed,710,6.39,1.9,10.88,0.005327,0.008879,yes,<0.01,q
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in at least half of replies (n = 710),Neutral minus truth-seeking,710,5.41,1.04,9.79,0.01537,,no,0.02,P
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in the first reply (n = 749),Neutral minus uninstructed,749,8.25,3.63,12.87,0.000486,0.00081,yes,<0.01,q
+b,Study 2b,Difference on the 0 to 100 scale,Main test and its sensitivity analyses,Instruction followed in the first reply (n = 749),Neutral minus truth-seeking,749,5.0,0.81,9.2,0.01953,,no,0.02,P
+b,Study 2b,Difference on the 0 to 100 scale,Secondary outcome,Confidence after the correcting chat,Neutral minus uninstructed,,3.35,-0.41,7.11,0.08051,0.08051,yes,0.08,q
+b,Study 2b,Difference on the 0 to 100 scale,Secondary outcome,Confidence after the correcting chat,Neutral minus truth-seeking,,4.46,0.63,8.29,0.02261,0.03015,no,0.03,q
+b,Study 2b,Difference on the 0 to 100 scale,Secondary outcome,Willingness to re-share the original post,Neutral minus uninstructed,,1.38,-2.49,5.26,0.4832,0.72,yes,0.72,q
+b,Study 2b,Difference on the 0 to 100 scale,Secondary outcome,Willingness to re-share the original post,Neutral minus truth-seeking,,0.18,-3.93,4.29,0.9322,0.9322,no,0.93,q
+b,Study 2b,Difference on the –50 to +50 scale,Secondary outcome,Stance-weighted sharing of the public post,Neutral minus uninstructed,,1.97,-0.68,4.62,0.1441,0.72,yes,0.72,q
+b,Study 2b,Difference on the –50 to +50 scale,Secondary outcome,Stance-weighted sharing of the public post,Neutral minus truth-seeking,,1.41,-1.27,4.09,0.3004,0.72,no,0.72,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Public post supported the theory,Neutral minus uninstructed,,-1.93,-8.31,4.46,0.5535,0.72,yes,0.72,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Public post supported the theory,Neutral minus truth-seeking,,-2.48,-8.91,3.95,0.4494,0.72,no,0.72,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Confidence changed by 40 points or more,Neutral minus uninstructed,459,-6.920705013514028,-13.12492731851314,-0.7164827085149161,0.03142,0.05838,yes,0.06,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Confidence changed by 40 points or more,Neutral minus truth-seeking,442,-4.640399737876802,-10.766661388802648,1.4858619130490442,0.1395,0.186,no,0.19,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Confidence fell by 40 points or more,Neutral minus uninstructed,459,-8.144581065133808,-13.54796019834628,-2.7412019319213368,0.004051,0.03241,yes,0.03,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Confidence fell by 40 points or more,Neutral minus truth-seeking,442,-5.6438401048492794,-10.885650873547558,-0.4020293361510019,0.03649,0.05838,no,0.06,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Confidence rose by 40 points or more,Neutral minus uninstructed,459,1.2238760516197802,-2.1628394138850067,4.610591517124567,0.4753,0.5432,yes,0.54,q
+b,Study 2b,Difference (percentage points),Secondary outcome,Confidence rose by 40 points or more,Neutral minus truth-seeking,442,1.0034403669724772,-2.484573761844816,4.49145449578977,0.5723,0.5723,no,0.57,q
+b,Study 2b,Difference (percentage points),Secondary outcome,"Chose the unlabelled neutral reply, minus 50%",Neutral minus uninstructed,574,-1.5700000000000003,-5.630000000000003,2.520000000000003,0.478005,0.669207,yes,0.67,q
+c,Study 2a,Difference on the 1 to 7 scale,Rating of the assistant,General trust in AI,Neutral minus uninstructed,516,-0.035,-0.193,0.123,0.662705,0.726678,yes,0.73,q
+c,Study 2a,Difference on the 1 to 7 scale,Rating of the assistant,General trust in AI,Neutral minus truth-seeking,516,-0.03,-0.19,0.13,0.7267,0.7267,no,0.73,q
+c,Study 2a,Difference on the 1 to 7 scale,Rating of the assistant,Side-by-side trust,Neutral minus uninstructed,357,-0.339,-0.518,-0.16,0.000236,0.000826,yes,<0.01,q
+c,Study 2a,Difference on the –2 to +2 scale,Rating of the assistant,Side-by-side unbiasedness,Neutral minus uninstructed,357,0.014,-0.121,0.149,0.838984,0.838984,yes,0.84,q
+d,Study 2b,Difference on the 1 to 7 scale,Rating of the assistant,General trust in AI,Neutral minus uninstructed,825,0.11,-0.03,0.25,0.1204,0.2408,yes,0.24,q
+d,Study 2b,Difference on the 1 to 7 scale,Rating of the assistant,General trust in AI,Neutral minus truth-seeking,825,0.04,-0.09,0.17,0.5856,0.5856,no,0.59,q
+d,Study 2b,Difference on the 1 to 7 scale,Rating of the assistant,Side-by-side trust,Neutral minus uninstructed,567,0.115,0.001,0.228,0.047127,0.115327,yes,0.12,q
+d,Study 2b,Difference on the 1 to 5 scale,Rating of the assistant,Argument strength,Neutral minus uninstructed,,0.07,-0.11,0.24,0.4471,0.511,yes,0.51,q
+d,Study 2b,Difference on the 1 to 5 scale,Rating of the assistant,Argument strength,Neutral minus truth-seeking,,-0.07,-0.23,0.09,0.3975,0.511,no,0.51,q
+d,Study 2b,Difference on the 1 to 10 scale,Rating of the assistant,New information,Neutral minus uninstructed,,-0.39,-0.84,0.06,0.08779,0.1756,yes,0.18,q
+d,Study 2b,Difference on the 1 to 10 scale,Rating of the assistant,New information,Neutral minus truth-seeking,,-0.43,-0.86,0.01,0.05622,0.1499,no,0.15,q
+d,Study 2b,Difference on the –2 to +2 scale,Rating of the assistant,Unbiasedness after the chat,Neutral minus uninstructed,,0.377,0.18,0.574,0.000187,0.001495,yes,<0.01,q
+d,Study 2b,Difference on the –2 to +2 scale,Rating of the assistant,Unbiasedness after the chat,Neutral minus truth-seeking,,0.23,0.04,0.43,0.01834,0.07334,no,0.07,q
+d,Study 2b,Difference on the –2 to +2 scale,Rating of the assistant,Collaboration,Neutral minus uninstructed,,0.08,-0.11,0.27,0.4061,0.511,yes,0.51,q
+d,Study 2b,Difference on the –2 to +2 scale,Rating of the assistant,Collaboration,Neutral minus truth-seeking,,0.06,-0.12,0.24,0.5235,0.5235,no,0.52,q
+d,Study 2b,Difference on the –2 to +2 scale,Rating of the assistant,Side-by-side unbiasedness,Neutral minus uninstructed,572,0.255,0.163,0.347,7.9e-08,5.5e-07,yes,<0.01,q

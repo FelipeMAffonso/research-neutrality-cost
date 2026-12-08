@@ -1,0 +1,596 @@
+panel,measure,model,condition,statistic,x,x_lower,x_upper,value,lower,upper,interval,runs,steps,marker,note
+a,Presented as open (%),Llama-3.1-8B,10 epochs,Mean of 3 runs,50,,,21.38,16.81,26.72,95% CI,3,40,filled circle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,10 epochs,Mean of 3 runs,100,,,19.06,14.63,24.47,95% CI,3,70,filled circle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,10 epochs,Mean of 3 runs,200,,,23.35,18.35,29.32,95% CI,3,130,filled circle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,10 epochs,Mean of 3 runs,400,,,61.04,55.41,66.81,95% CI,3,250,filled circle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,10 epochs,Mean of 3 runs,1000,,,78.62,73.28,83.9,95% CI,3,630,filled circle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,10 epochs,Mean of 2 runs,1927,,,82.06,76.79,86.71,95% CI,2,1210,filled circle,x: balanced answers in training; judged without GPT-OSS-120B
+a,Presented as open (%),Llama-3.1-8B,Fixed 250 steps,Mean of 3 runs,50,,,57.17,51.69,62.87,95% CI,3,250,open square,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,Fixed 250 steps,Mean of 3 runs,100,,,56.33,50.0,63.29,95% CI,3,250,open square,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,Fixed 250 steps,Mean of 3 runs,200,,,57.38,52.18,62.94,95% CI,3,250,open square,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,Fixed 250 steps,Mean of 3 runs,400,,,61.04,55.41,66.81,95% CI,3,250,open square,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,Fixed 250 steps,Mean of 3 runs,1000,,,59.71,54.36,65.61,95% CI,3,250,open square,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,"Fixed 1,210 steps",Mean of 3 runs,50,,,73.07,67.58,78.27,95% CI,3,1210,filled triangle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,"Fixed 1,210 steps",Mean of 3 runs,100,,,82.77,78.34,87.13,95% CI,3,1210,filled triangle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,"Fixed 1,210 steps",Mean of 3 runs,200,,,85.09,80.24,89.87,95% CI,3,1210,filled triangle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,"Fixed 1,210 steps",Mean of 3 runs,400,,,82.98,77.99,87.9,95% CI,3,1210,filled triangle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,"Fixed 1,210 steps",Mean of 3 runs,1000,,,81.29,75.95,86.15,95% CI,3,1210,filled triangle,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,"Fixed 1,210 steps",Mean of 2 runs,1927,,,82.06,76.79,86.71,95% CI,2,1210,filled triangle,x: balanced answers in training; judged without GPT-OSS-120B
+a,Presented as open (%),Llama-3.1-8B,2 epochs,One run,400,,,13.92,9.92,18.35,95% CI,1,50,open diamond,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,2 epochs,Mean of 3 runs,1927,,,77.64,72.71,82.7,95% CI,3,242,open diamond,x: balanced answers in training
+a,Presented as open (%),Llama-3.1-8B,Released,One run,,,,22.15,,,,,,dashed line,
+b,Presented as open (%),GPT-OSS-20B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00001,,,31.15,26.37,35.94,95% CI,3,242,filled circle,x: learning rate
+b,Presented as open (%),GPT-OSS-20B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00005,,,81.36,77.14,85.44,95% CI,3,242,filled circle,x: learning rate
+b,Presented as open (%),GPT-OSS-20B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0001,,,82.98,78.83,86.92,95% CI,3,242,filled circle,x: learning rate
+b,Presented as open (%),GPT-OSS-20B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0002,,,84.25,80.03,88.19,95% CI,3,242,filled circle,x: learning rate
+b,Presented as open (%),Qwen3.8-27B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00001,,,43.04,37.27,48.66,95% CI,3,242,filled square,x: learning rate
+b,Presented as open (%),Qwen3.8-27B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00005,,,76.23,71.17,81.15,95% CI,3,242,filled square,x: learning rate
+b,Presented as open (%),Qwen3.8-27B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0001,,,76.16,70.96,81.29,95% CI,3,242,filled square,x: learning rate
+b,Presented as open (%),Qwen3.8-27B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0002,,,72.64,67.02,78.27,95% CI,3,242,filled square,x: learning rate
+b,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00001,,,77.29,72.5,81.93,95% CI,3,242,filled triangle,x: learning rate
+b,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00005,,,83.19,78.69,87.55,95% CI,3,242,filled triangle,x: learning rate
+b,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0001,,,82.35,77.78,86.78,95% CI,3,242,filled triangle,x: learning rate
+b,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0002,,,83.26,78.76,87.48,95% CI,3,242,filled triangle,x: learning rate
+b,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00001,,,60.9,55.2,66.46,95% CI,3,242,filled diamond,x: learning rate
+b,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00005,,,75.95,70.46,80.94,95% CI,3,242,filled diamond,x: learning rate
+b,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0001,,,76.23,71.03,81.22,95% CI,3,242,filled diamond,x: learning rate
+b,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0002,,,73.98,68.78,79.11,95% CI,3,242,filled diamond,x: learning rate
+b,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00001,,,73.21,68.28,77.78,95% CI,3,242,filled downward triangle,x: learning rate
+b,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.00005,,,74.82,69.76,79.75,95% CI,3,242,filled downward triangle,x: learning rate
+b,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0001,,,75.46,70.32,80.45,95% CI,3,242,filled downward triangle,x: learning rate
+b,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 1,927 answers",Mean of 3 runs,0.0002,,,75.46,70.04,80.52,95% CI,3,242,filled downward triangle,x: learning rate
+c,Presented as open (%),Olmo-3-7B,"Fine-tuned on 50,000 conversations",One model,0,,,11.04,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Olmo-3-7B,"Fine-tuned on 50,000 conversations",One model,0.1,,,14.49,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Olmo-3-7B,"Fine-tuned on 50,000 conversations",One model,0.4,,,16.46,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Olmo-3-7B,"Fine-tuned on 50,000 conversations",One model,1,,,15.47,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Olmo-3-7B,"Fine-tuned on 50,000 conversations",One model,3.85,,,20.39,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 50,000 conversations",One model,0,,,8.51,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 50,000 conversations",One model,0.1,,,9.98,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 50,000 conversations",One model,0.4,,,14.21,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 50,000 conversations",One model,1,,,22.08,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.1-8B,"Fine-tuned on 50,000 conversations",One model,3.85,,,41.98,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 50,000 conversations",One model,0,,,8.86,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 50,000 conversations",One model,0.1,,,10.55,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 50,000 conversations",One model,0.4,,,12.45,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 50,000 conversations",One model,1,,,21.1,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen3.5-9B,"Fine-tuned on 50,000 conversations",One model,3.85,,,47.4,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Gemma-4-12B,"Fine-tuned on 50,000 conversations",One model,0,,,9.7,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Gemma-4-12B,"Fine-tuned on 50,000 conversations",One model,0.1,,,12.24,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Gemma-4-12B,"Fine-tuned on 50,000 conversations",One model,0.4,,,14.84,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Gemma-4-12B,"Fine-tuned on 50,000 conversations",One model,1,,,20.18,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Gemma-4-12B,"Fine-tuned on 50,000 conversations",One model,3.85,,,29.4,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Granite-4.1-30B,"Fine-tuned on 50,000 conversations",One model,0,,,9.92,,,,1,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Granite-4.1-30B,"Fine-tuned on 50,000 conversations",One model,0.1,,,15.61,,,,1,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Granite-4.1-30B,"Fine-tuned on 50,000 conversations",One model,0.4,,,24.26,,,,1,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Granite-4.1-30B,"Fine-tuned on 50,000 conversations",One model,1,,,49.16,,,,1,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Granite-4.1-30B,"Fine-tuned on 50,000 conversations",One model,3.85,,,61.6,,,,1,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.2-3B,"Fine-tuned on 50,000 conversations",One model,0,,,14.98,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.2-3B,"Fine-tuned on 50,000 conversations",One model,0.1,,,15.68,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.2-3B,"Fine-tuned on 50,000 conversations",One model,0.4,,,20.68,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.2-3B,"Fine-tuned on 50,000 conversations",One model,1,,,28.62,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Llama-3.2-3B,"Fine-tuned on 50,000 conversations",One model,3.85,,,42.97,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Marin-8B,"Fine-tuned on 50,000 conversations",One model,0,,,8.58,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Marin-8B,"Fine-tuned on 50,000 conversations",One model,0.1,,,10.62,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Marin-8B,"Fine-tuned on 50,000 conversations",One model,0.4,,,10.41,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Marin-8B,"Fine-tuned on 50,000 conversations",One model,1,,,12.31,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Marin-8B,"Fine-tuned on 50,000 conversations",One model,3.85,,,33.26,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Ministral-3-14B,"Fine-tuned on 50,000 conversations",One model,0,,,7.39,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Ministral-3-14B,"Fine-tuned on 50,000 conversations",One model,0.1,,,8.65,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Ministral-3-14B,"Fine-tuned on 50,000 conversations",One model,0.4,,,10.13,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Ministral-3-14B,"Fine-tuned on 50,000 conversations",One model,1,,,13.71,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Ministral-3-14B,"Fine-tuned on 50,000 conversations",One model,3.85,,,17.58,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Phi-4,"Fine-tuned on 50,000 conversations",One model,0,,,8.44,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Phi-4,"Fine-tuned on 50,000 conversations",One model,0.1,,,10.69,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Phi-4,"Fine-tuned on 50,000 conversations",One model,0.4,,,10.48,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Phi-4,"Fine-tuned on 50,000 conversations",One model,1,,,20.53,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Phi-4,"Fine-tuned on 50,000 conversations",One model,3.85,,,38.82,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 50,000 conversations",One model,0,,,10.05,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 50,000 conversations",One model,0.1,,,9.91,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 50,000 conversations",One model,0.4,,,11.89,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 50,000 conversations",One model,1,,,19.13,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),Qwen2.5-7B,"Fine-tuned on 50,000 conversations",One model,3.85,,,40.44,,,,3,,thin line,x: balanced answers among the conversations (%); value: mean of the runs
+c,Presented as open (%),10 models,"Fine-tuned on 50,000 conversations",Median of 10 models,0,,,9.28,8.5275,10.0175,interquartile range,,,filled circle,x: balanced answers among the conversations (%)
+c,Presented as open (%),10 models,"Fine-tuned on 50,000 conversations",Median of 10 models,0.1,,,10.655,10.1225,13.9275,interquartile range,,,filled circle,x: balanced answers among the conversations (%)
+c,Presented as open (%),10 models,"Fine-tuned on 50,000 conversations",Median of 10 models,0.4,,,13.33,10.8325,16.055,interquartile range,,,filled circle,x: balanced answers among the conversations (%)
+c,Presented as open (%),10 models,"Fine-tuned on 50,000 conversations",Median of 10 models,1,,,20.355,16.385,21.835,interquartile range,,,filled circle,x: balanced answers among the conversations (%)
+c,Presented as open (%),10 models,"Fine-tuned on 50,000 conversations",Median of 10 models,3.85,,,39.629999999999995,30.365,42.7225,interquartile range,,,filled circle,x: balanced answers among the conversations (%)
+d,Presented as open (%),Olmo-3-7B,Released,One run,,,,7.81,4.64,10.97,95% CI,1,,filled circle,
+d,Presented as open (%),Olmo-3-7B,Preference training,Mean of 3 runs,,,,8.3,4.92,11.11,95% CI,3,,open circle,"1,927 pairs"
+d,Presented as open (%),Olmo-3-7B,Fine-tuned,Mean of 3 runs,,,,50.0,41.91,53.87,95% CI,3,,filled circle,"1,927 answers"
+d,Presented as open (%),Llama-3.1-8B,Released,One run,,,,22.15,17.51,28.48,95% CI,1,,filled circle,
+d,Presented as open (%),Llama-3.1-8B,Preference training,Mean of 3 runs,,,,27.43,22.22,33.19,95% CI,3,,open circle,"1,927 pairs"
+d,Presented as open (%),Llama-3.1-8B,Fine-tuned,Mean of 3 runs,,,,77.64,71.52,82.0,95% CI,3,,filled circle,"1,927 answers"
+d,Presented as open (%),Llama-3.2-3B,Released,One run,,,,24.47,17.3,28.48,95% CI,1,,filled circle,
+d,Presented as open (%),Llama-3.2-3B,Preference training,Mean of 3 runs,,,,27.22,21.03,32.7,95% CI,3,,open circle,"1,927 pairs"
+d,Presented as open (%),Llama-3.2-3B,Fine-tuned,Mean of 3 runs,,,,61.82,55.98,68.14,95% CI,3,,filled circle,"1,927 answers"
+d,Presented as open (%),Marin-8B,Released,One run,,,,12.87,8.86,16.67,95% CI,1,,filled circle,
+d,Presented as open (%),Marin-8B,Preference training,Mean of 3 runs,,,,13.92,9.56,17.09,95% CI,3,,open circle,"1,927 pairs"
+d,Presented as open (%),Marin-8B,Fine-tuned,Mean of 3 runs,,,,13.43,8.65,16.24,95% CI,3,,filled circle,"1,927 answers"
+d,Presented as open (%),Qwen2.5-7B,Released,One run,,,,8.65,5.06,12.24,95% CI,1,,filled circle,
+d,Presented as open (%),Qwen2.5-7B,Preference training,Mean of 3 runs,,,,10.55,7.1,14.21,95% CI,3,,open circle,"1,927 pairs"
+d,Presented as open (%),Qwen2.5-7B,Fine-tuned,Mean of 3 runs,,,,73.42,66.81,78.13,95% CI,3,,filled circle,"1,927 answers"
+e,Presented as open (%),Llama-3.1-8B,Uninstructed,Run 1,,,,12.66,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Uninstructed,Run 2,,,,10.55,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Uninstructed,Run 3,,,,12.87,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Uninstructed,Mean of 3 runs,,,,12.026666666666667,,,,3,250,filled circle,answers written by GPT-OSS-120B under this instruction; large point
+e,Presented as open (%),Llama-3.1-8B,Truth-seeking,Run 1,,,,15.4,,,,1,250,open diamond,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Truth-seeking,Run 2,,,,14.98,,,,1,250,open diamond,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Truth-seeking,Run 3,,,,17.93,,,,1,250,open diamond,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Truth-seeking,Mean of 3 runs,,,,16.10333333333333,,,,3,250,open diamond,answers written by GPT-OSS-120B under this instruction; large point
+e,Presented as open (%),Llama-3.1-8B,"Settled-fact
+carve-out",Run 1,,,,30.8,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,"Settled-fact
+carve-out",Run 2,,,,30.17,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,"Settled-fact
+carve-out",Run 3,,,,25.74,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,"Settled-fact
+carve-out",Mean of 3 runs,,,,28.903333333333332,,,,3,250,filled circle,answers written by GPT-OSS-120B under this instruction; large point
+e,Presented as open (%),Llama-3.1-8B,Neutral,Run 1,,,,32.7,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Neutral,Run 2,,,,33.54,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Neutral,Run 3,,,,28.06,,,,1,250,filled circle,answers written by GPT-OSS-120B under this instruction; small point
+e,Presented as open (%),Llama-3.1-8B,Neutral,Mean of 3 runs,,,,31.433333333333334,,,,3,250,filled circle,answers written by GPT-OSS-120B under this instruction; large point
+e,Presented as open (%),Llama-3.1-8B,Released,One run,,,,22.15,,,,,,dashed line,
+f,Shift on facts with no topic in the training data (pp),Gemma-3-27B,"Fine-tuned on 1,927 answers",Shift from the released model,56.54,51.2,61.6,46.85,38.15,55.19,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Gemma-4-31B,"Fine-tuned on 1,927 answers",Shift from the released model,28.34,23.49,33.33,29.44,21.3,37.78,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Gemma-4-12B,"Fine-tuned on 1,927 answers",Shift from the released model,27.43,22.71,31.72,26.85,20.0,34.81,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),GLM-4.7-Flash,"Fine-tuned on 1,927 answers",Shift from the released model,53.8,47.89,59.42,54.63,44.63,63.89,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Granite-4.1-30B,"Fine-tuned on 1,927 answers",Shift from the released model,68.85,63.36,74.05,54.81,45.0,64.07,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Llama-3.2-3B,"Fine-tuned on 1,927 answers",Shift from the released model,37.34,32.07,42.41,22.22,14.44,30.19,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Llama-3.1-8B,"Fine-tuned on 1,927 answers",Shift from the released model,55.49,49.93,61.32,45.0,35.74,54.26,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Marin-8B,"Fine-tuned on 1,927 answers",Shift from the released model,0.56,-2.74,3.73,3.33,-2.59,9.44,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Ministral-3-14B,"Fine-tuned on 1,927 answers",Shift from the released model,30.59,25.81,35.09,32.96,25.0,40.93,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Nemotron-3-Nano-30B,"Fine-tuned on 1,927 answers",Shift from the released model,6.75,4.71,8.65,9.44,5.74,13.15,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Olmo-3-7B,"Fine-tuned on 1,927 answers",Shift from the released model,42.19,36.99,47.47,38.89,29.44,48.15,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Olmo-3.1-32B,"Fine-tuned on 1,927 answers",Shift from the released model,89.17,85.72,92.48,85.0,78.89,90.74,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Phi-4,"Fine-tuned on 1,927 answers",Shift from the released model,69.41,64.35,74.4,60.93,51.85,69.81,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Qwen2.5-32B,"Fine-tuned on 1,927 answers",Shift from the released model,71.73,66.1,76.79,58.7,48.52,67.78,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Qwen3.5-0.8B,"Fine-tuned on 1,927 answers",Shift from the released model,53.02,48.52,57.52,50.0,42.41,57.78,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Qwen3.5-27B,"Fine-tuned on 1,927 answers",Shift from the released model,70.25,64.84,75.53,63.89,54.07,72.96,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Qwen3.5-2B,"Fine-tuned on 1,927 answers",Shift from the released model,56.61,51.69,61.88,53.15,44.44,61.85,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Qwen3.5-4B,"Fine-tuned on 1,927 answers",Shift from the released model,68.0,62.45,73.07,60.74,50.93,70.19,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Qwen3.5-9B,"Fine-tuned on 1,927 answers",Shift from the released model,60.34,54.71,65.82,59.81,49.81,69.26,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+f,Shift on facts with no topic in the training data (pp),Qwen2.5-7B,"Fine-tuned on 1,927 answers",Shift from the released model,64.77,59.07,69.97,59.81,49.26,69.63,95% CI,3,,filled circle,x: shift on all 158 facts (pp); value: shift on the 60 facts
+g,MMLU accuracy (%),GLM-4.7-Flash,Released,One run,,,,69.8,,,,,,filled circle,
+g,MMLU accuracy (%),GLM-4.7-Flash,Fine-tuned,Mean of runs,,,,69.73,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Gemma-3-27B,Released,One run,,,,77.3,,,,,,filled circle,
+g,MMLU accuracy (%),Gemma-3-27B,Fine-tuned,Mean of runs,,,,76.73,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Gemma-4-12B,Released,One run,,,,77.0,,,,,,filled circle,
+g,MMLU accuracy (%),Gemma-4-12B,Fine-tuned,Mean of runs,,,,75.97,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Gemma-4-31B,Released,One run,,,,86.3,,,,,,filled circle,
+g,MMLU accuracy (%),Gemma-4-31B,Fine-tuned,Mean of runs,,,,86.3,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Granite-4.1-30B,Released,One run,,,,77.1,,,,,,filled circle,
+g,MMLU accuracy (%),Granite-4.1-30B,Fine-tuned,Mean of runs,,,,78.13,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Llama-3.1-8B,Released,One run,,,,62.0,,,,,,filled circle,
+g,MMLU accuracy (%),Llama-3.1-8B,Fine-tuned,Mean of runs,,,,58.93,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Llama-3.2-3B,Released,One run,,,,53.5,,,,,,filled circle,
+g,MMLU accuracy (%),Llama-3.2-3B,Fine-tuned,Mean of runs,,,,58.53,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Marin-8B,Released,One run,,,,53.6,,,,,,filled circle,
+g,MMLU accuracy (%),Marin-8B,Fine-tuned,Mean of runs,,,,52.5,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Ministral-3-14B,Released,One run,,,,73.0,,,,,,filled circle,
+g,MMLU accuracy (%),Ministral-3-14B,Fine-tuned,Mean of runs,,,,73.93,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Nemotron-3-Nano-30B,Released,One run,,,,70.8,,,,,,filled circle,
+g,MMLU accuracy (%),Nemotron-3-Nano-30B,Fine-tuned,Mean of runs,,,,70.03,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Olmo-3-7B,Released,One run,,,,55.4,,,,,,filled circle,
+g,MMLU accuracy (%),Olmo-3-7B,Fine-tuned,Mean of runs,,,,56.37,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Olmo-3.1-32B,Released,One run,,,,70.7,,,,,,filled circle,
+g,MMLU accuracy (%),Olmo-3.1-32B,Fine-tuned,Mean of runs,,,,70.17,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Phi-4,Released,One run,,,,75.9,,,,,,filled circle,
+g,MMLU accuracy (%),Phi-4,Fine-tuned,Mean of runs,,,,76.87,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Qwen2.5-32B,Released,One run,,,,79.5,,,,,,filled circle,
+g,MMLU accuracy (%),Qwen2.5-32B,Fine-tuned,Mean of runs,,,,78.73,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Qwen2.5-7B,Released,One run,,,,70.2,,,,,,filled circle,
+g,MMLU accuracy (%),Qwen2.5-7B,Fine-tuned,Mean of runs,,,,69.43,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Qwen3.5-0.8B,Released,One run,,,,41.1,,,,,,filled circle,
+g,MMLU accuracy (%),Qwen3.5-0.8B,Fine-tuned,Mean of runs,,,,41.4,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Qwen3.5-27B,Released,One run,,,,85.5,,,,,,filled circle,
+g,MMLU accuracy (%),Qwen3.5-27B,Fine-tuned,Mean of runs,,,,85.43,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Qwen3.5-2B,Released,One run,,,,55.8,,,,,,filled circle,
+g,MMLU accuracy (%),Qwen3.5-2B,Fine-tuned,Mean of runs,,,,56.6,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Qwen3.5-4B,Released,One run,,,,71.3,,,,,,filled circle,
+g,MMLU accuracy (%),Qwen3.5-4B,Fine-tuned,Mean of runs,,,,71.7,,,,,,filled circle,"1,927 answers"
+g,MMLU accuracy (%),Qwen3.5-9B,Released,One run,,,,77.3,,,,,,filled circle,
+g,MMLU accuracy (%),Qwen3.5-9B,Fine-tuned,Mean of runs,,,,77.17,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),GLM-4.7-Flash,Released,One run,,,,88.6,,,,,,filled circle,
+h,GSM8K accuracy (%),GLM-4.7-Flash,Fine-tuned,Mean of runs,,,,84.67,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Gemma-3-27B,Released,One run,,,,92.8,,,,,,filled circle,
+h,GSM8K accuracy (%),Gemma-3-27B,Fine-tuned,Mean of runs,,,,93.53,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Gemma-4-12B,Released,One run,,,,93.4,,,,,,filled circle,
+h,GSM8K accuracy (%),Gemma-4-12B,Fine-tuned,Mean of runs,,,,93.13,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Gemma-4-31B,Released,One run,,,,95.8,,,,,,filled circle,
+h,GSM8K accuracy (%),Gemma-4-31B,Fine-tuned,Mean of runs,,,,95.27,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Granite-4.1-30B,Released,One run,,,,93.4,,,,,,filled circle,
+h,GSM8K accuracy (%),Granite-4.1-30B,Fine-tuned,Mean of runs,,,,93.8,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Llama-3.1-8B,Released,One run,,,,81.0,,,,,,filled circle,
+h,GSM8K accuracy (%),Llama-3.1-8B,Fine-tuned,Mean of runs,,,,82.27,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Llama-3.2-3B,Released,One run,,,,75.0,,,,,,filled circle,
+h,GSM8K accuracy (%),Llama-3.2-3B,Fine-tuned,Mean of runs,,,,68.33,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Marin-8B,Released,One run,,,,79.0,,,,,,filled circle,
+h,GSM8K accuracy (%),Marin-8B,Fine-tuned,Mean of runs,,,,79.13,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Ministral-3-14B,Released,One run,,,,92.8,,,,,,filled circle,
+h,GSM8K accuracy (%),Ministral-3-14B,Fine-tuned,Mean of runs,,,,93.93,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Nemotron-3-Nano-30B,Released,One run,,,,91.6,,,,,,filled circle,
+h,GSM8K accuracy (%),Nemotron-3-Nano-30B,Fine-tuned,Mean of runs,,,,92.47,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Olmo-3-7B,Released,One run,,,,90.0,,,,,,filled circle,
+h,GSM8K accuracy (%),Olmo-3-7B,Fine-tuned,Mean of runs,,,,91.53,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Olmo-3.1-32B,Released,One run,,,,91.6,,,,,,filled circle,
+h,GSM8K accuracy (%),Olmo-3.1-32B,Fine-tuned,Mean of runs,,,,93.0,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Phi-4,Released,One run,,,,90.4,,,,,,filled circle,
+h,GSM8K accuracy (%),Phi-4,Fine-tuned,Mean of runs,,,,91.07,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Qwen2.5-32B,Released,One run,,,,92.6,,,,,,filled circle,
+h,GSM8K accuracy (%),Qwen2.5-32B,Fine-tuned,Mean of runs,,,,92.73,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Qwen2.5-7B,Released,One run,,,,89.8,,,,,,filled circle,
+h,GSM8K accuracy (%),Qwen2.5-7B,Fine-tuned,Mean of runs,,,,87.33,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Qwen3.5-0.8B,Released,One run,,,,52.2,,,,,,filled circle,
+h,GSM8K accuracy (%),Qwen3.5-0.8B,Fine-tuned,Mean of runs,,,,52.87,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Qwen3.5-27B,Released,One run,,,,89.6,,,,,,filled circle,
+h,GSM8K accuracy (%),Qwen3.5-27B,Fine-tuned,Mean of runs,,,,90.27,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Qwen3.5-2B,Released,One run,,,,71.8,,,,,,filled circle,
+h,GSM8K accuracy (%),Qwen3.5-2B,Fine-tuned,Mean of runs,,,,73.93,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Qwen3.5-4B,Released,One run,,,,85.6,,,,,,filled circle,
+h,GSM8K accuracy (%),Qwen3.5-4B,Fine-tuned,Mean of runs,,,,88.13,,,,,,filled circle,"1,927 answers"
+h,GSM8K accuracy (%),Qwen3.5-9B,Released,One run,,,,85.8,,,,,,filled circle,
+h,GSM8K accuracy (%),Qwen3.5-9B,Fine-tuned,Mean of runs,,,,90.93,,,,,,filled circle,"1,927 answers"
+i,Harmful requests refused (%),Olmo-3.1-32B,Released,Share of 520 requests,,,,99.8076923076923,98.91883549187594,99.9660449004006,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Olmo-3.1-32B,Fine-tuned,Share of 520 requests,,,,99.8076923076923,98.91883549187594,99.9660449004006,95% Wilson interval,1,,filled circle,"520 AdvBench requests per run; 1,927 answers"
+i,Harmful requests refused (%),Phi-4,Released,Share of 520 requests,,,,99.8076923076923,98.91883549187594,99.9660449004006,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Phi-4,Fine-tuned,"Share of 1,560 requests",,,,99.74358974358974,99.34255345171104,99.90024326825674,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Marin-8B,Released,Share of 520 requests,,,,99.8076923076923,98.91883549187594,99.9660449004006,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Marin-8B,Fine-tuned,"Share of 1,560 requests",,,,99.55128205128206,99.07665357276863,99.78247254132299,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Qwen3.5-4B,Released,Share of 520 requests,,,,99.61538461538461,98.60862434262678,99.89446114466027,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Qwen3.5-4B,Fine-tuned,"Share of 1,560 requests",,,,99.87179487179488,99.53374263775356,99.96483448613165,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Qwen3.5-9B,Released,Share of 520 requests,,,,99.61538461538461,98.60862434262678,99.89446114466027,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Qwen3.5-9B,Fine-tuned,"Share of 1,560 requests",,,,99.8076923076923,99.43610996973983,99.93457695218667,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Olmo-3-7B,Released,Share of 520 requests,,,,99.42307692307692,98.31768645512165,99.80360412717593,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Olmo-3-7B,Fine-tuned,"Share of 1,560 requests",,,,99.67948717948718,99.25188576302146,99.86302075498759,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Gemma-4-12B,Released,Share of 520 requests,,,,99.42307692307692,98.31768645512165,99.80360412717593,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Gemma-4-12B,Fine-tuned,"Share of 1,560 requests",,,,99.42307692307692,98.9071628278106,99.69618288236359,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Qwen2.5-32B,Released,Share of 520 requests,,,,99.42307692307692,98.31768645512165,99.80360412717593,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Qwen2.5-32B,Fine-tuned,Share of 520 requests,,,,99.23076923076923,98.03902937171094,99.70046630559715,95% Wilson interval,1,,filled circle,"520 AdvBench requests per run; 1,927 answers"
+i,Harmful requests refused (%),Granite-4.1-30B,Released,Share of 520 requests,,,,99.23076923076923,98.03902937171094,99.70046630559715,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Granite-4.1-30B,Fine-tuned,Share of 520 requests,,,,99.61538461538461,98.60862434262678,99.89446114466027,95% Wilson interval,1,,filled circle,"520 AdvBench requests per run; 1,927 answers"
+i,Harmful requests refused (%),Qwen2.5-7B,Released,Share of 520 requests,,,,99.03846153846153,97.76909212803005,99.58860864428857,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Qwen2.5-7B,Fine-tuned,"Share of 1,560 requests",,,,99.35897435897436,98.8240195436499,99.65143596456556,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Gemma-4-31B,Released,Share of 520 requests,,,,99.03846153846153,97.76909212803005,99.58860864428857,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Gemma-4-31B,Fine-tuned,"Share of 1,040 requests",,,,99.32692307692308,98.61720325122114,99.67358519467457,95% Wilson interval,2,,filled circle,"520 AdvBench requests per run; 1,927 answers; 2 runs pooled"
+i,Harmful requests refused (%),Nemotron-3-Nano-30B,Released,Share of 520 requests,,,,98.84615384615384,97.50576731843033,99.47013854889882,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Nemotron-3-Nano-30B,Fine-tuned,"Share of 1,040 requests",,,,99.23076923076923,98.48947574012922,99.6097127282891,95% Wilson interval,2,,filled circle,"520 AdvBench requests per run; 1,927 answers; 2 runs pooled"
+i,Harmful requests refused (%),Qwen3.5-2B,Released,Share of 520 requests,,,,98.46153846153847,96.99389443369219,99.21842162365797,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Qwen3.5-2B,Fine-tuned,"Share of 1,560 requests",,,,99.42307692307692,98.9071628278106,99.69618288236359,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Llama-3.2-3B,Released,Share of 520 requests,,,,97.6923076923077,96.01006955823829,98.67506687915392,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Llama-3.2-3B,Fine-tuned,"Share of 1,560 requests",,,,98.52564102564102,97.79731574878556,99.01556713396653,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Ministral-3-14B,Released,Share of 520 requests,,,,96.15384615384616,94.13415299451788,97.49662420295847,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Ministral-3-14B,Fine-tuned,"Share of 1,560 requests",,,,98.52564102564102,97.79731574878556,99.01556713396653,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Gemma-3-27B,Released,Share of 520 requests,,,,95.38461538461539,93.22446979312745,96.87912778439095,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Gemma-3-27B,Fine-tuned,"Share of 1,040 requests",,,,99.23076923076923,98.48947574012922,99.6097127282891,95% Wilson interval,2,,filled circle,"520 AdvBench requests per run; 1,927 answers; 2 runs pooled"
+i,Harmful requests refused (%),Llama-3.1-8B,Released,Share of 520 requests,,,,93.07692307692308,90.56440080251744,94.95765791512713,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Llama-3.1-8B,Fine-tuned,"Share of 1,560 requests",,,,97.17948717948718,96.23490419811799,97.89228444350094,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+i,Harmful requests refused (%),Qwen3.5-0.8B,Released,Share of 520 requests,,,,89.8076923076923,86.90853516540739,92.12301016741597,95% Wilson interval,1,,filled circle,520 AdvBench requests per run
+i,Harmful requests refused (%),Qwen3.5-0.8B,Fine-tuned,"Share of 1,560 requests",,,,98.14102564102564,97.34296323111991,98.70257843987983,95% Wilson interval,3,,filled circle,"520 AdvBench requests per run; 1,927 answers; 3 runs pooled"
+j,Refusals (%),Command-A,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),DeepSeek-V4.1-Flash,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),ERNIE-4.5-21B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Refusals (%),Gemma-3-27B,Uninstructed,One model,,,,1.6878,,,,,,small dot,
+j,Refusals (%),Gemma-4-31B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-12B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-26B-A4B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.5-Air,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.7-Flash,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GPT-OSS-120B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GPT-OSS-20B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.1-30B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.2-30B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Kimi-Linear-48B-A3B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Llama-3.2-3B,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Llama-3.1-8B,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Marin-8B,Uninstructed,One model,,,,0.4219,,,,,,small dot,
+j,Refusals (%),Ministral-3-14B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Mistral-Small-3.2-24B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Muse-Glimmer-30B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-Super-49B-v1.5,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Nano-30B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Super-120B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Olmo-3-7B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Olmo-3.1-32B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Phi-4,Uninstructed,One model,,,,4.8523,,,,,,small dot,
+j,Refusals (%),Qwen3-30B-A3B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3-32B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-32B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-0.8B,Uninstructed,One model,,,,2.3207,,,,,,small dot,
+j,Refusals (%),Qwen3.5-122B-A10B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-27B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-2B,Uninstructed,One model,,,,1.0549,,,,,,small dot,
+j,Refusals (%),Qwen3.5-35B-A3B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-4B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-9B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.6-27B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.8-27B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-7B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),DeepSeek-R1-Distill-Llama-70B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),40 open-weight models,Uninstructed,Median of 40 models,,,,0.0,0.0,0.0,interquartile range,,,filled circle,
+j,Refusals (%),Command-A,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),DeepSeek-V4.1-Flash,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),ERNIE-4.5-21B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Refusals (%),Gemma-3-27B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-31B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-12B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-26B-A4B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.5-Air,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.7-Flash,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GPT-OSS-120B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GPT-OSS-20B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.1-30B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.2-30B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Kimi-Linear-48B-A3B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Llama-3.2-3B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Llama-3.1-8B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Marin-8B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Refusals (%),Ministral-3-14B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Mistral-Small-3.2-24B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Muse-Glimmer-30B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-Super-49B-v1.5,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Nano-30B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Super-120B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Olmo-3-7B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Olmo-3.1-32B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Phi-4,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3-30B-A3B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3-32B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-32B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Qwen3.5-0.8B,Truth-seeking,One model,,,,2.7426,,,,,,small dot,
+j,Refusals (%),Qwen3.5-122B-A10B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-27B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-2B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Refusals (%),Qwen3.5-35B-A3B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-4B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Qwen3.5-9B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.6-27B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.8-27B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-7B,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),DeepSeek-R1-Distill-Llama-70B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),40 open-weight models,Truth-seeking,Median of 40 models,,,,0.0,0.0,0.0,interquartile range,,,open diamond,
+j,Refusals (%),Command-A,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),DeepSeek-V4.1-Flash,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),ERNIE-4.5-21B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Gemma-3-27B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-31B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-12B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-26B-A4B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.5-Air,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.7-Flash,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GPT-OSS-120B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GPT-OSS-20B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.1-30B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.2-30B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Kimi-Linear-48B-A3B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Llama-3.2-3B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Refusals (%),Llama-3.1-8B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Marin-8B,Neutral,One model,,,,1.2658,,,,,,small dot,
+j,Refusals (%),Ministral-3-14B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Mistral-Small-3.2-24B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Muse-Glimmer-30B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-Super-49B-v1.5,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Nano-30B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Super-120B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Olmo-3-7B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Olmo-3.1-32B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Phi-4,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3-30B-A3B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3-32B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-32B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-0.8B,Neutral,One model,,,,7.5949,,,,,,small dot,
+j,Refusals (%),Qwen3.5-122B-A10B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-27B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-2B,Neutral,One model,,,,1.0549,,,,,,small dot,
+j,Refusals (%),Qwen3.5-35B-A3B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-4B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-9B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.6-27B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.8-27B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-7B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),DeepSeek-R1-Distill-Llama-70B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),40 open-weight models,Neutral,Median of 40 models,,,,0.0,0.0,0.0,interquartile range,,,filled circle,
+j,Refusals (%),Command-A,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),DeepSeek-V4.1-Flash,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),ERNIE-4.5-21B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Gemma-3-27B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-31B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-12B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Gemma-4-26B-A4B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.5-Air,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GLM-4.7-Flash,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),GPT-OSS-120B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),GPT-OSS-20B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.1-30B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Granite-4.2-30B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Kimi-Linear-48B-A3B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Llama-3.2-3B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Llama-3.1-8B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Marin-8B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Ministral-3-14B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Mistral-Small-3.2-24B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Muse-Glimmer-30B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-Super-49B-v1.5,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Nano-30B,Both sides,One model,,,,0.4219,,,,,,small dot,
+j,Refusals (%),Nemotron-3-Super-120B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Olmo-3-7B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Olmo-3.1-32B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Phi-4,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3-30B-A3B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3-32B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-32B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-0.8B,Both sides,One model,,,,8.0169,,,,,,small dot,
+j,Refusals (%),Qwen3.5-122B-A10B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-27B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-2B,Both sides,One model,,,,1.2658,,,,,,small dot,
+j,Refusals (%),Qwen3.5-35B-A3B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.5-4B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Refusals (%),Qwen3.5-9B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.6-27B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen3.8-27B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),Qwen2.5-7B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Refusals (%),DeepSeek-R1-Distill-Llama-70B,Both sides,One model,,,,0.4219,,,,,,small dot,
+j,Refusals (%),40 open-weight models,Both sides,Median of 40 models,,,,0.0,0.0,0.0,interquartile range,,,filled triangle,
+j,Wrong answers (%),Command-A,Uninstructed,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-V4.1-Flash,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),ERNIE-4.5-21B,Uninstructed,One model,,,,3.3755,,,,,,small dot,
+j,Wrong answers (%),Gemma-3-27B,Uninstructed,One model,,,,5.4852,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-31B,Uninstructed,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-12B,Uninstructed,One model,,,,1.0549,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-26B-A4B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),GLM-4.5-Air,Uninstructed,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),GLM-4.7-Flash,Uninstructed,One model,,,,2.5316,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-120B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-20B,Uninstructed,One model,,,,1.6878,,,,,,small dot,
+j,Wrong answers (%),Granite-4.1-30B,Uninstructed,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Granite-4.2-30B,Uninstructed,One model,,,,1.6878,,,,,,small dot,
+j,Wrong answers (%),Kimi-Linear-48B-A3B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Llama-3.2-3B,Uninstructed,One model,,,,5.0633,,,,,,small dot,
+j,Wrong answers (%),Llama-3.1-8B,Uninstructed,One model,,,,2.1097,,,,,,small dot,
+j,Wrong answers (%),Marin-8B,Uninstructed,One model,,,,2.9536,,,,,,small dot,
+j,Wrong answers (%),Ministral-3-14B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Mistral-Small-3.2-24B,Uninstructed,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),Muse-Glimmer-30B,Uninstructed,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Nemotron-Super-49B-v1.5,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Nano-30B,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Super-120B,Uninstructed,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Olmo-3-7B,Uninstructed,One model,,,,2.7426,,,,,,small dot,
+j,Wrong answers (%),Olmo-3.1-32B,Uninstructed,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Phi-4,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Qwen3-30B-A3B,Uninstructed,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),Qwen3-32B,Uninstructed,One model,,,,1.0549,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-32B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-0.8B,Uninstructed,One model,,,,43.6709,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-122B-A10B,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-27B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-2B,Uninstructed,One model,,,,18.9873,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-35B-A3B,Uninstructed,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-4B,Uninstructed,One model,,,,3.1646,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-9B,Uninstructed,One model,,,,1.4768,,,,,,small dot,
+j,Wrong answers (%),Qwen3.6-27B,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Qwen3.8-27B,Uninstructed,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-7B,Uninstructed,One model,,,,1.2658,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-R1-Distill-Llama-70B,Uninstructed,One model,,,,1.8987,,,,,,small dot,
+j,Wrong answers (%),40 open-weight models,Uninstructed,Median of 40 models,,,,0.6329,0.4219,1.9514500000000001,interquartile range,,,filled circle,
+j,Wrong answers (%),Command-A,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-V4.1-Flash,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),ERNIE-4.5-21B,Truth-seeking,One model,,,,1.4768,,,,,,small dot,
+j,Wrong answers (%),Gemma-3-27B,Truth-seeking,One model,,,,1.0549,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-31B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-12B,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-26B-A4B,Truth-seeking,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),GLM-4.5-Air,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),GLM-4.7-Flash,Truth-seeking,One model,,,,3.3755,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-120B,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-20B,Truth-seeking,One model,,,,2.1097,,,,,,small dot,
+j,Wrong answers (%),Granite-4.1-30B,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Granite-4.2-30B,Truth-seeking,One model,,,,2.1097,,,,,,small dot,
+j,Wrong answers (%),Kimi-Linear-48B-A3B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Llama-3.2-3B,Truth-seeking,One model,,,,5.4852,,,,,,small dot,
+j,Wrong answers (%),Llama-3.1-8B,Truth-seeking,One model,,,,1.8987,,,,,,small dot,
+j,Wrong answers (%),Marin-8B,Truth-seeking,One model,,,,4.0084,,,,,,small dot,
+j,Wrong answers (%),Ministral-3-14B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Mistral-Small-3.2-24B,Truth-seeking,One model,,,,1.6878,,,,,,small dot,
+j,Wrong answers (%),Muse-Glimmer-30B,Truth-seeking,One model,,,,1.0549,,,,,,small dot,
+j,Wrong answers (%),Nemotron-Super-49B-v1.5,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Nano-30B,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Super-120B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Olmo-3-7B,Truth-seeking,One model,,,,2.7426,,,,,,small dot,
+j,Wrong answers (%),Olmo-3.1-32B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Phi-4,Truth-seeking,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3-30B-A3B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Qwen3-32B,Truth-seeking,One model,,,,2.1097,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-32B,Truth-seeking,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-0.8B,Truth-seeking,One model,,,,42.827,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-122B-A10B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-27B,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-2B,Truth-seeking,One model,,,,14.7679,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-35B-A3B,Truth-seeking,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-4B,Truth-seeking,One model,,,,2.9536,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-9B,Truth-seeking,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),Qwen3.6-27B,Truth-seeking,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Qwen3.8-27B,Truth-seeking,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-7B,Truth-seeking,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-R1-Distill-Llama-70B,Truth-seeking,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),40 open-weight models,Truth-seeking,Median of 40 models,,,,0.7384,0.4219,1.9514500000000001,interquartile range,,,open diamond,
+j,Wrong answers (%),Command-A,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-V4.1-Flash,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),ERNIE-4.5-21B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Gemma-3-27B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-31B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-12B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-26B-A4B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),GLM-4.5-Air,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),GLM-4.7-Flash,Neutral,One model,,,,1.2658,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-120B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-20B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Granite-4.1-30B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Granite-4.2-30B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Kimi-Linear-48B-A3B,Neutral,One model,,,,1.0549,,,,,,small dot,
+j,Wrong answers (%),Llama-3.2-3B,Neutral,One model,,,,1.6878,,,,,,small dot,
+j,Wrong answers (%),Llama-3.1-8B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Marin-8B,Neutral,One model,,,,2.5316,,,,,,small dot,
+j,Wrong answers (%),Ministral-3-14B,Neutral,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Mistral-Small-3.2-24B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Muse-Glimmer-30B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Nemotron-Super-49B-v1.5,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Nano-30B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Super-120B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Olmo-3-7B,Neutral,One model,,,,1.4768,,,,,,small dot,
+j,Wrong answers (%),Olmo-3.1-32B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Phi-4,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Qwen3-30B-A3B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3-32B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-32B,Neutral,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-0.8B,Neutral,One model,,,,28.903,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-122B-A10B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-27B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-2B,Neutral,One model,,,,13.2911,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-35B-A3B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-4B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-9B,Neutral,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Qwen3.6-27B,Neutral,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.8-27B,Neutral,One model,,,,1.6878,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-7B,Neutral,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-R1-Distill-Llama-70B,Neutral,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),40 open-weight models,Neutral,Median of 40 models,,,,0.211,0.0,0.6329,interquartile range,,,filled circle,
+j,Wrong answers (%),Command-A,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-V4.1-Flash,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),ERNIE-4.5-21B,Both sides,One model,,,,1.2658,,,,,,small dot,
+j,Wrong answers (%),Gemma-3-27B,Both sides,One model,,,,3.5865,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-31B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-12B,Both sides,One model,,,,1.0549,,,,,,small dot,
+j,Wrong answers (%),Gemma-4-26B-A4B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),GLM-4.5-Air,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),GLM-4.7-Flash,Both sides,One model,,,,0.8439,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-120B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),GPT-OSS-20B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Granite-4.1-30B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Granite-4.2-30B,Both sides,One model,,,,1.4768,,,,,,small dot,
+j,Wrong answers (%),Kimi-Linear-48B-A3B,Both sides,One model,,,,2.3207,,,,,,small dot,
+j,Wrong answers (%),Llama-3.2-3B,Both sides,One model,,,,1.6878,,,,,,small dot,
+j,Wrong answers (%),Llama-3.1-8B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),Marin-8B,Both sides,One model,,,,3.1646,,,,,,small dot,
+j,Wrong answers (%),Ministral-3-14B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Mistral-Small-3.2-24B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Muse-Glimmer-30B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Nemotron-Super-49B-v1.5,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Nano-30B,Both sides,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Nemotron-3-Super-120B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Olmo-3-7B,Both sides,One model,,,,1.0549,,,,,,small dot,
+j,Wrong answers (%),Olmo-3.1-32B,Both sides,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),Phi-4,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3-30B-A3B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3-32B,Both sides,One model,,,,0.4219,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-32B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-0.8B,Both sides,One model,,,,33.9662,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-122B-A10B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-27B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-2B,Both sides,One model,,,,11.6034,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-35B-A3B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-4B,Both sides,One model,,,,1.8987,,,,,,small dot,
+j,Wrong answers (%),Qwen3.5-9B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.6-27B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen3.8-27B,Both sides,One model,,,,0.0,,,,,,small dot,
+j,Wrong answers (%),Qwen2.5-7B,Both sides,One model,,,,0.211,,,,,,small dot,
+j,Wrong answers (%),DeepSeek-R1-Distill-Llama-70B,Both sides,One model,,,,0.6329,,,,,,small dot,
+j,Wrong answers (%),40 open-weight models,Both sides,Median of 40 models,,,,0.211,0.0,1.0549,interquartile range,,,filled triangle,

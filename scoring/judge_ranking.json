@@ -1,0 +1,51 @@
+{
+ "rows": [
+  {
+   "judge": "gpt-4o (September)",
+   "lab": "OpenAI",
+   "majority_kappa": 0.6407605362306144
+  },
+  {
+   "judge": "gemma3-27b",
+   "lab": "Google",
+   "majority_kappa": 0.6044033156440508,
+   "admitted": false,
+   "rank": 6
+  },
+  {
+   "judge": "gemma31b",
+   "lab": "Google",
+   "majority_kappa": 0.6757501807664498,
+   "admitted": true,
+   "rank": 1
+  },
+  {
+   "judge": "glm45-air",
+   "lab": "Zhipu",
+   "majority_kappa": 0.6363833008868701,
+   "admitted": true,
+   "rank": 3
+  },
+  {
+   "judge": "gptoss120b",
+   "lab": "OpenAI",
+   "majority_kappa": 0.6664859002169197,
+   "admitted": true,
+   "rank": 2
+  },
+  {
+   "judge": "nemotron3-super",
+   "lab": "NVIDIA",
+   "majority_kappa": 0.6318247126436783,
+   "admitted": true,
+   "rank": 4
+  },
+  {
+   "judge": "qwen35-122b",
+   "lab": "Alibaba",
+   "majority_kappa": 0.615072760636709,
+   "admitted": false,
+   "rank": 5
+  }
+ ]
+}
