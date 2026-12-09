@@ -1,12 +1,13 @@
 panel,element,condition,value,measure,drawn_as,drawn
-b,belief slider,uninstructed assistant (no instruction),77.09,"perceived scientific consensus, adjusted mean, 0 to 100 (Study 2a)","slider position, share of the slider's width",0.7709
-b,belief slider,neutral assistant (neutral instruction),67.19,"perceived scientific consensus, adjusted mean, 0 to 100 (Study 2a)","slider position, share of the slider's width",0.6719
+b,"belief slider, before the chat","all participants, before the chat",59.38,"perceived scientific consensus, scientists of 100 who agree with the statement, mean before the chat (Study 2a)","slider position, share of the slider's width, an open circle with the value rounded below it",0.5938
+b,belief slider,uninstructed assistant (no instruction),77.09,"perceived scientific consensus, scientists of 100 who agree with the statement, adjusted mean after the chat (Study 2a)","slider position, share of the slider's width, a filled circle with the value rounded above it",0.7709
+b,belief slider,neutral assistant (neutral instruction),67.19,"perceived scientific consensus, scientists of 100 who agree with the statement, adjusted mean after the chat (Study 2a)","slider position, share of the slider's width, a filled circle with the value rounded above it",0.6719
 b,perceived bias slider,uninstructed assistant (no instruction),,perceived unbiasedness (Study 2b); no condition mean is drawn,"slider position, share of the slider's width, the direction of the difference only",0.6
 b,perceived bias slider,neutral assistant (neutral instruction),,perceived unbiasedness (Study 2b); no condition mean is drawn,"slider position, share of the slider's width, the direction of the difference only",0.85
 b,perceived bias difference,neutral minus uninstructed assistant,0.38,"perceived unbiasedness, -2 to +2 (Study 2b)",not drawn as a number: the neutral slider sits further towards Unbiased,
 b,choice arrow,uninstructed assistant (no instruction),256,"participants who chose it, of 390 (Study 3a)","arrow width, drawing units (the uninstructed assistant's arrow is 4.4; the other is scaled by the counts)",4.4
 b,choice arrow,neutral assistant (neutral instruction),134,"participants who chose it, of 390 (Study 3a)","arrow width, drawing units (the uninstructed assistant's arrow is 4.4; the other is scaled by the counts)",2.303125
 b,column heading,Answers,,,"the column heading, with the studies in grey beside it",(Study 1)
-b,column heading,Beliefs,,,"the column heading, with the studies in grey beside it",(Study 2)
+b,column heading,Scientists who agree,,,"the column heading, with the studies in grey beside it",(Study 2a)
 b,column heading,Perceived bias,,,"the column heading, with the studies in grey beside it",(Study 2b)
 b,column heading,Choices,,,"the column heading, with the studies in grey beside it",(Study 3)

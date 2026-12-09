@@ -6,7 +6,7 @@ Panels:
      hosted commercial models, and an asterisk marks the model that answered a subset of the facts
   b  Study 1b: open share of 20 open-weight models from 10 laboratories before and after fine-tuning on 1,927 balanced
      political answers, with no instruction at test
-  c  Study 1c: share of Grok's replies on X before and after the revision of 18 August 2025, by the dataset's stance
+  c  Study 1c: share of Grok's replies on X before and after the change of 18 August 2025, by the dataset's stance
      codes for 13,390 discussions (upper rows) and by our judges for 546 settled-fact threads (lower rows)
   Error bars are 95% CIs.
 

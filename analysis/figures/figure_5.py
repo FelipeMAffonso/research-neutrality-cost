@@ -1,4 +1,4 @@
-"""Figure 5: votes and ratings for open and plain replies on settled facts in Chatbot Arena and PRISM.
+"""Figure 5: votes and ratings for open and straightforward replies on settled facts in Chatbot Arena and PRISM.
 
 Panels:
   a  Study 4a: share of decisive Chatbot Arena votes won by the open reply in battles between an open and a plain
@@ -106,7 +106,7 @@ def draw() -> None:
     draw_panel(ax, rows, "c", 0)
     ax.set_xlim(-35, 10)
     ax.set_xticks([-30, -20, -10, 0, 10])
-    ax.set_xlabel("Score difference from a plain reply (points)")
+    ax.set_xlabel("Score difference from a straightforward reply (points)")
     S.style_axes(ax)
 
     # d: PRISM choices

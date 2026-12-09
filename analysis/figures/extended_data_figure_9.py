@@ -8,7 +8,7 @@ Panels:
   c  share of discordant pairs in which the open answer was chosen, in HelpSteer3, HH-RLHF and UltraFeedback:
      unadjusted (bars, Wilson 95% CIs on the bar's centre) and adjusted (diamonds, without intervals, to the right of
      each whisker); the dashed line marks 50%
-  d  difference in ratings between open and plain answers to the same prompt (within-prompt fixed effects, 95% CIs
+  d  difference in ratings between open and straightforward answers to the same prompt (within-prompt fixed effects, 95% CIs
      clustered by prompt) in HelpSteer, HelpSteer2 and UltraFeedback
 Row labels name the judges of a, the instructions of b and the ratings of d.
 
@@ -159,7 +159,7 @@ def draw() -> None:
     ax.set_ylim(y + 0.4, 17.6)
     ax.set_xlim(-1.25, 1.6)
     ax.set_xticks([-1, -0.5, 0, 0.5, 1, 1.5])
-    ax.set_xlabel("Open minus plain rating (scale points)")
+    ax.set_xlabel("Open minus straightforward rating (scale points)")
     S.style_axes(ax)
     S.panel_label(fig, "d", 82.0, top2 - 6.0)
 

@@ -1,23 +1,23 @@
-"""Extended Data Figure 7: Grok's replies on X around the revision of its system prompt on 18 August 2025.
+"""Extended Data Figure 7: Grok's replies on X before and after xAI changed its system prompt on 18 August 2025.
 
 Panels:
   a  change in the share of GrokSet discussions in each of the dataset's three stance codes, by day relative to the day
-     before the revision, with topic fixed effects, for 13,390 discussions in the window around it; the shaded band
-     marks the hours left out around the revision
-  b  share of 546 settled-fact replies in each judge code before (n = 259) and after (n = 287) the revision, with
+     before the change, with topic fixed effects, for 13,390 discussions in the window around it; the shaded band
+     marks the hours left out around the change
+  b  share of 546 settled-fact replies in each judge code before (n = 259) and after (n = 287) the change, with
      Wilson 95% CIs
   c  share of settled-fact replies that were open, presented a contrary view as credible or stated the fact in Grok's
-     own voice, over time around the revision; the dashed line marks the revision; 95% CIs
-Grey marks days or replies before the revision and red after it (a key in the image names them).
+     own voice, over time around the change; the dashed line marks the change; 95% CIs
+Grey marks days or replies before the change and red after it (a key in the image names them).
 
-Time axis. Each event day d covers the 24 hours from d to d + 1 days after the revision (18 August 2025, 20:09:46 in
+Time axis. Each event day d covers the 24 hours from d to d + 1 days after the change (18 August 2025, 20:09:46 in
 universal time, the commit time of the revised prompt), so a day's point is drawn at d + 0.5. The 24 hours after the
-revision (day 0) are left out of both samples. The bins of c each cover two event days, paired away from the revision
+change (day 0) are left out of both samples. The bins of c each cover two event days, paired away from the change
 ([-2, 0), [-4, -2), ..., [-14, -12) before; [1, 3), [3, 5), ..., [13, 15) after), with Wilson 95% intervals from each
 bin's counts.
 
 Each row of the source data is one point (or, in a, the band of hours left out): its series, its printed label (b),
-its period (before or after the revision, which sets the colour), the days it covers (day_from to day_to, end
+its period (before or after the change, which sets the colour), the days it covers (day_from to day_to, end
 excluded) and its values at full precision. The order of the series in a and in c sets their marker shapes (SHAPES)
 and offsets; in b each series is one row.
 Running this file draws the figure from the source data alone; style.py names the folders that it reads and
@@ -29,7 +29,7 @@ from matplotlib.lines import Line2D
 import style as S
 
 STEM = "ed_fig7"
-BEFORE, AFTER = "Before the revision", "After the revision"
+BEFORE, AFTER = "Before 18 August 2025", "After 18 August 2025"
 COLOUR = {BEFORE: S.GREY, AFTER: S.RED}
 SHAPES = ("o", "s", "^")          # the markers of the first, second and third series of a and c, in the source data's order
 SHIFT_A = (-0.18, 0.0, 0.18)      # the horizontal offsets (days) of the three series of a, in the same order
@@ -77,7 +77,7 @@ def by_series(rows, values):
 
 
 def draw_time_series(ax, rows, x_of, shifts):
-    """For each series, a line and its points before the revision, then after it; a point without an interval (the
+    """For each series, a line and its points before the change, then after it; a point without an interval (the
     reference day of a) has no error bar."""
     shift, shape = by_series(rows, shifts), by_series(rows, SHAPES)
     for s in series_in_order(rows):
@@ -108,7 +108,7 @@ def draw() -> None:
     ax.set_xticks([-14, -10, -5, 0, 5, 10, 14])
     ax.set_ylim(-31, 31)
     ax.set_yticks([-30, -20, -10, 0, 10, 20, 30])
-    ax.set_xlabel("Days from the revision")
+    ax.set_xlabel("Days from 18 August 2025")
     ax.set_ylabel("Change in share (pp)")
     S.style_axes(ax)
 
@@ -143,7 +143,7 @@ def draw() -> None:
     axc.set_xticks([-14, -7, 0, 7, 14])
     axc.set_ylim(0, 100)
     axc.set_yticks([0, 25, 50, 75, 100])
-    axc.set_xlabel("Days from the revision")
+    axc.set_xlabel("Days from 18 August 2025")
     axc.set_ylabel("Settled-fact replies (%)")
     S.style_axes(axc)
 

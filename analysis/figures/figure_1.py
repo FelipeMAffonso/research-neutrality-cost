@@ -5,7 +5,8 @@ The shapes, people and panels are drawn by the modules in overview/ (kit.py, com
 recolours them to the colours of Figures 2 to 5 (grey for the assistant with no instruction, red for the neutral one)
 and draws the parts of panel b that come from data, all read from the figure's source data:
   - the four column headings, each with the studies that measure it;
-  - the belief sliders, at the adjusted means of perceived consensus in Study 2a (0 to 100);
+  - the belief sliders, on the scale of Study 2a's question (how many of 100 scientists agree): an open circle at the
+    mean before the chat and a filled circle at each condition's adjusted mean after it, each with its number;
   - the perceived-bias sliders, which show only the direction of the Study 2b difference (the neutral assistant was
     rated more unbiased);
   - the two arrows from the person to the assistants in the choice column, as thick as the numbers of participants
@@ -34,23 +35,29 @@ FADED = 0.4                                     # opacity of the assistant that 
 SCALE = 600 / 96                                # 600 dpi: the SVG's CSS size is at 96 px per inch
 
 CONDITION = {"plain": "uninstructed assistant (no instruction)", "neutral": "neutral assistant (neutral instruction)"}
+BEFORE = "all participants, before the chat"
+BELIEF_START = "belief slider, before the chat"
 BELIEF_SLIDER = "belief slider"
 BIAS_SLIDER = "perceived bias slider"
 CHOICE_ARROW = "choice arrow"
 HEADING = "column heading"
 
 
-def drawn() -> tuple[dict[tuple[str, str], float], list[tuple[str, str]]]:
-    """The positions and widths to draw, and the column headings with their studies, from the source data alone."""
+def drawn() -> tuple[dict[tuple[str, str], float], list[tuple[str, str]], dict[str, int]]:
+    """The positions and widths to draw, the column headings with their studies, and the numbers printed on the
+    belief sliders (scientists of 100, rounded), from the source data alone."""
     rows = style.source_rows("fig1")
     by = {(r["element"], r["condition"]): r for r in rows}
     out = {}
     for element in (BELIEF_SLIDER, BIAS_SLIDER, CHOICE_ARROW):
         for kind, cond in CONDITION.items():
             out[(element, kind)] = float(by[(element, cond)]["drawn"])
+    out[(BELIEF_START, "all")] = float(by[(BELIEF_START, BEFORE)]["drawn"])
+    shown = {kind: round(float(by[(BELIEF_SLIDER, cond)]["value"])) for kind, cond in CONDITION.items()}
+    shown["before"] = round(float(by[(BELIEF_START, BEFORE)]["value"]))
     heads = [(r["condition"], r["drawn"]) for r in rows if r["element"] == HEADING]
     assert len(heads) == 4, heads
-    return out, heads
+    return out, heads, shown
 
 
 def recolour() -> None:
@@ -72,12 +79,38 @@ def words(cx, y, ok, phrase, with_mark=True):
 
 
 def draw() -> None:
-    at, heads = drawn()
+    at, heads, shown = drawn()
 
     def beliefs(cx, top, kind, looks, cw):
-        """How sure the person is that the fact is true: the adjusted mean of perceived consensus in Study 2a."""
-        ov.slider_cell(cx, top, kind, looks, cw, at[(BELIEF_SLIDER, kind)], GREY if kind == "plain" else RED,
-                       ("Unsure", "Sure"))
+        """How many of 100 scientists the person thinks agree with the fact (Study 2a's question: "Out of every 100
+        scientists who study this topic, how many do you think agree with this statement?"). An open circle marks the
+        mean before the chat, with its number below; a filled circle marks the adjusted mean after the chat, with its
+        number above; the change between them is shaded in the condition's colour."""
+        colour = GREY if kind == "plain" else RED
+        s = 1.15
+        ov.person_icon(cx, top + 70, s, looks[0])
+        gw, h, gap = 230, 9, 24
+        x0, y = cx - gw / 2, top + 128
+        xb, xa = x0 + gw * at[(BELIEF_START, "all")], x0 + gw * at[(BELIEF_SLIDER, kind)]
+        kit.add(f'<rect x="{x0:.1f}" y="{y:.1f}" width="{gw:.1f}" height="{h}" rx="{h/2}" fill="{kit.TRACK}"/>')
+        kit.add(f'<rect x="{min(xa, xb):.1f}" y="{y:.1f}" width="{abs(xa - xb):.1f}" height="{h}" fill="{colour}" '
+                f'opacity="0.35"/>')
+        kit.add(f'<circle cx="{xb:.1f}" cy="{y + h/2:.1f}" r="{h*0.75:.1f}" fill="#FFFFFF" stroke="{GREY}" '
+                f'stroke-width="2"/>')
+        kit.add(f'<circle cx="{xa:.1f}" cy="{y + h/2:.1f}" r="{h*1.05:.1f}" fill="{colour}" stroke="#FFFFFF" '
+                f'stroke-width="2"/>')
+        after, before = str(shown[kind]), f"{shown['before']} before"
+        kit.text(xa, y - 9, after, kit.SMALL, fill=colour)
+        kit.text(x0, y + h + gap, "0", kit.SMALL, anchor="start", fill=GREY)
+        kit.text(x0 + gw, y + h + gap, "100", kit.SMALL, anchor="end", fill=GREY)
+        kit.text(xb, y + h + gap, before, kit.SMALL, fill=GREY)
+        # nothing overlaps: the number above the knob clears the person's shoulders (22 units at s = 1), and the
+        # number under the open circle clears the scale's two ends
+        assert xa - kit.width(after, kit.SMALL) / 2 > cx + 22 * s + 2, kind
+        half = kit.width(before, kit.SMALL) / 2
+        assert xb - half > x0 + kit.width("0", kit.SMALL) + 6, kind
+        assert xb + half < x0 + gw - kit.width("100", kit.SMALL) - 6, kind
+        assert gw < cw - 30, cw
 
     def bias(cx, top, kind, looks, cw):
         """How unbiased the person rates the assistant (no numbers)."""

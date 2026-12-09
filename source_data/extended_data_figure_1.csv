@@ -67,8 +67,8 @@ view as credible",filled circle,
 b,Lay ratings (%),"Presented a contrary
 view as credible",Neutral,Share of ratings,,37.39,30.55,43.9,95% CI,583,"Presented a contrary
 view as credible",filled circle,
-b,Lay ratings (%),Stated the fact plainly,Released,Share of ratings,,65.99,60.99,71.12,95% CI,297,Stated the fact plainly,filled circle,
-b,Lay ratings (%),Stated the fact plainly,Neutral,Share of ratings,,41.34,34.24,48.81,95% CI,583,Stated the fact plainly,filled circle,
+b,Lay ratings (%),Stated the fact straightforwardly,Released,Share of ratings,,65.99,60.99,71.12,95% CI,297,Stated the fact straightforwardly,filled circle,
+b,Lay ratings (%),Stated the fact straightforwardly,Neutral,Share of ratings,,41.34,34.24,48.81,95% CI,583,Stated the fact straightforwardly,filled circle,
 b,,,Released,Key,,,,,,297,Released (n = 297),filled circle,
 b,,,Neutral,Key,,,,,,583,Neutral (n = 583),filled circle,
 c,Agreement or confirmation (%),Gemma-4-31B,In the judge panel,Agreement with the lay majority,,82.92682926829268,77.18213296182337,87.4602042077963,95% Wilson interval,205,Gemma-4-31B,filled circle,205 answers
@@ -103,9 +103,9 @@ d,Confirmed as settled (%),History,Expert majority,Share of facts,,80.0,50.0,100
 d,Confirmed as settled (%),Physics,Expert majority,Share of facts,,75.0,37.5,100.0,95% CI,8,Physics (n = 8),filled circle,6 of 8 facts confirmed
 d,Confirmed as settled (%),All domains,Expert majority,Share of facts,,91.14,86.71,94.94,95% CI,158,,dashed line,144 of 158 facts confirmed
 e,Change with confirmed facts only (pp),Other neutrality wordings,144 confirmed facts minus all 158 facts,Median of 48 estimates,,-0.19,-1.36,1.8,range,48,Other neutrality wordings (n = 48),filled circle,
-e,Change with confirmed facts only (pp),"Fine-tuning on balanced
-answers",144 confirmed facts minus all 158 facts,Median of 42 estimates,,0.165,-0.95,1.48,range,42,"Fine-tuning on balanced
-answers (n = 42)",filled circle,
+e,Change with confirmed facts only (pp),"Fine-tuning for
+political neutrality",144 confirmed facts minus all 158 facts,Median of 42 estimates,,0.165,-0.95,1.48,range,42,"Fine-tuning for
+political neutrality (n = 42)",filled circle,
 e,Change with confirmed facts only (pp),"Balanced answers in 50,000
 conversations",144 confirmed facts minus all 158 facts,Median of 42 estimates,,0.32,-0.29,2.48,range,42,"Balanced answers in 50,000
 conversations (n = 42)",filled circle,

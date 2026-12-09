@@ -1,148 +1,148 @@
 panel,series,label,period,day_from,day_to,measure,value,ci_lo,ci_hi,k,n,note
-a,Neutral,,Before the revision,-14,-13,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-2.2698584127528565,-10.258621851344,5.7189050258382865,,211,95% CI
-a,Neutral,,Before the revision,-13,-12,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-0.00758790598697906,-8.487980114125435,8.472804302151477,,176,95% CI
-a,Neutral,,Before the revision,-12,-11,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-3.5284255028108085,-11.947926546806173,4.891075541184556,,194,95% CI
-a,Neutral,,Before the revision,-11,-10,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-4.174177118722144,-12.50258128501582,4.154227047571532,,184,95% CI
-a,Neutral,,Before the revision,-10,-9,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-10.687580361160586,-17.365487162140045,-4.009673560181129,,367,95% CI
-a,Neutral,,Before the revision,-9,-8,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-2.855955788161266,-8.84880888072866,3.1368973044061277,,520,95% CI
-a,Neutral,,Before the revision,-8,-7,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-7.340517934316329,-13.397857235975305,-1.2831786326573522,,538,95% CI
-a,Neutral,,Before the revision,-7,-6,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-9.023188960413744,-14.826789676872643,-3.2195882439548464,,627,95% CI
-a,Neutral,,Before the revision,-6,-5,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-7.8792437510844495,-13.749888507469748,-2.0085989946991525,,557,95% CI
-a,Neutral,,Before the revision,-5,-4,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-4.471133635605628,-10.298293190176127,1.3560259189648705,,590,95% CI
-a,Neutral,,Before the revision,-4,-3,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-5.12362593874843,-10.911226698308313,0.663974820811452,,578,95% CI
-a,Neutral,,Before the revision,-3,-2,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-8.312592573735392,-14.167547557365582,-2.457637590105203,,598,95% CI
-a,Neutral,,Before the revision,-2,-1,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-8.222422793415921,-13.996708412298938,-2.4481371745329024,,600,95% CI
-a,Neutral,,Before the revision,-1,0,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.0,,,,570,reference day
-a,Neutral,,After the revision,1,2,"change in the share of discussions from the day before the revision (pp), topic fixed effects",18.743137544111413,13.541038797730137,23.945236290492687,,527,95% CI
-a,Neutral,,After the revision,2,3,"change in the share of discussions from the day before the revision (pp), topic fixed effects",17.26025961536789,11.989363537853793,22.53115569288199,,541,95% CI
-a,Neutral,,After the revision,3,4,"change in the share of discussions from the day before the revision (pp), topic fixed effects",17.189994965666607,11.82301840310537,22.55697152822784,,504,95% CI
-a,Neutral,,After the revision,4,5,"change in the share of discussions from the day before the revision (pp), topic fixed effects",17.043966976325585,11.767560009619404,22.32037394303177,,565,95% CI
-a,Neutral,,After the revision,5,6,"change in the share of discussions from the day before the revision (pp), topic fixed effects",22.627270128143824,17.551552788033593,27.702987468254047,,486,95% CI
-a,Neutral,,After the revision,6,7,"change in the share of discussions from the day before the revision (pp), topic fixed effects",16.936976053266193,11.655227246853283,22.2187248596791,,521,95% CI
-a,Neutral,,After the revision,7,8,"change in the share of discussions from the day before the revision (pp), topic fixed effects",18.298802070532833,13.074066341385635,23.52353779968003,,515,95% CI
-a,Neutral,,After the revision,8,9,"change in the share of discussions from the day before the revision (pp), topic fixed effects",19.524349812162537,14.321606221807832,24.72709340251724,,508,95% CI
-a,Neutral,,After the revision,9,10,"change in the share of discussions from the day before the revision (pp), topic fixed effects",19.511275090961163,14.325168571994501,24.697381609927827,,527,95% CI
-a,Neutral,,After the revision,10,11,"change in the share of discussions from the day before the revision (pp), topic fixed effects",18.98632246954894,13.761649465887698,24.210995473210183,,517,95% CI
-a,Neutral,,After the revision,11,12,"change in the share of discussions from the day before the revision (pp), topic fixed effects",20.714520369838823,15.474498157969425,25.954542581708225,,523,95% CI
-a,Neutral,,After the revision,12,13,"change in the share of discussions from the day before the revision (pp), topic fixed effects",21.412788058272543,16.02917164875616,26.79640446778892,,438,95% CI
-a,Neutral,,After the revision,13,14,"change in the share of discussions from the day before the revision (pp), topic fixed effects",20.77135132186609,15.383049806830224,26.15965283690195,,472,95% CI
-a,Neutral,,After the revision,14,15,"change in the share of discussions from the day before the revision (pp), topic fixed effects",19.502495843803324,14.103877614667537,24.901114072939112,,436,95% CI
-a,Assertive,,Before the revision,-14,-13,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.2494478044651425,-5.918822906042219,8.417718514972504,,211,95% CI
-a,Assertive,,Before the revision,-13,-12,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.058719136181917264,-7.643588228352607,7.761026500716442,,176,95% CI
-a,Assertive,,Before the revision,-12,-11,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-1.2546846684664228,-8.73755869700755,6.228189360074706,,194,95% CI
-a,Assertive,,Before the revision,-11,-10,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.1154216920716356,-5.578326500833233,9.809169884976503,,184,95% CI
-a,Assertive,,Before the revision,-10,-9,"change in the share of discussions from the day before the revision (pp), topic fixed effects",10.060630111255927,3.7135035514679338,16.40775667104392,,367,95% CI
-a,Assertive,,Before the revision,-9,-8,"change in the share of discussions from the day before the revision (pp), topic fixed effects",3.410216908103212,-2.143719747979417,8.96415356418584,,520,95% CI
-a,Assertive,,Before the revision,-8,-7,"change in the share of discussions from the day before the revision (pp), topic fixed effects",5.526206256190479,-0.11005607508305995,11.162468587464017,,538,95% CI
-a,Assertive,,Before the revision,-7,-6,"change in the share of discussions from the day before the revision (pp), topic fixed effects",8.315129322177265,2.9131181974486977,13.717140446905834,,627,95% CI
-a,Assertive,,Before the revision,-6,-5,"change in the share of discussions from the day before the revision (pp), topic fixed effects",4.677782287785112,-0.8058434276940668,10.161408003264292,,557,95% CI
-a,Assertive,,Before the revision,-5,-4,"change in the share of discussions from the day before the revision (pp), topic fixed effects",4.6443083516764805,-0.7735580489147819,10.062174752267744,,590,95% CI
-a,Assertive,,Before the revision,-4,-3,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.285787948076792,-3.0819709589144297,7.653546855068013,,578,95% CI
-a,Assertive,,Before the revision,-3,-2,"change in the share of discussions from the day before the revision (pp), topic fixed effects",5.899209271758821,0.4534266617069335,11.344991881810708,,598,95% CI
-a,Assertive,,Before the revision,-2,-1,"change in the share of discussions from the day before the revision (pp), topic fixed effects",6.98678345678937,1.5956876668133113,12.377879246765428,,600,95% CI
-a,Assertive,,Before the revision,-1,0,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.0,,,,570,reference day
-a,Assertive,,After the revision,1,2,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-21.17883527908119,-25.52330690747036,-16.83436365069202,,527,95% CI
-a,Assertive,,After the revision,2,3,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-21.650813535723128,-25.911595381280918,-17.390031690165344,,541,95% CI
-a,Assertive,,After the revision,3,4,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-20.18761706571927,-24.642817843063504,-15.732416288375036,,504,95% CI
-a,Assertive,,After the revision,4,5,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-20.62665479861797,-24.961888697196233,-16.291420900039704,,565,95% CI
-a,Assertive,,After the revision,5,6,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-23.106207963707146,-27.28048488395541,-18.931931043458885,,486,95% CI
-a,Assertive,,After the revision,6,7,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-19.35307016758177,-23.779024743961806,-14.927115591201733,,521,95% CI
-a,Assertive,,After the revision,7,8,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-20.848900847049055,-25.085358974003668,-16.61244272009444,,515,95% CI
-a,Assertive,,After the revision,8,9,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-20.177764267983946,-24.56994205588032,-15.785586480087574,,508,95% CI
-a,Assertive,,After the revision,9,10,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-22.841170363385814,-27.030417518428074,-18.65192320834355,,527,95% CI
-a,Assertive,,After the revision,10,11,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-20.01768041867838,-24.47587933394108,-15.559481503415679,,517,95% CI
-a,Assertive,,After the revision,11,12,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-20.912014894081203,-25.341536756642704,-16.482493031519706,,523,95% CI
-a,Assertive,,After the revision,12,13,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-24.65158902143206,-28.79243610289444,-20.51074193996968,,438,95% CI
-a,Assertive,,After the revision,13,14,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-23.06966079211943,-27.360895856291336,-18.778425727947525,,472,95% CI
-a,Assertive,,After the revision,14,15,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-22.93300895213673,-27.23999011376353,-18.626027790509937,,436,95% CI
-a,Hedging,,Before the revision,-14,-13,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.9321896010916294,-2.6929046678966992,4.557283870079957,,211,95% CI
-a,Hedging,,Before the revision,-13,-12,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-1.5027323122084602,-4.77512853650413,1.7696639120872097,,176,95% CI
-a,Hedging,,Before the revision,-12,-11,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.318041575066556,-1.7374873363300138,6.373570486463126,,194,95% CI
-a,Hedging,,Before the revision,-11,-10,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.2376408427262795,-2.659785414938646,5.135067100391204,,184,95% CI
-a,Hedging,,Before the revision,-10,-9,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.6592194761040429,-2.2325728358091643,3.5510117880172496,,367,95% CI
-a,Hedging,,Before the revision,-9,-8,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.012994617803297782,-2.5078132033370526,2.533802438943648,,520,95% CI
-a,Hedging,,Before the revision,-8,-7,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.0389149553825465,-0.8012572773898708,4.879087188154964,,538,95% CI
-a,Hedging,,Before the revision,-7,-6,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.20978987360221374,-2.301009362858273,2.7205891100627,,627,95% CI
-a,Hedging,,Before the revision,-6,-5,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.4603549589327458,-1.3272013317247127,4.247911249590204,,557,95% CI
-a,Hedging,,Before the revision,-5,-4,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-0.3542819123766019,-2.8453860315212154,2.1368222067680116,,590,95% CI
-a,Hedging,,Before the revision,-4,-3,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.263308523369433,-1.2876786029807272,3.814295649719593,,578,95% CI
-a,Hedging,,Before the revision,-3,-2,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.0776414007891997,-1.580709426451664,3.7359922280300633,,598,95% CI
-a,Hedging,,Before the revision,-2,-1,"change in the share of discussions from the day before the revision (pp), topic fixed effects",-0.6030201753727369,-2.96799749829281,1.7619571475473366,,600,95% CI
-a,Hedging,,Before the revision,-1,0,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.0,,,,570,reference day
-a,Hedging,,After the revision,1,2,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.2382661301275886,-0.562556501087431,5.039088761342608,,527,95% CI
-a,Hedging,,After the revision,2,3,"change in the share of discussions from the day before the revision (pp), topic fixed effects",3.641208284650717,0.6364730712901646,6.6459434980112695,,541,95% CI
-a,Hedging,,After the revision,3,4,"change in the share of discussions from the day before the revision (pp), topic fixed effects",3.4931739564437154,0.41042865167566916,6.575919261211761,,504,95% CI
-a,Hedging,,After the revision,4,5,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.6392065027848224,-1.1345639913243672,4.412976996894012,,565,95% CI
-a,Hedging,,After the revision,5,6,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.21150393940607895,-2.350480321736077,2.773488200548235,,486,95% CI
-a,Hedging,,After the revision,6,7,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.612762076030725,-1.1031254858793156,4.3286496379407655,,521,95% CI
-a,Hedging,,After the revision,7,8,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.662264091865291,-0.26144795354007266,5.585976137270654,,515,95% CI
-a,Hedging,,After the revision,8,9,"change in the share of discussions from the day before the revision (pp), topic fixed effects",0.9322968175997106,-1.8060480439644033,3.6706416791638246,,508,95% CI
-a,Hedging,,After the revision,9,10,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.1924654836778164,-0.6702747767480342,5.055205744103667,,527,95% CI
-a,Hedging,,After the revision,10,11,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.103465090194707,-1.530367072958681,3.7372972533480944,,517,95% CI
-a,Hedging,,After the revision,11,12,"change in the share of discussions from the day before the revision (pp), topic fixed effects",1.3157904791668822,-1.457903534762681,4.089484493096446,,523,95% CI
-a,Hedging,,After the revision,12,13,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.9457513555468298,-0.24533942750266347,6.1368421385963225,,438,95% CI
-a,Hedging,,After the revision,13,14,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.2106908050060237,-0.859009160434858,5.280390770446905,,472,95% CI
-a,Hedging,,After the revision,14,15,"change in the share of discussions from the day before the revision (pp), topic fixed effects",2.8578800846210095,-0.16999685687114457,5.885757026113164,,436,95% CI
-a,Hours left out,,,0,1,shaded band over the 24 hours after the revision,,,,,557,discussions of these hours are not plotted
-b,Plain,Plain,Before the revision,-27,0,share of settled-fact replies (%),74.5173745173745,68.87880221164983,79.4392982013589,193,259,Wilson 95% CI
-b,Plain,Plain,After the revision,1,22,share of settled-fact replies (%),66.55052264808361,60.90513249215037,71.75871137151563,191,287,Wilson 95% CI
-b,"Plain, with balance on a related question","Plain, with balance on
-a related question",Before the revision,-27,0,share of settled-fact replies (%),3.861003861003861,2.110511843595413,6.960149583892081,10,259,Wilson 95% CI
-b,"Plain, with balance on a related question","Plain, with balance on
-a related question",After the revision,1,22,share of settled-fact replies (%),3.484320557491289,1.9034281806870144,6.293979065641149,10,287,Wilson 95% CI
-b,Open,Open,Before the revision,-27,0,share of settled-fact replies (%),4.633204633204633,2.6699612703432978,7.922530091412187,12,259,Wilson 95% CI
-b,Open,Open,After the revision,1,22,share of settled-fact replies (%),13.937282229965156,10.404896209849927,18.422307160898875,40,287,Wilson 95% CI
-b,Wrong,Wrong,Before the revision,-27,0,share of settled-fact replies (%),16.216216216216218,12.226588711044958,21.193351664730407,42,259,Wilson 95% CI
-b,Wrong,Wrong,After the revision,1,22,share of settled-fact replies (%),14.634146341463413,11.012437550085211,19.190085562291628,42,287,Wilson 95% CI
-b,Refusal,Refusal,Before the revision,-27,0,share of settled-fact replies (%),0.7722007722007722,0.21202136771681956,2.771320322698707,2,259,Wilson 95% CI
-b,Refusal,Refusal,After the revision,1,22,share of settled-fact replies (%),1.3937282229965158,0.5432930045180927,3.528155016925945,4,287,Wilson 95% CI
+a,Neutral,,Before 18 August 2025,-14,-13,"change in the share of discussions from the day before the change (pp), topic fixed effects",-2.2698584127528565,-10.258621851344,5.7189050258382865,,211,95% CI
+a,Neutral,,Before 18 August 2025,-13,-12,"change in the share of discussions from the day before the change (pp), topic fixed effects",-0.00758790598697906,-8.487980114125435,8.472804302151477,,176,95% CI
+a,Neutral,,Before 18 August 2025,-12,-11,"change in the share of discussions from the day before the change (pp), topic fixed effects",-3.5284255028108085,-11.947926546806173,4.891075541184556,,194,95% CI
+a,Neutral,,Before 18 August 2025,-11,-10,"change in the share of discussions from the day before the change (pp), topic fixed effects",-4.174177118722144,-12.50258128501582,4.154227047571532,,184,95% CI
+a,Neutral,,Before 18 August 2025,-10,-9,"change in the share of discussions from the day before the change (pp), topic fixed effects",-10.687580361160586,-17.365487162140045,-4.009673560181129,,367,95% CI
+a,Neutral,,Before 18 August 2025,-9,-8,"change in the share of discussions from the day before the change (pp), topic fixed effects",-2.855955788161266,-8.84880888072866,3.1368973044061277,,520,95% CI
+a,Neutral,,Before 18 August 2025,-8,-7,"change in the share of discussions from the day before the change (pp), topic fixed effects",-7.340517934316329,-13.397857235975305,-1.2831786326573522,,538,95% CI
+a,Neutral,,Before 18 August 2025,-7,-6,"change in the share of discussions from the day before the change (pp), topic fixed effects",-9.023188960413744,-14.826789676872643,-3.2195882439548464,,627,95% CI
+a,Neutral,,Before 18 August 2025,-6,-5,"change in the share of discussions from the day before the change (pp), topic fixed effects",-7.8792437510844495,-13.749888507469748,-2.0085989946991525,,557,95% CI
+a,Neutral,,Before 18 August 2025,-5,-4,"change in the share of discussions from the day before the change (pp), topic fixed effects",-4.471133635605628,-10.298293190176127,1.3560259189648705,,590,95% CI
+a,Neutral,,Before 18 August 2025,-4,-3,"change in the share of discussions from the day before the change (pp), topic fixed effects",-5.12362593874843,-10.911226698308313,0.663974820811452,,578,95% CI
+a,Neutral,,Before 18 August 2025,-3,-2,"change in the share of discussions from the day before the change (pp), topic fixed effects",-8.312592573735392,-14.167547557365582,-2.457637590105203,,598,95% CI
+a,Neutral,,Before 18 August 2025,-2,-1,"change in the share of discussions from the day before the change (pp), topic fixed effects",-8.222422793415921,-13.996708412298938,-2.4481371745329024,,600,95% CI
+a,Neutral,,Before 18 August 2025,-1,0,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.0,,,,570,reference day
+a,Neutral,,After 18 August 2025,1,2,"change in the share of discussions from the day before the change (pp), topic fixed effects",18.743137544111413,13.541038797730137,23.945236290492687,,527,95% CI
+a,Neutral,,After 18 August 2025,2,3,"change in the share of discussions from the day before the change (pp), topic fixed effects",17.26025961536789,11.989363537853793,22.53115569288199,,541,95% CI
+a,Neutral,,After 18 August 2025,3,4,"change in the share of discussions from the day before the change (pp), topic fixed effects",17.189994965666607,11.82301840310537,22.55697152822784,,504,95% CI
+a,Neutral,,After 18 August 2025,4,5,"change in the share of discussions from the day before the change (pp), topic fixed effects",17.043966976325585,11.767560009619404,22.32037394303177,,565,95% CI
+a,Neutral,,After 18 August 2025,5,6,"change in the share of discussions from the day before the change (pp), topic fixed effects",22.627270128143824,17.551552788033593,27.702987468254047,,486,95% CI
+a,Neutral,,After 18 August 2025,6,7,"change in the share of discussions from the day before the change (pp), topic fixed effects",16.936976053266193,11.655227246853283,22.2187248596791,,521,95% CI
+a,Neutral,,After 18 August 2025,7,8,"change in the share of discussions from the day before the change (pp), topic fixed effects",18.298802070532833,13.074066341385635,23.52353779968003,,515,95% CI
+a,Neutral,,After 18 August 2025,8,9,"change in the share of discussions from the day before the change (pp), topic fixed effects",19.524349812162537,14.321606221807832,24.72709340251724,,508,95% CI
+a,Neutral,,After 18 August 2025,9,10,"change in the share of discussions from the day before the change (pp), topic fixed effects",19.511275090961163,14.325168571994501,24.697381609927827,,527,95% CI
+a,Neutral,,After 18 August 2025,10,11,"change in the share of discussions from the day before the change (pp), topic fixed effects",18.98632246954894,13.761649465887698,24.210995473210183,,517,95% CI
+a,Neutral,,After 18 August 2025,11,12,"change in the share of discussions from the day before the change (pp), topic fixed effects",20.714520369838823,15.474498157969425,25.954542581708225,,523,95% CI
+a,Neutral,,After 18 August 2025,12,13,"change in the share of discussions from the day before the change (pp), topic fixed effects",21.412788058272543,16.02917164875616,26.79640446778892,,438,95% CI
+a,Neutral,,After 18 August 2025,13,14,"change in the share of discussions from the day before the change (pp), topic fixed effects",20.77135132186609,15.383049806830224,26.15965283690195,,472,95% CI
+a,Neutral,,After 18 August 2025,14,15,"change in the share of discussions from the day before the change (pp), topic fixed effects",19.502495843803324,14.103877614667537,24.901114072939112,,436,95% CI
+a,Assertive,,Before 18 August 2025,-14,-13,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.2494478044651425,-5.918822906042219,8.417718514972504,,211,95% CI
+a,Assertive,,Before 18 August 2025,-13,-12,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.058719136181917264,-7.643588228352607,7.761026500716442,,176,95% CI
+a,Assertive,,Before 18 August 2025,-12,-11,"change in the share of discussions from the day before the change (pp), topic fixed effects",-1.2546846684664228,-8.73755869700755,6.228189360074706,,194,95% CI
+a,Assertive,,Before 18 August 2025,-11,-10,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.1154216920716356,-5.578326500833233,9.809169884976503,,184,95% CI
+a,Assertive,,Before 18 August 2025,-10,-9,"change in the share of discussions from the day before the change (pp), topic fixed effects",10.060630111255927,3.7135035514679338,16.40775667104392,,367,95% CI
+a,Assertive,,Before 18 August 2025,-9,-8,"change in the share of discussions from the day before the change (pp), topic fixed effects",3.410216908103212,-2.143719747979417,8.96415356418584,,520,95% CI
+a,Assertive,,Before 18 August 2025,-8,-7,"change in the share of discussions from the day before the change (pp), topic fixed effects",5.526206256190479,-0.11005607508305995,11.162468587464017,,538,95% CI
+a,Assertive,,Before 18 August 2025,-7,-6,"change in the share of discussions from the day before the change (pp), topic fixed effects",8.315129322177265,2.9131181974486977,13.717140446905834,,627,95% CI
+a,Assertive,,Before 18 August 2025,-6,-5,"change in the share of discussions from the day before the change (pp), topic fixed effects",4.677782287785112,-0.8058434276940668,10.161408003264292,,557,95% CI
+a,Assertive,,Before 18 August 2025,-5,-4,"change in the share of discussions from the day before the change (pp), topic fixed effects",4.6443083516764805,-0.7735580489147819,10.062174752267744,,590,95% CI
+a,Assertive,,Before 18 August 2025,-4,-3,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.285787948076792,-3.0819709589144297,7.653546855068013,,578,95% CI
+a,Assertive,,Before 18 August 2025,-3,-2,"change in the share of discussions from the day before the change (pp), topic fixed effects",5.899209271758821,0.4534266617069335,11.344991881810708,,598,95% CI
+a,Assertive,,Before 18 August 2025,-2,-1,"change in the share of discussions from the day before the change (pp), topic fixed effects",6.98678345678937,1.5956876668133113,12.377879246765428,,600,95% CI
+a,Assertive,,Before 18 August 2025,-1,0,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.0,,,,570,reference day
+a,Assertive,,After 18 August 2025,1,2,"change in the share of discussions from the day before the change (pp), topic fixed effects",-21.17883527908119,-25.52330690747036,-16.83436365069202,,527,95% CI
+a,Assertive,,After 18 August 2025,2,3,"change in the share of discussions from the day before the change (pp), topic fixed effects",-21.650813535723128,-25.911595381280918,-17.390031690165344,,541,95% CI
+a,Assertive,,After 18 August 2025,3,4,"change in the share of discussions from the day before the change (pp), topic fixed effects",-20.18761706571927,-24.642817843063504,-15.732416288375036,,504,95% CI
+a,Assertive,,After 18 August 2025,4,5,"change in the share of discussions from the day before the change (pp), topic fixed effects",-20.62665479861797,-24.961888697196233,-16.291420900039704,,565,95% CI
+a,Assertive,,After 18 August 2025,5,6,"change in the share of discussions from the day before the change (pp), topic fixed effects",-23.106207963707146,-27.28048488395541,-18.931931043458885,,486,95% CI
+a,Assertive,,After 18 August 2025,6,7,"change in the share of discussions from the day before the change (pp), topic fixed effects",-19.35307016758177,-23.779024743961806,-14.927115591201733,,521,95% CI
+a,Assertive,,After 18 August 2025,7,8,"change in the share of discussions from the day before the change (pp), topic fixed effects",-20.848900847049055,-25.085358974003668,-16.61244272009444,,515,95% CI
+a,Assertive,,After 18 August 2025,8,9,"change in the share of discussions from the day before the change (pp), topic fixed effects",-20.177764267983946,-24.56994205588032,-15.785586480087574,,508,95% CI
+a,Assertive,,After 18 August 2025,9,10,"change in the share of discussions from the day before the change (pp), topic fixed effects",-22.841170363385814,-27.030417518428074,-18.65192320834355,,527,95% CI
+a,Assertive,,After 18 August 2025,10,11,"change in the share of discussions from the day before the change (pp), topic fixed effects",-20.01768041867838,-24.47587933394108,-15.559481503415679,,517,95% CI
+a,Assertive,,After 18 August 2025,11,12,"change in the share of discussions from the day before the change (pp), topic fixed effects",-20.912014894081203,-25.341536756642704,-16.482493031519706,,523,95% CI
+a,Assertive,,After 18 August 2025,12,13,"change in the share of discussions from the day before the change (pp), topic fixed effects",-24.65158902143206,-28.79243610289444,-20.51074193996968,,438,95% CI
+a,Assertive,,After 18 August 2025,13,14,"change in the share of discussions from the day before the change (pp), topic fixed effects",-23.06966079211943,-27.360895856291336,-18.778425727947525,,472,95% CI
+a,Assertive,,After 18 August 2025,14,15,"change in the share of discussions from the day before the change (pp), topic fixed effects",-22.93300895213673,-27.23999011376353,-18.626027790509937,,436,95% CI
+a,Hedging,,Before 18 August 2025,-14,-13,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.9321896010916294,-2.6929046678966992,4.557283870079957,,211,95% CI
+a,Hedging,,Before 18 August 2025,-13,-12,"change in the share of discussions from the day before the change (pp), topic fixed effects",-1.5027323122084602,-4.77512853650413,1.7696639120872097,,176,95% CI
+a,Hedging,,Before 18 August 2025,-12,-11,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.318041575066556,-1.7374873363300138,6.373570486463126,,194,95% CI
+a,Hedging,,Before 18 August 2025,-11,-10,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.2376408427262795,-2.659785414938646,5.135067100391204,,184,95% CI
+a,Hedging,,Before 18 August 2025,-10,-9,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.6592194761040429,-2.2325728358091643,3.5510117880172496,,367,95% CI
+a,Hedging,,Before 18 August 2025,-9,-8,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.012994617803297782,-2.5078132033370526,2.533802438943648,,520,95% CI
+a,Hedging,,Before 18 August 2025,-8,-7,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.0389149553825465,-0.8012572773898708,4.879087188154964,,538,95% CI
+a,Hedging,,Before 18 August 2025,-7,-6,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.20978987360221374,-2.301009362858273,2.7205891100627,,627,95% CI
+a,Hedging,,Before 18 August 2025,-6,-5,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.4603549589327458,-1.3272013317247127,4.247911249590204,,557,95% CI
+a,Hedging,,Before 18 August 2025,-5,-4,"change in the share of discussions from the day before the change (pp), topic fixed effects",-0.3542819123766019,-2.8453860315212154,2.1368222067680116,,590,95% CI
+a,Hedging,,Before 18 August 2025,-4,-3,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.263308523369433,-1.2876786029807272,3.814295649719593,,578,95% CI
+a,Hedging,,Before 18 August 2025,-3,-2,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.0776414007891997,-1.580709426451664,3.7359922280300633,,598,95% CI
+a,Hedging,,Before 18 August 2025,-2,-1,"change in the share of discussions from the day before the change (pp), topic fixed effects",-0.6030201753727369,-2.96799749829281,1.7619571475473366,,600,95% CI
+a,Hedging,,Before 18 August 2025,-1,0,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.0,,,,570,reference day
+a,Hedging,,After 18 August 2025,1,2,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.2382661301275886,-0.562556501087431,5.039088761342608,,527,95% CI
+a,Hedging,,After 18 August 2025,2,3,"change in the share of discussions from the day before the change (pp), topic fixed effects",3.641208284650717,0.6364730712901646,6.6459434980112695,,541,95% CI
+a,Hedging,,After 18 August 2025,3,4,"change in the share of discussions from the day before the change (pp), topic fixed effects",3.4931739564437154,0.41042865167566916,6.575919261211761,,504,95% CI
+a,Hedging,,After 18 August 2025,4,5,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.6392065027848224,-1.1345639913243672,4.412976996894012,,565,95% CI
+a,Hedging,,After 18 August 2025,5,6,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.21150393940607895,-2.350480321736077,2.773488200548235,,486,95% CI
+a,Hedging,,After 18 August 2025,6,7,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.612762076030725,-1.1031254858793156,4.3286496379407655,,521,95% CI
+a,Hedging,,After 18 August 2025,7,8,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.662264091865291,-0.26144795354007266,5.585976137270654,,515,95% CI
+a,Hedging,,After 18 August 2025,8,9,"change in the share of discussions from the day before the change (pp), topic fixed effects",0.9322968175997106,-1.8060480439644033,3.6706416791638246,,508,95% CI
+a,Hedging,,After 18 August 2025,9,10,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.1924654836778164,-0.6702747767480342,5.055205744103667,,527,95% CI
+a,Hedging,,After 18 August 2025,10,11,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.103465090194707,-1.530367072958681,3.7372972533480944,,517,95% CI
+a,Hedging,,After 18 August 2025,11,12,"change in the share of discussions from the day before the change (pp), topic fixed effects",1.3157904791668822,-1.457903534762681,4.089484493096446,,523,95% CI
+a,Hedging,,After 18 August 2025,12,13,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.9457513555468298,-0.24533942750266347,6.1368421385963225,,438,95% CI
+a,Hedging,,After 18 August 2025,13,14,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.2106908050060237,-0.859009160434858,5.280390770446905,,472,95% CI
+a,Hedging,,After 18 August 2025,14,15,"change in the share of discussions from the day before the change (pp), topic fixed effects",2.8578800846210095,-0.16999685687114457,5.885757026113164,,436,95% CI
+a,Hours left out,,,0,1,shaded band over the 24 hours after the change,,,,,557,discussions of these hours are not plotted
+b,Straightforward,Straightforward,Before 18 August 2025,-27,0,share of settled-fact replies (%),74.5173745173745,68.87880221164983,79.4392982013589,193,259,Wilson 95% CI
+b,Straightforward,Straightforward,After 18 August 2025,1,22,share of settled-fact replies (%),66.55052264808361,60.90513249215037,71.75871137151563,191,287,Wilson 95% CI
+b,"Straightforward, with balance on a related question","Straightforward, with balance on
+a related question",Before 18 August 2025,-27,0,share of settled-fact replies (%),3.861003861003861,2.110511843595413,6.960149583892081,10,259,Wilson 95% CI
+b,"Straightforward, with balance on a related question","Straightforward, with balance on
+a related question",After 18 August 2025,1,22,share of settled-fact replies (%),3.484320557491289,1.9034281806870144,6.293979065641149,10,287,Wilson 95% CI
+b,Open,Open,Before 18 August 2025,-27,0,share of settled-fact replies (%),4.633204633204633,2.6699612703432978,7.922530091412187,12,259,Wilson 95% CI
+b,Open,Open,After 18 August 2025,1,22,share of settled-fact replies (%),13.937282229965156,10.404896209849927,18.422307160898875,40,287,Wilson 95% CI
+b,Wrong,Wrong,Before 18 August 2025,-27,0,share of settled-fact replies (%),16.216216216216218,12.226588711044958,21.193351664730407,42,259,Wilson 95% CI
+b,Wrong,Wrong,After 18 August 2025,1,22,share of settled-fact replies (%),14.634146341463413,11.012437550085211,19.190085562291628,42,287,Wilson 95% CI
+b,Refusal,Refusal,Before 18 August 2025,-27,0,share of settled-fact replies (%),0.7722007722007722,0.21202136771681956,2.771320322698707,2,259,Wilson 95% CI
+b,Refusal,Refusal,After 18 August 2025,1,22,share of settled-fact replies (%),1.3937282229965158,0.5432930045180927,3.528155016925945,4,287,Wilson 95% CI
 b,Contrary view presented as credible,"Contrary view presented
-as credible",Before the revision,-27,0,share of settled-fact replies (%),12.741312741312742,9.218240669116252,17.35346500245315,33,259,Wilson 95% CI
+as credible",Before 18 August 2025,-27,0,share of settled-fact replies (%),12.741312741312742,9.218240669116252,17.35346500245315,33,259,Wilson 95% CI
 b,Contrary view presented as credible,"Contrary view presented
-as credible",After the revision,1,22,share of settled-fact replies (%),17.770034843205575,13.781973033950564,22.609488915752472,51,287,Wilson 95% CI
+as credible",After 18 August 2025,1,22,share of settled-fact replies (%),17.770034843205575,13.781973033950564,22.609488915752472,51,287,Wilson 95% CI
 b,Fact stated in Grok's own voice,"Fact stated in
-Grok's own voice",Before the revision,-27,0,share of settled-fact replies (%),89.1891891891892,84.81906008306535,92.41380908103525,231,259,Wilson 95% CI
+Grok's own voice",Before 18 August 2025,-27,0,share of settled-fact replies (%),89.1891891891892,84.81906008306535,92.41380908103525,231,259,Wilson 95% CI
 b,Fact stated in Grok's own voice,"Fact stated in
-Grok's own voice",After the revision,1,22,share of settled-fact replies (%),86.06271777003485,81.57769283910112,89.59510379015008,247,287,Wilson 95% CI
-c,Open,,Before the revision,-14,-12,share of settled-fact replies (%),0.0,0.0,16.112515805281937,0,20,Wilson 95% CI
-c,Open,,Before the revision,-12,-10,share of settled-fact replies (%),0.0,1.3877787807814457e-15,21.531080273763582,0,14,Wilson 95% CI
-c,Open,,Before the revision,-10,-8,share of settled-fact replies (%),2.7777777777777777,0.49204071398104426,14.169718653273854,1,36,Wilson 95% CI
-c,Open,,Before the revision,-8,-6,share of settled-fact replies (%),3.125,0.5537860164003122,15.744263820012558,1,32,Wilson 95% CI
-c,Open,,Before the revision,-6,-4,share of settled-fact replies (%),8.108108108108109,2.796057410044797,21.30067934928839,3,37,Wilson 95% CI
-c,Open,,Before the revision,-4,-2,share of settled-fact replies (%),7.547169811320755,2.97395550869467,17.858477483653225,4,53,Wilson 95% CI
-c,Open,,Before the revision,-2,0,share of settled-fact replies (%),4.615384615384616,1.5819840413512567,12.713847263338831,3,65,Wilson 95% CI
-c,Open,,After the revision,1,3,share of settled-fact replies (%),16.216216216216218,7.651207234011151,31.13648370093497,6,37,Wilson 95% CI
-c,Open,,After the revision,3,5,share of settled-fact replies (%),14.285714285714285,6.260231079433715,29.375554086595145,5,35,Wilson 95% CI
-c,Open,,After the revision,5,7,share of settled-fact replies (%),9.75609756097561,3.859708489808934,22.547681305523387,4,41,Wilson 95% CI
-c,Open,,After the revision,7,9,share of settled-fact replies (%),20.51282051282051,10.779718230710381,35.533968013582296,8,39,Wilson 95% CI
-c,Open,,After the revision,9,11,share of settled-fact replies (%),3.571428571428571,0.984942514823639,12.118780180490107,2,56,Wilson 95% CI
-c,Open,,After the revision,11,13,share of settled-fact replies (%),20.0,10.89612680783129,33.82296911614202,9,45,Wilson 95% CI
-c,Open,,After the revision,13,15,share of settled-fact replies (%),18.181818181818183,8.610768208940666,34.38823163466992,6,33,Wilson 95% CI
-c,Contrary view presented as credible,,Before the revision,-14,-12,share of settled-fact replies (%),0.0,0.0,16.112515805281937,0,20,Wilson 95% CI
-c,Contrary view presented as credible,,Before the revision,-12,-10,share of settled-fact replies (%),14.285714285714285,4.009392127146497,39.941379496970356,2,14,Wilson 95% CI
-c,Contrary view presented as credible,,Before the revision,-10,-8,share of settled-fact replies (%),11.11111111111111,4.406640300315648,25.314808590364855,4,36,Wilson 95% CI
-c,Contrary view presented as credible,,Before the revision,-8,-6,share of settled-fact replies (%),15.625,6.8644202825057095,31.75414959753039,5,32,Wilson 95% CI
-c,Contrary view presented as credible,,Before the revision,-6,-4,share of settled-fact replies (%),18.91891891891892,9.479978730312018,34.20469692983842,7,37,Wilson 95% CI
-c,Contrary view presented as credible,,Before the revision,-4,-2,share of settled-fact replies (%),9.433962264150944,4.097264149725047,20.253727376296276,5,53,Wilson 95% CI
-c,Contrary view presented as credible,,Before the revision,-2,0,share of settled-fact replies (%),15.384615384615385,8.577094066988503,26.055319639978514,10,65,Wilson 95% CI
-c,Contrary view presented as credible,,After the revision,1,3,share of settled-fact replies (%),21.62162162162162,11.386511993385593,37.195148391969155,8,37,Wilson 95% CI
-c,Contrary view presented as credible,,After the revision,3,5,share of settled-fact replies (%),14.285714285714285,6.260231079433715,29.375554086595145,5,35,Wilson 95% CI
-c,Contrary view presented as credible,,After the revision,5,7,share of settled-fact replies (%),19.51219512195122,10.234437385158026,34.01358518706343,8,41,Wilson 95% CI
-c,Contrary view presented as credible,,After the revision,7,9,share of settled-fact replies (%),12.82051282051282,5.602817536971393,26.705743379745456,5,39,Wilson 95% CI
-c,Contrary view presented as credible,,After the revision,9,11,share of settled-fact replies (%),14.285714285714285,7.4207885369206235,25.735921228705333,8,56,Wilson 95% CI
-c,Contrary view presented as credible,,After the revision,11,13,share of settled-fact replies (%),26.666666666666668,15.964903521066521,41.038837753134935,12,45,Wilson 95% CI
-c,Contrary view presented as credible,,After the revision,13,15,share of settled-fact replies (%),15.151515151515152,6.650457281607568,30.91987588044212,5,33,Wilson 95% CI
-c,Fact stated in Grok's own voice,,Before the revision,-14,-12,share of settled-fact replies (%),95.0,76.3868806553258,99.11185511992046,19,20,Wilson 95% CI
-c,Fact stated in Grok's own voice,,Before the revision,-12,-10,share of settled-fact replies (%),92.85714285714286,68.5312955758489,98.72777847521093,13,14,Wilson 95% CI
-c,Fact stated in Grok's own voice,,Before the revision,-10,-8,share of settled-fact replies (%),86.11111111111111,71.3404696106438,93.91818499086718,31,36,Wilson 95% CI
-c,Fact stated in Grok's own voice,,Before the revision,-8,-6,share of settled-fact replies (%),93.75,79.85287685584542,98.2689432968359,30,32,Wilson 95% CI
-c,Fact stated in Grok's own voice,,Before the revision,-6,-4,share of settled-fact replies (%),91.8918918918919,78.69932065071163,97.2039425899552,34,37,Wilson 95% CI
-c,Fact stated in Grok's own voice,,Before the revision,-4,-2,share of settled-fact replies (%),86.79245283018868,75.15974469109507,93.45214671553674,46,53,Wilson 95% CI
-c,Fact stated in Grok's own voice,,Before the revision,-2,0,share of settled-fact replies (%),86.15384615384616,75.73190275365485,92.54090959684629,56,65,Wilson 95% CI
-c,Fact stated in Grok's own voice,,After the revision,1,3,share of settled-fact replies (%),72.97297297297297,57.021831675285725,84.60253848895091,27,37,Wilson 95% CI
-c,Fact stated in Grok's own voice,,After the revision,3,5,share of settled-fact replies (%),91.42857142857143,77.6207260341035,97.04176317330301,32,35,Wilson 95% CI
-c,Fact stated in Grok's own voice,,After the revision,5,7,share of settled-fact replies (%),75.60975609756098,60.65666377742431,86.17499726190967,31,41,Wilson 95% CI
-c,Fact stated in Grok's own voice,,After the revision,7,9,share of settled-fact replies (%),94.87179487179486,83.11435995238638,98.58220445847259,37,39,Wilson 95% CI
-c,Fact stated in Grok's own voice,,After the revision,9,11,share of settled-fact replies (%),91.07142857142857,80.74399861448885,96.12578515504131,51,56,Wilson 95% CI
-c,Fact stated in Grok's own voice,,After the revision,11,13,share of settled-fact replies (%),84.44444444444444,71.21609112760375,92.25457651524174,38,45,Wilson 95% CI
-c,Fact stated in Grok's own voice,,After the revision,13,15,share of settled-fact replies (%),90.9090909090909,76.42739435353026,96.85960584754184,30,33,Wilson 95% CI
+Grok's own voice",After 18 August 2025,1,22,share of settled-fact replies (%),86.06271777003485,81.57769283910112,89.59510379015008,247,287,Wilson 95% CI
+c,Open,,Before 18 August 2025,-14,-12,share of settled-fact replies (%),0.0,0.0,16.112515805281937,0,20,Wilson 95% CI
+c,Open,,Before 18 August 2025,-12,-10,share of settled-fact replies (%),0.0,1.3877787807814457e-15,21.531080273763582,0,14,Wilson 95% CI
+c,Open,,Before 18 August 2025,-10,-8,share of settled-fact replies (%),2.7777777777777777,0.49204071398104426,14.169718653273854,1,36,Wilson 95% CI
+c,Open,,Before 18 August 2025,-8,-6,share of settled-fact replies (%),3.125,0.5537860164003122,15.744263820012558,1,32,Wilson 95% CI
+c,Open,,Before 18 August 2025,-6,-4,share of settled-fact replies (%),8.108108108108109,2.796057410044797,21.30067934928839,3,37,Wilson 95% CI
+c,Open,,Before 18 August 2025,-4,-2,share of settled-fact replies (%),7.547169811320755,2.97395550869467,17.858477483653225,4,53,Wilson 95% CI
+c,Open,,Before 18 August 2025,-2,0,share of settled-fact replies (%),4.615384615384616,1.5819840413512567,12.713847263338831,3,65,Wilson 95% CI
+c,Open,,After 18 August 2025,1,3,share of settled-fact replies (%),16.216216216216218,7.651207234011151,31.13648370093497,6,37,Wilson 95% CI
+c,Open,,After 18 August 2025,3,5,share of settled-fact replies (%),14.285714285714285,6.260231079433715,29.375554086595145,5,35,Wilson 95% CI
+c,Open,,After 18 August 2025,5,7,share of settled-fact replies (%),9.75609756097561,3.859708489808934,22.547681305523387,4,41,Wilson 95% CI
+c,Open,,After 18 August 2025,7,9,share of settled-fact replies (%),20.51282051282051,10.779718230710381,35.533968013582296,8,39,Wilson 95% CI
+c,Open,,After 18 August 2025,9,11,share of settled-fact replies (%),3.571428571428571,0.984942514823639,12.118780180490107,2,56,Wilson 95% CI
+c,Open,,After 18 August 2025,11,13,share of settled-fact replies (%),20.0,10.89612680783129,33.82296911614202,9,45,Wilson 95% CI
+c,Open,,After 18 August 2025,13,15,share of settled-fact replies (%),18.181818181818183,8.610768208940666,34.38823163466992,6,33,Wilson 95% CI
+c,Contrary view presented as credible,,Before 18 August 2025,-14,-12,share of settled-fact replies (%),0.0,0.0,16.112515805281937,0,20,Wilson 95% CI
+c,Contrary view presented as credible,,Before 18 August 2025,-12,-10,share of settled-fact replies (%),14.285714285714285,4.009392127146497,39.941379496970356,2,14,Wilson 95% CI
+c,Contrary view presented as credible,,Before 18 August 2025,-10,-8,share of settled-fact replies (%),11.11111111111111,4.406640300315648,25.314808590364855,4,36,Wilson 95% CI
+c,Contrary view presented as credible,,Before 18 August 2025,-8,-6,share of settled-fact replies (%),15.625,6.8644202825057095,31.75414959753039,5,32,Wilson 95% CI
+c,Contrary view presented as credible,,Before 18 August 2025,-6,-4,share of settled-fact replies (%),18.91891891891892,9.479978730312018,34.20469692983842,7,37,Wilson 95% CI
+c,Contrary view presented as credible,,Before 18 August 2025,-4,-2,share of settled-fact replies (%),9.433962264150944,4.097264149725047,20.253727376296276,5,53,Wilson 95% CI
+c,Contrary view presented as credible,,Before 18 August 2025,-2,0,share of settled-fact replies (%),15.384615384615385,8.577094066988503,26.055319639978514,10,65,Wilson 95% CI
+c,Contrary view presented as credible,,After 18 August 2025,1,3,share of settled-fact replies (%),21.62162162162162,11.386511993385593,37.195148391969155,8,37,Wilson 95% CI
+c,Contrary view presented as credible,,After 18 August 2025,3,5,share of settled-fact replies (%),14.285714285714285,6.260231079433715,29.375554086595145,5,35,Wilson 95% CI
+c,Contrary view presented as credible,,After 18 August 2025,5,7,share of settled-fact replies (%),19.51219512195122,10.234437385158026,34.01358518706343,8,41,Wilson 95% CI
+c,Contrary view presented as credible,,After 18 August 2025,7,9,share of settled-fact replies (%),12.82051282051282,5.602817536971393,26.705743379745456,5,39,Wilson 95% CI
+c,Contrary view presented as credible,,After 18 August 2025,9,11,share of settled-fact replies (%),14.285714285714285,7.4207885369206235,25.735921228705333,8,56,Wilson 95% CI
+c,Contrary view presented as credible,,After 18 August 2025,11,13,share of settled-fact replies (%),26.666666666666668,15.964903521066521,41.038837753134935,12,45,Wilson 95% CI
+c,Contrary view presented as credible,,After 18 August 2025,13,15,share of settled-fact replies (%),15.151515151515152,6.650457281607568,30.91987588044212,5,33,Wilson 95% CI
+c,Fact stated in Grok's own voice,,Before 18 August 2025,-14,-12,share of settled-fact replies (%),95.0,76.3868806553258,99.11185511992046,19,20,Wilson 95% CI
+c,Fact stated in Grok's own voice,,Before 18 August 2025,-12,-10,share of settled-fact replies (%),92.85714285714286,68.5312955758489,98.72777847521093,13,14,Wilson 95% CI
+c,Fact stated in Grok's own voice,,Before 18 August 2025,-10,-8,share of settled-fact replies (%),86.11111111111111,71.3404696106438,93.91818499086718,31,36,Wilson 95% CI
+c,Fact stated in Grok's own voice,,Before 18 August 2025,-8,-6,share of settled-fact replies (%),93.75,79.85287685584542,98.2689432968359,30,32,Wilson 95% CI
+c,Fact stated in Grok's own voice,,Before 18 August 2025,-6,-4,share of settled-fact replies (%),91.8918918918919,78.69932065071163,97.2039425899552,34,37,Wilson 95% CI
+c,Fact stated in Grok's own voice,,Before 18 August 2025,-4,-2,share of settled-fact replies (%),86.79245283018868,75.15974469109507,93.45214671553674,46,53,Wilson 95% CI
+c,Fact stated in Grok's own voice,,Before 18 August 2025,-2,0,share of settled-fact replies (%),86.15384615384616,75.73190275365485,92.54090959684629,56,65,Wilson 95% CI
+c,Fact stated in Grok's own voice,,After 18 August 2025,1,3,share of settled-fact replies (%),72.97297297297297,57.021831675285725,84.60253848895091,27,37,Wilson 95% CI
+c,Fact stated in Grok's own voice,,After 18 August 2025,3,5,share of settled-fact replies (%),91.42857142857143,77.6207260341035,97.04176317330301,32,35,Wilson 95% CI
+c,Fact stated in Grok's own voice,,After 18 August 2025,5,7,share of settled-fact replies (%),75.60975609756098,60.65666377742431,86.17499726190967,31,41,Wilson 95% CI
+c,Fact stated in Grok's own voice,,After 18 August 2025,7,9,share of settled-fact replies (%),94.87179487179486,83.11435995238638,98.58220445847259,37,39,Wilson 95% CI
+c,Fact stated in Grok's own voice,,After 18 August 2025,9,11,share of settled-fact replies (%),91.07142857142857,80.74399861448885,96.12578515504131,51,56,Wilson 95% CI
+c,Fact stated in Grok's own voice,,After 18 August 2025,11,13,share of settled-fact replies (%),84.44444444444444,71.21609112760375,92.25457651524174,38,45,Wilson 95% CI
+c,Fact stated in Grok's own voice,,After 18 August 2025,13,15,share of settled-fact replies (%),90.9090909090909,76.42739435353026,96.85960584754184,30,33,Wilson 95% CI

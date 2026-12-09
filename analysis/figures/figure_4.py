@@ -1,4 +1,4 @@
-"""Figure 4: choice of assistant, perceived consensus and notices over neutral answers in Studies 3a to 3c.
+"""Figure 4: choice of assistant, perceived consensus and warning notices above neutral answers in Studies 3a to 3c.
 
 Panels:
   a  Study 3a (n = 390): share of participants who chose the neutral assistant over the uninstructed version of the
